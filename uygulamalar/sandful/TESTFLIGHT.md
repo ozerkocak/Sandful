@@ -26,7 +26,7 @@ Varsayılanlar:
 |---|---|
 | Uygulama adı | Sandful (App Store başlığı: "Sandful: Relaxing Sand Art") |
 | Paket kimliği (Bundle ID) | `com.investateknoloji.sandful` |
-| Sürüm | **1.2 (6)** 20 Kasım 2026'dan beri yayında (reklam, Reklamsız satın alma, ölçüm; 130 bölüm). **1.2.1 (7)** 30 Kasım 2026'da Mac'te arşivlendi ve App Store Connect'e yüklendi (Ozer); sırada TestFlight kontrolü ve incelemeye gönderme. Projede sıradaki derleme numarası **8** (yüklemeden önce artırılacak). İçerik: (şehir binaları bölüme göre değişiyor, pencere ışığı sadece gece, bina üstündeki koyu kum lekesi düzeltildi, tanı ekranı ve dil mesajı düzeltmeleri). Yerel eklenti ya da iOS ayarı değişmedi. Not: yeni indirilen kopyada Xcode ilk açılışta "Missing package product 'CapApp-SPM'" verdi; File → Packages → Reset Package Caches, sonra Resolve Package Versions ile düzeldi. Archive için cihaz "Any iOS Device (arm64)" seçilir |
+| Sürüm | **1.2 (6)** 20 Kasım 2026'dan beri yayında (reklam, Reklamsız satın alma, ölçüm; 130 bölüm). **1.2.1 (7)** 30 Kasım 2026'da yüklendi ve aynı gün incelemeye gönderildi ("Waiting for Review"; What's New EN/TR, diğer alanlar 1.2'den). Projede sıradaki derleme numarası **8** (yüklemeden önce artırılacak). İçerik: (şehir binaları bölüme göre değişiyor, pencere ışığı sadece gece, bina üstündeki koyu kum lekesi düzeltildi, tanı ekranı ve dil mesajı düzeltmeleri). Yerel eklenti ya da iOS ayarı değişmedi. Not: yeni indirilen kopyada Xcode ilk açılışta "Missing package product 'CapApp-SPM'" verdi; File → Packages → Reset Package Caches, sonra Resolve Package Versions ile düzeldi. Archive için cihaz "Any iOS Device (arm64)" seçilir |
 | Cihaz | Sadece iPhone, dikey, tam ekran |
 | Ekip | İnvesta Teknoloji (`3ANJ967SS2`) |
 

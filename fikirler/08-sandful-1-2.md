@@ -398,4 +398,4 @@ Karar: 1.2 **130 bölümle** çıkar; kalan temalar 1.3'e. Reklam kuralları, ö
   İçerik 1.3'e: sayı yerine ölçümde bırakılan yerlere bakarak. 1.3 adayları: ödüllü reklamı ihtiyaç anında yüklemek (gösterim oranı %21), yerel hatırlatma bildirimi (tek sayfa ve onay ister), Android titreşimi (telefonda bakılacak).
 - **30 Kasım, 1.2.1 yüklemeleri:** iPhone 1.2.1 (7) Mac'te arşivlendi ve App Store Connect'e yüklendi. Android'de 7 (1.2) hâlâ Google'ın incelemesinde (dördüncü gün);
   incelemedeki gönderime dokunulmuyor, 1.2.1 (8) önce dahili teste yüklenecek, 1.2 onaylanınca aynı paket üretime taşınacak.
-
+- **30 Kasım: iPhone 1.2.1 (7) Apple incelemesine gönderildi** ("Waiting for Review"). Onaydan sonra yayın elle. Sırada Android 1.2.1 (8): imzalı paket ve dahili test.
