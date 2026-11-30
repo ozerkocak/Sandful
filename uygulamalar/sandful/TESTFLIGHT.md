@@ -26,7 +26,7 @@ Varsayılanlar:
 |---|---|
 | Uygulama adı | Sandful (App Store başlığı: "Sandful: Relaxing Sand Art") |
 | Paket kimliği (Bundle ID) | `com.investateknoloji.sandful` |
-| Sürüm | **1.2 (6)** 20 Kasım 2026'dan beri yayında (reklam, Reklamsız satın alma, ölçüm; 130 bölüm). Projede sıradaki derleme numarası **7** |
+| Sürüm | **1.2 (6)** 20 Kasım 2026'dan beri yayında (reklam, Reklamsız satın alma, ölçüm; 130 bölüm). Sıradaki: **1.2.1 (7)** (şehir binaları bölüme göre değişiyor, pencere ışığı sadece gece, bina üstündeki koyu kum lekesi düzeltildi, tanı ekranı ve dil mesajı düzeltmeleri). Yerel eklenti ya da iOS ayarı değişmedi; Mac'te `sh scripts/ios-hazirla.sh` ve Archive yeterli |
 | Cihaz | Sadece iPhone, dikey, tam ekran |
 | Ekip | İnvesta Teknoloji (`3ANJ967SS2`) |
 

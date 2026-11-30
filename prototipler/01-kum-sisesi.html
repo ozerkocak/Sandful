@@ -249,7 +249,7 @@ button:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
  <button class="srow" id="sPol"></button>
  <div id="setMsg" role="status"></div>
  <button class="btn sec" id="setDone">Tamam</button>
- <div class="ver" id="setVer">Sandful 1.2</div>
+ <div class="ver" id="setVer">Sandful 1.2.1</div>
  <pre id="tani"></pre>
  <div id="taniBtn"><button id="tTest" type="button"></button><button id="tYok" type="button"></button></div>
 </div>
@@ -1617,7 +1617,7 @@ function gfxDecorPlaced(r){if(!RD)return;const T3=RD.T3,q=dec3Of(r),k=1-.8*(RD.n
 function lamH(i,li){let h=(Math.imul(i,374761393)+Math.imul(li+1,668265263))|0;h=Math.imul(h^(h>>>13),1274126177);return (h>>>24)&15;}
 // Görünen üst (VT): süs bloğuyla biten sütunda komşu kumun yüksekliği. Süs, çevresini kum doldurana kadar boşlukta durur
 // (yoksa süsün kapladığı blok henüz dökülmemiş katmanın rengiyle kutu gibi görünür). Fizik topY ile çalışmaya devam eder.
-const VT=new Float32Array(NC),NL=new Float32Array(NC),decorCols=[],hasDec=new Uint8Array(NC);
+const VT=new Float32Array(NC),NL=new Float32Array(NC),decorCols=[],hasDec=new Uint8Array(NC),KS=new Int16Array(NC),KG=new Int16Array(NC); // KS/KG: süslü sütunun sol ve sağ süssüz komşusu (-1: yok)
 const decTop=c=>{const n=segN[c];return n>0&&segC[c*MAXS+n-1]>=100;};
 // NL: süslü sütunda, süssüz en yakın sol ve sağ sütunun kum yüksekliği (arası doğrusal). Süs bloğunun bu seviyenin üstü boş çizilir;
 // bloğun üstüne düşen kum (çatıdaki kar gibi) görünür kalır.
@@ -1625,11 +1625,17 @@ function visTops(){decorCols.length=0;for(let c=0;c<NC;c++){VT[c]=topY[c];let h=
  for(const c of decorCols){let l=-1,r=-1;
   for(let q=c-1;q>=0;q--)if(valid[q]&&!hasDec[q]){l=q;break;}
   for(let q=c+1;q<NC;q++)if(valid[q]&&!hasDec[q]){r=q;break;}
-  NL[c]=l<0&&r<0?0:l<0?topY[r]:r<0?topY[l]:topY[l]+(topY[r]-topY[l])*(c-l)/(r-l);
+  KS[c]=l;KG[c]=r;NL[c]=l<0&&r<0?0:l<0?topY[r]:r<0?topY[l]:topY[l]+(topY[r]-topY[l])*(c-l)/(r-l);
   if(decTop(c)){const bot=topY[c]-segH[c*MAXS+segN[c]-1];VT[c]=clamp(NL[c],bot,topY[c]);}}}
 // süsün kapladığı yer, aynı sütunda süsün hemen altındaki (alt yarı) ya da üstündeki (üst yarı) kumun rengini alır: geçişli katmanda kare iz kalmaz
 function nearCode(b,n,j,li,down){const look=dir=>{for(let q=j+dir;q>=0&&q<n;q+=dir){const v=segC[b+q];if(v<100)return CL[dc(v)]===li?dc(v):-1;}return -1;};
  let k=look(down?-1:1);if(k<0)k=look(down?1:-1);return k<0?li:k;}
+// Süslü sütunda süsün kapladığı yer ve üst yüzey, yanındaki süssüz sütunda o yükseklikte gerçekten duran kumun rengini alır
+// (eskiden hedef katmanın ya da süsün altındaki kumun rengini alıyordu: bina çevresi dolarken üstünde zemin renginde yama görünüyordu).
+let KOMY=0;
+function komKod(q,Y){if(q<0)return -1;const n=segN[q],b=q*MAXS;let y=floorY[q];for(let j=0;j<n;j++){const h=segH[b+j];if(Y<=y+h||j===n-1){if(segC[b+j]>=100)return -1;KOMY=y;return dc(segC[b+j]);}y+=h;}return -1;}
+function komSec(c,Y){const l=KS[c],r=KG[c];if(l<0&&r<0)return -1;const a=r<0||(l>=0&&c-l<=r-c)?l:r,o=a===l?r:l; // önce yakın komşu; o yükseklikte kumu yoksa öbürü
+ if(Y<=topY[a]+1e-4)return komKod(a,Y);if(o>=0&&Y<=topY[o]+1e-4)return komKod(o,Y);return komKod(o>=0&&topY[o]>topY[a]?o:a,Y);}
 function fillIdx(){const d=RD.idxData,rowH=YT/NVH;let any=false;
  if(decorCols.length&&dirty.some(v=>v))for(const c of decorCols)dirty[c]=1;
  for(let c=0;c<NC;c++){if(!dirty[c])continue;dirty[c]=0;any=true;const n=segN[c];
@@ -1638,7 +1644,7 @@ function fillIdx(){const d=RD.idxData,rowH=YT/NVH;let any=false;
   for(let r=0;r<NVH;r++){const o=(r*NC+c)*2,Y=(r+.5)*rowH;
    if(Y>ext){d[o+1]=0;continue;}
    while(j<n-1&&Y>y0+segH[b+j]){y0+=segH[b+j];j++;}
-   const sc=segC[b+j];if(sc>=100&&Y>NL[c]+.01){d[o+1]=0;continue;}let li;if(sc>=100){li=0;while(li<ncol-1&&Y>tTop[li][c])li++;li=nearCode(b,n,j,li,Y<y0+segH[b+j]/2);}else li=dc(sc);d[o]=li*16+lamH(Math.floor(Math.max(0,Y-y0)/LAMT),li);d[o+1]=255;}}
+   const sc=segC[b+j];if(sc>=100&&Y>NL[c]+.01){d[o+1]=0;continue;}let li,yb=y0;if(sc>=100){li=komSec(c,Y);if(li>=0)yb=KOMY;else{li=0;while(li<ncol-1&&Y>tTop[li][c])li++;li=nearCode(b,n,j,li,Y<y0+segH[b+j]/2);}}else li=dc(sc);d[o]=li*16+lamH(Math.floor(Math.max(0,Y-yb)/LAMT),li);d[o+1]=255;}}
  if(any)RD.idxTex.needsUpdate=true;}
 // üst yüzey ve duvarın üst kenarı: yumuşatılmış yükseklik S; tepeler içeride kabarık (B), çukurlar gölgeli (A)
 function updateSurf(){const hf=RD.hf,S=hf.S,RT=RD.rTab,W=RD.wall;
@@ -1657,7 +1663,11 @@ function updateSurf(){const hf=RD.hf,S=hf.S,RT=RD.rTab,W=RD.wall;
  const td=RD.topData;
  for(let c=0;c<NC;c++){const h=Math.round(clamp(S[c]/YT,0,1)*65535),o=c*4,n=segN[c],b=c*MAXS;td[o]=h>>8;td[o+1]=h&255;
   let m=n;while(m>1&&segC[b+m-1]>=100)m--; // süs bloğunun üstü değil, altındaki kumun rengi
-  const top=m?dc(segC[b+m-1]):0,bel=m>1?dc(segC[b+m-2]):top;td[o+2]=top*16+bel;td[o+3]=m?clamp(segH[b+m-1]/.018,0,1)*255:255;}
+  let top=m?dc(segC[b+m-1]):0,bel=m>1&&segC[b+m-2]<100?dc(segC[b+m-2]):top,cov=m?clamp(segH[b+m-1]/.018,0,1)*255:255; // çatıya düşen kumun altı süs: karışacak alt renk yok
+  if(n&&segC[b+n-1]>=100&&NL[c]>topY[c]-segH[b+n-1]+.004){ // süsle biten sütunda yüzey çevredeki kumun seviyesinde çizilir: rengi de çevredeki kumun
+   const l=KS[c],r=KG[c],q=l<0?r:r<0?l:(Math.abs(topY[l]-VT[c])<=Math.abs(topY[r]-VT[c])?l:r);
+   if(q>=0&&segN[q]){const bq=q*MAXS,nq=segN[q];top=dc(segC[bq+nq-1]);bel=nq>1&&segC[bq+nq-2]<100?dc(segC[bq+nq-2]):top;cov=clamp(segH[bq+nq-1]/.018,0,1)*255;}}
+  td[o+2]=top*16+bel;td[o+3]=cov;}
  RD.topTex.needsUpdate=true;
  const topAt=x=>{const f=clamp((x+RW)/DX-.5,0,NC-1),i=Math.min(NC-2,f|0);return S[i]+(S[i+1]-S[i])*(f-i);};
  const wp=W.pos,NA=W.NA,NR=W.NR;

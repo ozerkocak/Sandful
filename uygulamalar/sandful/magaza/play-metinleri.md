@@ -143,6 +143,30 @@ Google Play'de ilk sürüm: sekiz dünyada 130 sakin kum sanatı sahnesi.
 </tr-TR>
 ```
 
+### 1.2.1 (versionCode 8)
+
+Android henüz yayınlanmadıysa 1.2.1 ilk herkese açık sürüm olur: sürüm notu yukarıdaki "First release…" metni olarak kalır.
+1.2 yayınlandıktan sonra güncelleme olarak çıkarsa şu not kullanılır:
+
+```
+<en-US>
+City Skylines got a makeover.
+
+• Every city level now has its own buildings: new rooftops, colors and windows
+• Windows glow only at night; daytime cities show sunlit facades
+• Fixed a dark patch of sand that appeared on top of buildings while pouring
+• Small fixes
+</en-US>
+<tr-TR>
+Şehir Silüetleri yenilendi.
+
+• Her şehir bölümünün artık kendi binaları var: yeni çatılar, renkler ve pencereler
+• Pencereler sadece gece ışıldıyor; gündüz şehirlerinde güneş alan cepheler
+• Dökerken binaların üstünde beliren koyu kum lekesi düzeltildi
+• Küçük düzeltmeler
+</tr-TR>
+```
+
 ## Fiyat ve ülkeler
 
 Ücretsiz. Ülkeler App Store'dakiyle aynı (bütün ülkeler).

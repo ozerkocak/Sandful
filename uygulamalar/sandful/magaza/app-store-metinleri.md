@@ -5,6 +5,33 @@ App Store Connect > Sandful > Distribution > **iOS App Version 1.1** ve **App In
 Birincil dil İngilizce (ABD); Türkçe yerelleştirmede (sağ üstteki dil menüsü > Türkçe) Türkçe sütun girilir.
 Karakter sınırları kontrol edildi.
 
+## 1.2.1: şehir binaları ve düzeltmeler (30 Kasım 2026'da hazırlandı)
+
+Yalnızca "Bu sürümde yenilikler" değişir; ad, açıklama, ekran görüntüleri, gizlilik beyanı ve satın alma ürünü aynı kalır.
+App Review notu aynı kalabilir (reklam ve satın alma davranışı değişmedi).
+
+**What's New · İngilizce**
+
+```
+City Skylines got a makeover.
+
+• Every city level now has its own buildings: new rooftops, colors and windows
+• Windows glow only at night; daytime cities show sunlit facades
+• Fixed a dark patch of sand that appeared on top of buildings while pouring
+• Small fixes
+```
+
+**What's New · Türkçe**
+
+```
+Şehir Silüetleri yenilendi.
+
+• Her şehir bölümünün artık kendi binaları var: yeni çatılar, renkler ve pencereler
+• Pencereler sadece gece ışıldıyor; gündüz şehirlerinde güneş alan cepheler
+• Dökerken binaların üstünde beliren koyu kum lekesi düzeltildi
+• Küçük düzeltmeler
+```
+
 ## 1.2: 130 bölüm, reklam ve Reklamsız (20 Kasım 2026'dan beri yayında)
 
 ### Bu sürümde yenilikler (What's New)

@@ -386,3 +386,14 @@ Karar: 1.2 **130 bölümle** çıkar; kalan temalar 1.3'e. Reklam kuralları, ö
 - Akşam bölümlerinde "birkaç ışık yanabilir" seçeneği bilerek alınmadı: sarı-turuncu gök gündüz gibi okunuyor, kural tek ve net kalsın.
 - Botlar yine birebir aynı (5 profil, 3 tohum, 20 bölüm); gerçek sahnede 92, 93, 94, 97, 99 ve 105. bölümlerin finaline bakıldı.
 
+> Ozer (30 Kasım): "Güzel oldu, bunu Android paketine de ekleyelim. İki farklı paket olarak güncelleme çıkalım. Şehirlerde binayı bırakınca binanın üstünde ilk başta farklı renkte bir kum oluyor,
+> sonra dökünce döktüğüm kumun rengine gidiyor yavaş yavaş; o bir hata herhalde."
+
+- **Hata doğrulandı ve düzeltildi.** Binanın kapladığı kutu fizikte dolu bir bloktur; kum çevresinde yükselirken oyun binanın üstünü "çevredeki kum seviyesinde" çiziyordu ama rengini
+  binanın **altındaki** kumdan (koyu zemin) alıyordu. Sonuç: sarı kum yükselirken binanın arkasında ve üstünde zemin renginde koyu bir yama; kum binayı tamamen örtünce kayboluyordu.
+  Düzeltme (`komKod`, `komSec`, `fillIdx`, `updateSurf`): süslü sütun, hem cam arkasındaki dolguda hem üst yüzeyde yanındaki süssüz sütunda o yükseklikte gerçekten duran kumun rengini alır.
+  Elle döküş taklidiyle (93. bölüm, kum binaların çevresinde yükselirken 12 kare) önce ve sonra bakıldı; tekne, balina, kiraz ağacı ve mantarlı bölümlerin finali değişmedi. Sadece çizim: botlar birebir aynı.
+- **Sürüm: 1.2.1**, iki mağazada ayrı paket: iPhone 1.2.1 (7), Android 1.2.1 (8). İçerik: şehir binaları (çeşit, gündüz/gece), bu düzeltme, depoda bekleyen iki küçük düzeltme (tanı ekranı, dil değişince eski mesaj).
+- **Yeni bölüm bu sürümde yok** (öneri; Ozer sordu: "başka bölümler de mi eklesek?"). Gerekçe: ilk ölçümde oyuncular günde ~6 bölüm oynuyor, 130'un sonuna yaklaşan yok; yeni bölüm seçmek (tarif, tohum, bot) günler alır ve bu düzeltmeleri bekletir.
+  İçerik 1.3'e: sayı yerine ölçümde bırakılan yerlere bakarak. 1.3 adayları: ödüllü reklamı ihtiyaç anında yüklemek (gösterim oranı %21), yerel hatırlatma bildirimi (tek sayfa ve onay ister), Android titreşimi (telefonda bakılacak).
+

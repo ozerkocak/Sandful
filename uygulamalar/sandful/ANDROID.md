@@ -7,7 +7,7 @@ Oyunun kaynağı tek: `prototipler/01-kum-sisesi.html`. `npm run build` onu `www
 |---|---|
 | Uygulama adı | Sandful |
 | Paket kimliği (applicationId) | `com.investateknoloji.sandful` (iPhone ile aynı) |
-| Sürüm | `versionName` **1.2**, `versionCode` **7** (`android/app/build.gradle`). Her Play yüklemesinden önce `versionCode` 1 artar |
+| Sürüm | Depoda `versionName` **1.2.1**, `versionCode` **8** (30 Kasım: şehir binaları ve düzeltmeler). Play'de incelemeye giden paket `7 (1.2)`. Her Play yüklemesinden önce `versionCode` 1 artar |
 | En düşük Android | 7.0 (API 24); hedef API 36 |
 | Ekran | Sadece dikey, durum çubuğu gizli |
 | Reklam | AdMob, Android uygulaması `ca-app-pub-2387022770405877~1080974226`; geçiş `…/8576320865`, ödüllü `…/2010912519` (25 Kasım). Deneme APK'sı hep deneme reklamı ister; gerçek birimler sadece Play'den kurulan sürümde |
@@ -30,6 +30,7 @@ Oyunun kaynağı tek: `prototipler/01-kum-sisesi.html`. `npm run build` onu `www
 - [x] Lisans testi: `Sandful Test` listesi eklendi (Hesabı yönetme → Google Play uygulama ayarları → Lisans testi).
 - [x] **İncelemeye gönderildi (26 Kasım 2026, 15:49):** üretim sürümü `7 (1.2)` (dahili testteki paket, kitaplıktan eklendi), 177 ülke + dünyanın geri kalanı, mağaza girişleri, beyanlar. **Yönetilen yayınlama açık:** onay gelince kendiliğinden yayınlanmaz, Yayın özeti'nden elle yayınlanır.
 - [ ] Telefonda deneme (inceleme sürerken): dahili test bağlantısı ilk gün "uygulama bulunamadı" verdi (yeni uygulamada mağaza kaydının yayılması bekleniyor); beklerken deneme APK'sı ile 1–7. maddeler.
+- [ ] **1.2.1 (8) paketi** (30 Kasım, Ozer: "bunu Android paketine de ekleyelim"): Mac'te imzalı AAB üretilip Üretim'e yeni sürüm olarak yüklenecek. `7 (1.2)` henüz yayınlanmadıysa onun yerini alır (inceleme yeniden başlar).
 - [ ] Telefonda satın alma ve geri yükleme denemesi (Play'den kurulan sürümle).
 - [ ] **Açık soru (26 Kasım): Android telefonda titreşim gelmedi.** Dahili test bağlantısı açıldı ve oyun telefonda çalışıyor. Henüz ayrılmadı: telefon ayarı mı (Medya/Dokunma titreşimi, pil tasarrufu, Rahatsız etmeyin), oyun mu.
   Bakılacak: Ayarlar → Titreşim kapat-aç (açarken bir kez titremeli); telefon modeli ve Android sürümü; kapak ve yıldızlarda titriyor mu.
