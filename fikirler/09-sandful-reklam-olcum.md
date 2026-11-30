@@ -114,6 +114,21 @@ Amaç kazanmak değil, bir Amerikalı oyuncunun kaça geldiğini ve oyunda ne ya
 - **26 Kasım 2026, 16:59: teklifler yükseltildi (Ozer).** 2,50 $: sand art, sand art game, colored sand, sand painting, [sand], [sand fill], [sand block], [sand game], [sand games].
   2,00 $: [satisfying games], [relaxing games], [calming games], [calm games], [stress relief games], [asmr games], [zen games], [anti stress games], [cozy games]. Günlük bütçe 20 $ ve bitiş 2 Aralık aynı.
   Sırada: 27 Kasım'da harcama, gösterim ve arama terimleri; reklam grubu varsayılan teklifi (Search Match) 1,00 → 1,50 $.
+- **30 Kasım 2026, beşinci gün (25-30 Kasım, UTC):** harcama **83,48 $**, 2.868 gösterim, 49 dokunuş, **12 indirme**. Dokunuş başına 1,70 $, **indirme başına 6,96 $**, dokunma oranı %1,71, dokunuştan indirmeye %24,5.
+
+  | Kelime | Harcama | Gösterim | Dokunuş | İndirme | İndirme başına |
+  |---|---|---|---|---|---|
+  | sand art (broad) | 28,80 $ | 1.104 | 14 | 3 | 9,60 $ |
+  | sand art game (broad) | 19,36 $ | 479 | 11 | 2 | 9,68 $ |
+  | sand painting (broad) | 17,21 $ | 493 | 8 | 3 | 5,74 $ |
+  | [asmr games] | 8,97 $ | 116 | 5 | 1 | 8,97 $ |
+  | colored sand (broad) | 2,56 $ | 196 | 2 | 1 | 2,56 $ |
+  | Search Match (kalan) | ~6,6 $ | ~457 | 9 | 2 | ~3,3 $ |
+
+  [sand] 23 gösterim, dokunuş yok; diğer on iki exact kelime 2,00-2,50 $ teklifle bile 0-1 gösterim (genel "rahatlatıcı oyun" aramaları bu teklifle alınamıyor).
+  Okuma: teklif yükseltmek işe yaradı (günde ~20 $ harcanıyor). Ama indirme başına ~7 $, reklamla ve 3,99 $'lık tek satın almayla geri dönecek bir rakam değil; bu kanal bu maliyetle büyütülmez.
+  Kelime başına 1-3 indirme olduğu için kelimeler arası fark güvenilir değil. Öneri: değişiklik yapmadan 2 Aralık'a kadar bitsin (toplam ~125 $, onaylanan 140 $'ın altında),
+  sonra Firebase'de ABD'li oyuncuların ne yaptığına bakılır (bölüm hunisi, ertesi gün dönüş). Deneme amacına ulaştı: bir ABD'li oyuncunun aramayla kaça geldiği belli.
 
 ## Android (25 Kasım 2026)
 
