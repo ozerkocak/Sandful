@@ -399,3 +399,5 @@ Karar: 1.2 **130 bölümle** çıkar; kalan temalar 1.3'e. Reklam kuralları, ö
 - **30 Kasım, 1.2.1 yüklemeleri:** iPhone 1.2.1 (7) Mac'te arşivlendi ve App Store Connect'e yüklendi. Android'de 7 (1.2) hâlâ Google'ın incelemesinde (dördüncü gün);
   incelemedeki gönderime dokunulmuyor, 1.2.1 (8) önce dahili teste yüklenecek, 1.2 onaylanınca aynı paket üretime taşınacak.
 - **30 Kasım: iPhone 1.2.1 (7) Apple incelemesine gönderildi** ("Waiting for Review"). Onaydan sonra yayın elle. Sırada Android 1.2.1 (8): imzalı paket ve dahili test.
+- **30 Kasım, doğrulama:** Ozer TestFlight'ta 1.2.1 (7)'yi kurdu; ayarlarda "Sandful 1.2.1" yazıyor ve şehir binaları değişmiş. Apple'a giden paket doğru.
+  Not: Mac'te iki Sandful kopyası var; komutlar hep GitHub Desktop → Repository → Open in Terminal ile açılan pencereden verilir (elle yazılan yol eski kopyayı gösterebiliyor).

@@ -94,6 +94,7 @@ Yeni birimlerin reklam göstermeye başlaması bir saat kadar sürebilir; uygula
 
 ## Mac'teki durum (26 Kasım 2026)
 
+- **Mac'te iki Sandful kopyası var** (30 Kasım'da eski kopyadaki `7` paketi yanlışlıkla seçilecekti). Komutlar GitHub Desktop → Repository → Open in Terminal ile açılan pencereden verilir; paket `ls -la android/app/release/ && open android/app/release` ile bulunur, elle yol yazılmaz.
 - Depo Mac'te `~/Documents/GitHub/Sandful/Sandful` altında (iCloud'la eşitlenen Belgeler klasörü; Android Studio "Project in Protected Folder" uyarısı verir, derleme çalışıyor). İzin sorunu çıkarsa `~/Developer/Sandful`'a taşınır.
 - Android Studio Gradle için JVM 25 önerir; proje **JVM 21** ile derlenir ("Use JVM 21").
 - İmzalı paket: Build → Generate App Bundles or APKs → Generate Signed App Bundle or APK… → Android App Bundle → anahtar → listede **release** satırına tıkla → Create.
