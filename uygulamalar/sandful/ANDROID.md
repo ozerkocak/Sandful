@@ -30,7 +30,8 @@ Oyunun kaynağı tek: `prototipler/01-kum-sisesi.html`. `npm run build` onu `www
 - [x] Lisans testi: `Sandful Test` listesi eklendi (Hesabı yönetme → Google Play uygulama ayarları → Lisans testi).
 - [x] **İncelemeye gönderildi (26 Kasım 2026, 15:49):** üretim sürümü `7 (1.2)` (dahili testteki paket, kitaplıktan eklendi), 177 ülke + dünyanın geri kalanı, mağaza girişleri, beyanlar. **Yönetilen yayınlama açık:** onay gelince kendiliğinden yayınlanmaz, Yayın özeti'nden elle yayınlanır.
 - [ ] Telefonda deneme (inceleme sürerken): dahili test bağlantısı ilk gün "uygulama bulunamadı" verdi (yeni uygulamada mağaza kaydının yayılması bekleniyor); beklerken deneme APK'sı ile 1–7. maddeler.
-- [ ] **1.2.1 (8) paketi** (30 Kasım, Ozer: "bunu Android paketine de ekleyelim"): Mac'te imzalı AAB üretilip Üretim'e yeni sürüm olarak yüklenecek. `7 (1.2)` henüz yayınlanmadıysa onun yerini alır (inceleme yeniden başlar).
+- [ ] **1.2.1 (8) paketi, bekliyor** (anahtar MacBook'ta; Ozer 30 Kasım akşamı yapacak): önce **dahili teste** yüklenir (incelemedeki 7 (1.2) gönderimine dokunulmaz), 1.2 onaylanınca aynı paket kitaplıktan üretime eklenir.
+  Önceki not (30 Kasım, Ozer: "bunu Android paketine de ekleyelim"): Mac'te imzalı AAB üretilip Üretim'e yeni sürüm olarak yüklenecek. `7 (1.2)` henüz yayınlanmadıysa onun yerini alır (inceleme yeniden başlar).
 - [ ] Telefonda satın alma ve geri yükleme denemesi (Play'den kurulan sürümle).
 - [ ] **Açık soru (26 Kasım): Android telefonda titreşim gelmedi.** Dahili test bağlantısı açıldı ve oyun telefonda çalışıyor. Henüz ayrılmadı: telefon ayarı mı (Medya/Dokunma titreşimi, pil tasarrufu, Rahatsız etmeyin), oyun mu.
   Bakılacak: Ayarlar → Titreşim kapat-aç (açarken bir kez titremeli); telefon modeli ve Android sürümü; kapak ve yıldızlarda titriyor mu.
@@ -94,7 +95,11 @@ Yeni birimlerin reklam göstermeye başlaması bir saat kadar sürebilir; uygula
 
 ## Mac'teki durum (26 Kasım 2026)
 
-- **Mac'te iki Sandful kopyası var** (30 Kasım'da eski kopyadaki `7` paketi yanlışlıkla seçilecekti). Komutlar GitHub Desktop → Repository → Open in Terminal ile açılan pencereden verilir; paket `ls -la android/app/release/ && open android/app/release` ile bulunur, elle yol yazılmaz.
+- **İki ayrı bilgisayar var** (30 Kasım'da anlaşıldı; önce "iki kopya" sanılmıştı):
+  - **MacBook** (26 Kasım'da kullanılan): yükleme anahtarı burada, `~/Anahtarlar/sandful-yukleme.jks`; Android Studio ve SDK kurulu; depo `~/Documents/GitHub/Sandful/Sandful`.
+  - **Öbür Mac** (30 Kasım): depo `~/Developer/Sandful`, Android SDK `~/Library/Android/sdk`, Xcode ile iPhone 1.2.1 buradan yüklendi. **Anahtar bu Mac'te yok.**
+  - Anahtar olmadan imzalı paket üretilemez; yeni anahtar oluşturulmaz (Play ilk yükleme anahtarını bekler). Ya paket MacBook'ta üretilir ya da anahtar AirDrop/USB ile taşınır (e-posta, sohbet ya da depo ile değil).
+  - Komutlar GitHub Desktop → Repository → Open in Terminal ile açılan pencereden verilir; paket `ls -la android/app/release/ && open android/app/release` ile bulunur, elle yol yazılmaz.
 - Depo Mac'te `~/Documents/GitHub/Sandful/Sandful` altında (iCloud'la eşitlenen Belgeler klasörü; Android Studio "Project in Protected Folder" uyarısı verir, derleme çalışıyor). İzin sorunu çıkarsa `~/Developer/Sandful`'a taşınır.
 - Android Studio Gradle için JVM 25 önerir; proje **JVM 21** ile derlenir ("Use JVM 21").
 - İmzalı paket: Build → Generate App Bundles or APKs → Generate Signed App Bundle or APK… → Android App Bundle → anahtar → listede **release** satırına tıkla → Create.
