@@ -29,6 +29,7 @@ Oyunun kaynağı tek: `prototipler/01-kum-sisesi.html`. `npm run build` onu `www
 - [x] Satıcı (ödeme) profili açıldı; Reklamsız ürünü oluşturuldu ve etkinleştirildi (satın alma seçeneği `satin-al`, 3,99 USD, Türkiye ₺199,99).
 - [x] Lisans testi: `Sandful Test` listesi eklendi (Hesabı yönetme → Google Play uygulama ayarları → Lisans testi).
 - [x] **İncelemeye gönderildi (26 Kasım 2026, 15:49):** üretim sürümü `7 (1.2)` (dahili testteki paket, kitaplıktan eklendi), 177 ülke + dünyanın geri kalanı, mağaza girişleri, beyanlar. **Yönetilen yayınlama açık:** onay gelince kendiliğinden yayınlanmaz, Yayın özeti'nden elle yayınlanır.
+- [ ] **2 Aralık: Google incelemesi yedinci gününde, hâlâ "İncelenmekte olan değişiklikler"** (7 (1.2), ülkeler, mağaza girişleri, beyanlar). Yönetilen yayınlama açık. Dokunulmuyor; hafta sonuna kadar sonuç gelmezse Play desteğine yazılacak.
 - [ ] Telefonda deneme (inceleme sürerken): dahili test bağlantısı ilk gün "uygulama bulunamadı" verdi (yeni uygulamada mağaza kaydının yayılması bekleniyor); beklerken deneme APK'sı ile 1–7. maddeler.
 - [ ] **1.2.1 (8) paketi, bekliyor** (anahtar MacBook'ta; Ozer 30 Kasım akşamı yapacak): önce **dahili teste** yüklenir (incelemedeki 7 (1.2) gönderimine dokunulmaz), 1.2 onaylanınca aynı paket kitaplıktan üretime eklenir.
   Önceki not (30 Kasım, Ozer: "bunu Android paketine de ekleyelim"): Mac'te imzalı AAB üretilip Üretim'e yeni sürüm olarak yüklenecek. `7 (1.2)` henüz yayınlanmadıysa onun yerini alır (inceleme yeniden başlar).

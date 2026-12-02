@@ -159,6 +159,9 @@ Okuma:
   ABD günlük: 4, 1, 3, 3, 3 (20-24 Kasım, reklam yokken 14) ve 1, 6, 3, 8, 3, 3 (25-30 Kasım, 24). Reklamdan gelen ~12 çıkınca ABD'de **reklamsız günde 2-3 indirme** var:
   11 günde ~26 organik indirme, parasız. Yani 91 $'lık reklam ABD indirmesini yaklaşık yarı oranında artırdı; organik akış zaten onun iki katı.
   Karar önerisi: para aramaya değil, organik akışı büyüten şeylere (mağaza sayfası, anahtar kelimeler, öne çıkarma başvurusu, videolar) ve oyuncu başına değere (geri dönüş, ödüllü reklam).
+- **AdMob kullanıcı raporu, 20 Kasım - 2 Aralık (USD):** toplam kazanç **0,53 $**, 38 gösterim (gösterim başına ~1,4 sent, bin gösterimde ~14 $), satın alma kazancı 0.
+  Günlük etkin 4-14 kullanıcının %17-33'ü reklam görüyor (bir günde %67); etkin kullanıcı başına günlük reklam kazancı 0,002-0,023 $. Ödüllü etkinlik 9 (4 günde).
+  Firebase'deki 0,53 ile aynı: para birimi dolar. Tıklama ve eşleşme oranı bu raporda yok; AdMob'da Politika merkezi ve ağ raporu ayrıca bakılacak.
 
 ## Android (25 Kasım 2026)
 
