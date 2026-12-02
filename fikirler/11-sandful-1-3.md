@@ -143,3 +143,10 @@ Serbest atölye: Ozer'in kararına göre 1.3'e ya da sonrasına. Topluluk: oyunc
   Teknik sınır: bir bölümde en çok 16 renk kodu (geçişli katman 5 kod sayılır); Gün Doğumu'nda iki geçişle sınırlandı.
 - Sıradaki: Ozer'in taslaklara bakışı (hangileri kalsın, hangisi değişsin), sonra kalan tablolar ve Galeri rafı.
 
+> Ozer (2 Aralık): "Hepsi kalsın, Büyük Dalga'yı bir kez daha dene."
+
+- **Karar:** beş tablo da kalıyor.
+- **Büyük Dalga yeniden kuruldu** (üç deneme): dalga artık kat kat (açık mavi çekirdek, beyaz çizgi, koyu mavi kabuk, köpük), sağ yüzü dik ve çubukla çekilen beş köpük parmağı var; Fuji dalgadan sonra çukura bırakılıyor; gökyüzü düz çizgiyle kapanıyor.
+  Kayık çıkarıldı (dik yüzde süs bloğu katmanları bozuyordu). Sınır: kum, öne devrilen dalga kıvrımını yapamaz; tanınırlık çizgilerden, köpükten ve küçük Fuji'den geliyor.
+  Botlar: kusursuz %93, insan %77 (1 yıldız), dağınık %48: bu haliyle zor; Galeri'nin zorluk ayarı ayrıca yapılacak.
+
