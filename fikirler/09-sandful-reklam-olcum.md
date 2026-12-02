@@ -130,6 +130,32 @@ Amaç kazanmak değil, bir Amerikalı oyuncunun kaça geldiğini ve oyunda ne ya
   Kelime başına 1-3 indirme olduğu için kelimeler arası fark güvenilir değil. Öneri: değişiklik yapmadan 2 Aralık'a kadar bitsin (toplam ~125 $, onaylanan 140 $'ın altında),
   sonra Firebase'de ABD'li oyuncuların ne yaptığına bakılır (bölüm hunisi, ertesi gün dönüş). Deneme amacına ulaştı: bir ABD'li oyuncunun aramayla kaça geldiği belli.
 
+- **2 Aralık 2026, son okuma (kampanya bugün 13:00'te bitiyor; veri 1 Aralık sonuna kadar):** harcama **90,99 $**, 3.745 gösterim, 57 dokunuş, **14 indirme**; dokunuş başına 1,60 $, **indirme başına 6,50 $**.
+  Kelimeler: sand art 28,80 $ / 3 indirme (9,60 $), sand art game 23,36 $ / 4 (5,84 $), sand painting 17,21 $ / 3 (5,74 $), [asmr games] 8,97 $ / 1, colored sand 2,56 $ / 1; Search Match ~10,10 $ / 2 (~5 $).
+  Genel "rahatlatıcı oyun" kelimeleri 2 $ teklifle gösterim almadı. Sonuç: aramayla bir ABD'li oyuncu ~6,5 $. Kampanya yenilenmeyecek (öneri).
+
+## İkinci ölçüm okuması: 20 Kasım - 2 Aralık 2026 (Firebase dışa aktarımı)
+
+| Ölçü | Değer | Not |
+|---|---|---|
+| Etkin kullanıcı (13 gün) | 57 | `first_open` 53. ABD 34, Türkiye 7, Rusya 4, Kanada 2 |
+| Günlük etkin | 2-16 | en yüksek 26 ve 28 Kasım (16 ve 15) |
+| Bölüm | `level_start` 688, `level_end` 594 | başlanan bölümlerin %86'sı bitiyor; kullanıcı başına ~12 bölüm; `level_retry` 126, `level_quit` 23, `level_skip` 5 |
+| Süre | etkin gün başına ~2-11 dk, çoğu gün 5-6 dk | oturum/kullanıcı 1-1,8 |
+| Geri dönüş | ertesi gün ~%16, 2-3. gün ~%11-12, 7. gün ~%13 | örneklem çok küçük; 15-21 Kasım'da gelen 12 kişiden 5'i ertesi hafta döndü (içinde deneyenler var) |
+| Reklam | `ad_impression` 44, `ad_interstitial` 25, `ad_click` 7 | tıklama oranı ~%16: olağandan yüksek (aşağıda) |
+| Ödüllü | `ad_offer` 52, `ad_rewarded` 7, **`ad_free` 20** | ödül 27 kez verildi; 20'sinde reklam hazır değildi ve bedava verildi |
+| Reklam geliri | toplam ~0,53 (Firebase para birimi) | kullanıcı başına ~0,01; "120 günlük ortalama değer" 0,008 |
+| Satın alma | `noads_buy` 3, `noads_restore` 1, satın alma geliri 0 | deneme ortamı satın almaları (TestFlight, inceleme); gerçek satış App Store Connect'ten doğrulanacak |
+| Android | MainActivity 16 görüntüleme; IN2025 ×3, M2101K6G, Pixel 6 | test telefonu ve Google'ın inceleme cihazları |
+
+Okuma:
+- **Ücretli edinme bu oyunda dönmüyor:** oyuncu başına gelir ~1 sent, aramayla maliyet 6,5 $. Bu fark teklif ayarıyla kapanmaz; önce oyuncu başına değer (geri dönüş, reklam doluluğu) ve parasız kanallar.
+- **Oyunun içi sağlam:** başlanan bölümlerin %86'sı bitiyor, kullanıcı başına ~12 bölüm. Zayıf halka ertesi gün geri dönüş (~%16).
+- **Ödüllü reklam çoğu zaman hazır değil** (20/27 bedava). Hem gelir hem AdMob gösterim oranı kaybı. 1.3'ün ilk işi: yüklemeyi yeniden denemek, karta basınca kısa bekleme.
+- **Tıklama oranı yüksek** (7/44). Geçiş reklamında kazara dokunma olabilir; kendi reklamına dokunulmamalı. AdMob raporunda tıklama oranı ve politika uyarısı kontrol edilecek.
+- ABD'li 34 kullanıcının 14'ü reklamdan; kalanı organik, Apple/Google inceleme ve test cihazları. Bu dışa aktarımda ayrıştırılamıyor.
+
 ## Android (25 Kasım 2026)
 
 Kurallar aynı; sadece kimlikler ayrı. AdMob'da Android uygulaması ve iki birim (`uygulamalar/sandful/admob.json`), Firebase'de aynı projede Android uygulaması.
