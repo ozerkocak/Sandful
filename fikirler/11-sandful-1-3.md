@@ -81,4 +81,52 @@ Yeni bölüm yok; içerik 1.4'te "Günün şişesi" ile gelir.
 
 ## Kararlar
 
-(Ozer'in cevapları buraya işlenecek.)
+### 2 Aralık 2026
+
+> Ozer: "Bence hepsini tek pakette çıkalım, tekrar tekrar uğraşmayalım. Hatta acaba orada ünlü tabloları kumla yapmak gibi şeyler mi eklesek. Veya serbest mod, kişiler paylaşsın, birbiriyle etkileşim olsun, ne dersin?"
+
+- **Tek paket:** Günün şişesi 1.4'e kalmıyor, 1.3'e giriyor. Bildirim ayrıntıları yukarıdaki haliyle kabul edilmiş sayıldı (itiraz gelirse değişir).
+- **İlk ölçüm (botlar, ilk 12 bölüm, 5 tohum):** bölümler kısa (döküş 20-30 sn). Dikkatli oynayan (insan botu) 2-3 yıldız alıyor; dağınık oynayan 1., 2. ve 3. bölümde ortalama 1,8 / 1,4 / 1,4, 4. bölümde 0,8 yıldız.
+  Yani yeni ve özensiz oynayan biri daha ilk bölümlerde "kötü yaptım" hissi alıyor olabilir; `level_retry` oyuncuların yarısında var. Süre sorun değil, **ilk bölümlerin hoşgörüsü** aday sorun. Öneri ayrıca getirilecek (yıldız eşiği yalnızca ilk bölümlerde, bölümün kendisi değişmeden).
+
+## E. Yeni fikir: Galeri, ünlü tablolar kumla (öneri: 1.3'e girsin)
+
+Ozer'in fikri; veriye de oturuyor: arama reklamında indirmeye dönen kelimeler "sand art" ve "sand painting" idi. Paylaşılacak video için de en iyi malzeme ("Yıldızlı Gece'yi kumla yaptım").
+
+| Konu | Öneri |
+|---|---|
+| Ne | Ana ekranda ayrı bir raf: **Galeri**. Her şişe, katmanlara oturan ünlü bir tablonun kumla yorumu ("... tablosundan esinlenildi", ressamın adı ve yılıyla) |
+| Hangi tablolar | Yatay katmanlı manzaralar oyunun mekaniğine uyar. İlk on aday: Hokusai *Büyük Dalga* ve *Kızıl Fuji*; Van Gogh *Yıldızlı Gece*, *Buğday Tarlası* ve *Ayçiçekleri*; Monet *İzlenim: Gün Doğumu*; Munch *Çığlık* (gökyüzü ve fiyort); Turner *Savaşçı Temeraire*; Friedrich *Sis Denizi Üzerindeki Gezgin*; Hiroshige *Köprüde Ani Sağanak* |
+| Uymayanlar | Portreler (Mona Lisa, İnci Küpeli Kız): kum katmanıyla tanınır hale gelmez; denenmeyecek |
+| Mekanik | Yeni mekanik yok: dalga, zirve (ıslak kum), ışıldayan kum, geçişli kum, çubuk (yıldız girdapları, yağmur), süsler. Birkaç yeni süs gerekir (selvi, kayık, köprü, gezgin) |
+| Hak | Yalnızca ressamı 70 yıldan uzun süre önce ölmüş ve 1929'dan önce yayımlanmış eserler. Rothko, Mondrian gibi hakları süren ya da tartışmalı isimler yok. Müze adı ve logosu kullanılmaz |
+| Ne zaman açılır | Oyuncuların çoğu 10. bölüme gelmediği için sona konmaz: ilk tablo **5. bölümden sonra** açılır, sonra her 10 yıldızda bir yenisi |
+| Günün şişesiyle | Günün şişesi havuzu üreticiden gelir; hafta sonları Galeri'den bir tablo "günün tablosu" olabilir |
+| Mağaza | Açıklamaya ve ekran görüntülerine girer; anahtar kelimeye `painting`, `gallery` |
+
+## F. Serbest mod ve paylaşım (Ozer yeniden açtı; 4 Kasım'da ertelenmişti, `07-sandful-atolye-paylasim.md`)
+
+Üç ayrı şey, üç ayrı boy:
+
+| Aşama | Ne | Sunucu | Önerim |
+|---|---|---|---|
+| Paylaş düğmesi | Biten şişenin görüntüsü (altında küçük "Sandful" yazısı) telefonun paylaşım menüsüne: WhatsApp, Instagram, TikTok | Yok | **1.3'e girer.** Küçük iş; her paylaşım parasız tanıtım |
+| Serbest atölye | Kendi şişeni tasarla: cam, renkler, süsler; hedef çizgi yok, puan yok | Yok | **1.3'e girebilir ama paketi büyütür.** Karar Ozer'in |
+| Oyun içi topluluk | Başkalarının şişelerini görme, beğenme, etkileşim | Var (hesap, sunucu, şikâyet ve engelleme, gizlilik beyanı değişir, Apple'ın kullanıcı içeriği kuralları) | **Şimdi değil.** Günde ~5 etkin oyuncuyla topluluk boş görünür; boş bir akış oyunu olduğundan küçük gösterir. Oyuncu sayısı büyüyünce (günde birkaç yüz) yeniden bakılır |
+
+## 1.3'ün yeni içeriği (öneri, tek paket)
+
+1. Hatırlatma bildirimi.
+2. İlk bölümlerin hoşgörüsü (ölçüm ve öneriyle).
+3. Günün şişesi.
+4. Galeri: ilk 8-10 tablo.
+5. Paylaş düğmesi.
+6. Ödüllü reklam düzeltmesi, Android titreşimi, yeni anahtar kelimeler ve ekran görüntüleri.
+
+Serbest atölye: Ozer'in kararına göre 1.3'e ya da sonrasına. Topluluk: oyuncu sayısı büyüyünce.
+
+## Ozer'e yeni sorular
+
+1. Galeri fikri ve tablo listesi uygun mu? Eklemek ya da çıkarmak istediğin tablo var mı?
+2. Serbest atölye 1.3'e girsin mi (paket büyür), yoksa paylaş düğmesiyle yetinip atölyeyi sonraya mı bırakalım?
+3. Topluluğu oyuncu sayısı büyüyene kadar beklemek uygun mu?
