@@ -155,6 +155,10 @@ Okuma:
 - **Ödüllü reklam çoğu zaman hazır değil** (20/27 bedava). Hem gelir hem AdMob gösterim oranı kaybı. 1.3'ün ilk işi: yüklemeyi yeniden denemek, karta basınca kısa bekleme.
 - **Tıklama oranı yüksek** (7/44). Geçiş reklamında kazara dokunma olabilir; kendi reklamına dokunulmamalı. AdMob raporunda tıklama oranı ve politika uyarısı kontrol edilecek.
 - ABD'li 34 kullanıcının 14'ü reklamdan; kalanı organik, Apple/Google inceleme ve test cihazları. Bu dışa aktarımda ayrıştırılamıyor.
+- **App Store Connect, ilk kez indirme, 20-30 Kasım:** toplam 46; ABD **38**, Kanada 3, Rusya 2, Birleşik Krallık 2, Türkiye 1.
+  ABD günlük: 4, 1, 3, 3, 3 (20-24 Kasım, reklam yokken 14) ve 1, 6, 3, 8, 3, 3 (25-30 Kasım, 24). Reklamdan gelen ~12 çıkınca ABD'de **reklamsız günde 2-3 indirme** var:
+  11 günde ~26 organik indirme, parasız. Yani 91 $'lık reklam ABD indirmesini yaklaşık yarı oranında artırdı; organik akış zaten onun iki katı.
+  Karar önerisi: para aramaya değil, organik akışı büyüten şeylere (mağaza sayfası, anahtar kelimeler, öne çıkarma başvurusu, videolar) ve oyuncu başına değere (geri dönüş, ödüllü reklam).
 
 ## Android (25 Kasım 2026)
 
