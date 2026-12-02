@@ -153,6 +153,12 @@ Okuma:
 - **Ücretli edinme bu oyunda dönmüyor:** oyuncu başına gelir ~1 sent, aramayla maliyet 6,5 $. Bu fark teklif ayarıyla kapanmaz; önce oyuncu başına değer (geri dönüş, reklam doluluğu) ve parasız kanallar.
 - **Oyunun içi sağlam:** başlanan bölümlerin %86'sı bitiyor, kullanıcı başına ~12 bölüm. Zayıf halka ertesi gün geri dönüş (~%16).
 - **Ödüllü reklam çoğu zaman hazır değil** (20/27 bedava). Hem gelir hem AdMob gösterim oranı kaybı. 1.3'ün ilk işi: yüklemeyi yeniden denemek, karta basınca kısa bekleme.
+- **Kullanıcı sayılarıyla düzeltme (2 Aralık, olay listesi):** `level_start` 52 kullanıcı, `level_end` 43, `mechanic_intro` 25 (ilk tanıtım 4. bölümde: süsler), `ad_interstitial` 11, `ad_impression` 18,
+  `ad_offer` 25, `ad_free` **5 kullanıcı / 20 olay**, `ad_rewarded` 4 / 7, `ad_click` 4 / 7, `level_quit` 14, `level_skip` 4, `noads_buy` **3 kullanıcı**.
+  - **Erken kayıp:** başlayan 52 kullanıcının 43'ü en az bir bölüm bitirdi, yalnızca 25'i 4. bölüme geldi, 11'i geçiş reklamı görecek kadar ilerledi (10. bölüm sonrası). İnceleme ve test cihazları (~8) çıkınca bile oyuncuların ~%40'ı ilk üç bölümde bırakıyor. Ertesi gün dönüşünden önce gelen kayıp bu.
+  - **"Ödüllü reklam hazır değil" yorumu yumuşadı:** 20 bedava ödül yalnızca 5 kullanıcıdan. Rusya (4), İran ve Suriye'deki kullanıcılara AdMob reklam sunmuyor olabilir; sorun yükleme hatasından çok bu olabilir. Düzeltme yine yapılır ama öncelik düştü.
+  - **Tıklamalar 4 ayrı kullanıcıdan:** tek kişinin tekrar tekrar dokunması değil.
+  - **3 kullanıcı Reklamsız satın almış görünüyor.** Deneme ortamı mı gerçek mi, App Store Connect satış raporundan doğrulanacak; gerçekse oyuncu başına değer hesabı tamamen değişir.
 - **Tıklama oranı yüksek** (7/44). Geçiş reklamında kazara dokunma olabilir; kendi reklamına dokunulmamalı. AdMob raporunda tıklama oranı ve politika uyarısı kontrol edilecek.
 - ABD'li 34 kullanıcının 14'ü reklamdan; kalanı organik, Apple/Google inceleme ve test cihazları. Bu dışa aktarımda ayrıştırılamıyor.
 - **App Store Connect, ilk kez indirme, 20-30 Kasım:** toplam 46; ABD **38**, Kanada 3, Rusya 2, Birleşik Krallık 2, Türkiye 1.

@@ -9,7 +9,8 @@
 | Başlanan bölümün bitmesi | %86 | Oyunun kendisi tutuyor |
 | Kullanıcı başına bölüm | ~12 | Çoğu oyuncu reklamın başladığı 10. bölüme zor geliyor |
 | Ertesi gün geri dönüş | ~%16 | Zayıf halka (küçük örneklem) |
-| Ödüllü reklam | 27 ödülün 20'si reklamsız verildi | Reklam hazır değildi: gelir ve doluluk kaybı |
+| İlk üç bölüm | Başlayan 52 kullanıcının 25'i 4. bölüme geldi | Oyuncuların ~%40'ı ilk üç bölümde bırakıyor (inceleme cihazları çıkınca) |
+| Ödüllü reklam | 27 ödülün 20'si reklamsız verildi, ama yalnızca 5 kullanıcıdan | Büyük ihtimalle AdMob'un reklam sunmadığı ülkeler (Rusya, İran, Suriye); öncelik düşük |
 | Oyuncu başına reklam geliri | ~0,01 $ | Aramayla edinme maliyeti 6,50 $: ücretli reklam şimdilik dönmüyor |
 | ABD'de organik indirme | günde 2-3 | Parasız akış var, büyütülebilir |
 
@@ -43,7 +44,7 @@ Rahatlatan bir oyunun bildirimi de sakin olur: dürtmez, suçlamaz, seyrek gelir
 |---|---|---|---|
 | **Günün şişesi** | Her gün bir özel bölüm (üreticiden, tarihe bağlı tohum; botlarla önceden seçilmiş). Bildirimin de konusu olur | Büyük: seçim, arayüz, takvim | **1.4**. En güçlü geri dönüş sebebi, ama önce bildirimin tek başına etkisini görelim |
 | Dönüşte karşılama | Oyun açılınca rafta "Kaldığın yer" kartı öne gelir (şimdi de var), üstünde dünün yıldızları | Küçük | 1.3'e girer |
-| İlk 10 bölümün hızı | Oyuncular hangi bölümde bırakıyor? Bölüm bölüm huniye bakıp gerekiyorsa erken bölümleri kısaltmak | Veri gerek | Önce Firebase'den bölüm hunisi (aşağıda) |
+| **İlk üç bölüm** | Oyuncuların ~%40'ı 4. bölüme gelmeden bırakıyor. Bölümlerin kendisi değişmez (yayınlanmış bölüm kuralı); bakılacaklar: ilk bölümün süresi, el ipucunun anlaşılırlığı, sonuç ekranından sonraki bölüme geçişin hızı | Orta; önce botlarla ve kayıtla süre ölçümü | **1.3'e girer** (bildirimle aynı ağırlıkta) |
 
 Reklam sıklığına dokunulmuyor: ilk 10 bölüm reklamsız kalır ("bunaltmasın" kararı). Gelir, oyuncu daha çok gün oynadıkça artar.
 
@@ -75,7 +76,8 @@ Yeni bölüm yok; içerik 1.4'te "Günün şişesi" ile gelir.
 
 1. Bildirim ayrıntıları uygun mu: izin 3. bölümden sonra, ertesi gün + 3. gün + 7. gün, metinler?
 2. "Günün şişesi" 1.4'e kalsın mı, yoksa 1.3'e alıp sürümü geciktirelim mi?
-3. Firebase'den bölüm hunisi: Analytics → Events → `level_start` → "level" parametresine göre döküm (ya da Explore'da level × event count). Hangi bölümde bırakıldığını görmek için.
+3. App Store Connect satış raporu: son iki haftada gerçek Reklamsız satışı var mı (Firebase 3 kullanıcıda `noads_buy` gösteriyor)?
+   (Bölüm bölüm huni Firebase konsolunda görünmedi; kullanıcı sayılarından ilk üç bölümdeki kayıp okundu.)
 
 ## Kararlar
 
