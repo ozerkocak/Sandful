@@ -402,3 +402,4 @@ Karar: 1.2 **130 bölümle** çıkar; kalan temalar 1.3'e. Reklam kuralları, ö
 - **30 Kasım, doğrulama:** Ozer TestFlight'ta 1.2.1 (7)'yi kurdu; ayarlarda "Sandful 1.2.1" yazıyor ve şehir binaları değişmiş. Apple'a giden paket doğru.
   Düzeltme: "iki kopya" değil, iki ayrı bilgisayar. Android yükleme anahtarı MacBook'ta; 30 Kasım'da kullanılan Mac'te yok. Android 1.2.1 (8) paketi bu yüzden akşama kaldı (ayrıntı `uygulamalar/sandful/ANDROID.md`).
 - **1 Aralık 2026: Apple 1.2.1'i onayladı** (gönderimden bir gün sonra). Yayın elle; Ozer'e "Release This Version" önerildi (TestFlight'ta doğrulanmıştı).
+- **1.2.1 App Store'da yayında** (Ozer 1-2 Aralık'ta "Release This Version"a bastı; kendi telefonunda güncelleme geldi). Sırada: Android 1.2.1 (8) paketi (anahtar MacBook'ta), arama reklamı denemesinin son okuması, Firebase'de ABD'li oyuncular.
