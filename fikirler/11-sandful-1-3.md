@@ -130,3 +130,16 @@ Serbest atölye: Ozer'in kararına göre 1.3'e ya da sonrasına. Topluluk: oyunc
 1. Galeri fikri ve tablo listesi uygun mu? Eklemek ya da çıkarmak istediğin tablo var mı?
 2. Serbest atölye 1.3'e girsin mi (paket büyür), yoksa paylaş düğmesiyle yetinip atölyeyi sonraya mı bırakalım?
 3. Topluluğu oyuncu sayısı büyüyene kadar beklemek uygun mu?
+
+### 2 Aralık 2026 (devam)
+
+> Ozer: "Tablolar ve atölye olsun, topluluk sonrakine kalsın dediğin gibi. Tablolarda örnekler atar mısın bana."
+
+- **Karar:** Galeri ve serbest atölye 1.3'e giriyor. Oyun içi topluluk sonraki sürüme (oyuncu sayısı büyüyünce).
+- **İlk beş taslak yapıldı ve gösterildi** (oyun dosyasına girmedi; `araclar/galeri-taslak/`: `galeri.js` taslak bölümler ve süsler, `yama.py` oyunun bir kopyasına ekler):
+  Büyük Dalga, Kızıl Fuji (Hokusai), Yıldızlı Gece (Van Gogh), Çığlık (Munch), Gün Doğumu (Monet). Yeni mekanik yok; yeni süsler: Fuji, kayık, selvi, köy, haleli ay ve yıldız, çığlık figürü, sandal, kızıl güneş.
+  Botlar beşini de oynuyor (kusursuz %90-97, insan %78-90). Dağınık bot Büyük Dalga, Kızıl Fuji ve Çığlık'ta 0-1 yıldız: Galeri bölümleri ilk bölümlerden zor; ayar gerekecek.
+- **Taslaklardan çıkan notlar:** Kızıl Fuji, Çığlık ve Yıldızlı Gece ilk bakışta tanınıyor. Büyük Dalga en zayıfı (dalga hâlâ dağa benziyor; kum devrilen dalga yapamıyor): ya köpük ve "parmaklar" güçlendirilir ya da listeden çıkar.
+  Teknik sınır: bir bölümde en çok 16 renk kodu (geçişli katman 5 kod sayılır); Gün Doğumu'nda iki geçişle sınırlandı.
+- Sıradaki: Ozer'in taslaklara bakışı (hangileri kalsın, hangisi değişsin), sonra kalan tablolar ve Galeri rafı.
+
