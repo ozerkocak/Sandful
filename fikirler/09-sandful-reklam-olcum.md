@@ -159,6 +159,9 @@ Okuma:
   - **"Ödüllü reklam hazır değil" yorumu yumuşadı:** 20 bedava ödül yalnızca 5 kullanıcıdan. Rusya (4), İran ve Suriye'deki kullanıcılara AdMob reklam sunmuyor olabilir; sorun yükleme hatasından çok bu olabilir. Düzeltme yine yapılır ama öncelik düştü.
   - **Tıklamalar 4 ayrı kullanıcıdan:** tek kişinin tekrar tekrar dokunması değil.
   - **3 kullanıcı Reklamsız satın almış görünüyor.** Deneme ortamı mı gerçek mi, App Store Connect satış raporundan doğrulanacak; gerçekse oyuncu başına değer hesabı tamamen değişir.
+  - **Doğrulandı (App Store Connect, Sales, 30 Kasım'a kadar):** 2 gerçek Reklamsız satışı, gelir 5 $ (ABD 3 $, Türkiye 2 $). Ozer: "3 satışın 2'sini biz yapmıştık."
+    Yani **ilk yabancı satış ABD'den geldi** (1 satış, ~2,8 $ net). ABD'de ~38 indirmede 1 satış (~%2,6); tek satışla oran söylenmez ama yön şu: satın alma, oyuncu başına reklamın (~0,01 $) birkaç katı değer bırakıyor (~0,07 $).
+    Aramayla edinme (6,50 $) yine dönmüyor. Apple'ın "indirmeden ödemeye" grafiği 1. gün ~%1, 7. gün ~%1,5.
 - **Tıklama oranı yüksek** (7/44). Geçiş reklamında kazara dokunma olabilir; kendi reklamına dokunulmamalı. AdMob raporunda tıklama oranı ve politika uyarısı kontrol edilecek.
 - ABD'li 34 kullanıcının 14'ü reklamdan; kalanı organik, Apple/Google inceleme ve test cihazları. Bu dışa aktarımda ayrıştırılamıyor.
 - **App Store Connect, ilk kez indirme, 20-30 Kasım:** toplam 46; ABD **38**, Kanada 3, Rusya 2, Birleşik Krallık 2, Türkiye 1.

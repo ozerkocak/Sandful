@@ -11,7 +11,7 @@
 | Ertesi gün geri dönüş | ~%16 | Zayıf halka (küçük örneklem) |
 | İlk üç bölüm | Başlayan 52 kullanıcının 25'i 4. bölüme geldi | Oyuncuların ~%40'ı ilk üç bölümde bırakıyor (inceleme cihazları çıkınca) |
 | Ödüllü reklam | 27 ödülün 20'si reklamsız verildi, ama yalnızca 5 kullanıcıdan | Büyük ihtimalle AdMob'un reklam sunmadığı ülkeler (Rusya, İran, Suriye); öncelik düşük |
-| Oyuncu başına reklam geliri | ~0,01 $ | Aramayla edinme maliyeti 6,50 $: ücretli reklam şimdilik dönmüyor |
+| Oyuncu başına gelir | reklam ~0,01 $; Reklamsız satışı ~0,07 $ (ABD'de ~38 indirmede ilk yabancı satış) | Aramayla edinme maliyeti 6,50 $: ücretli reklam şimdilik dönmüyor. Satın alma reklamdan değerli; ikisi de oyuncu 10. bölümü geçince başlıyor |
 | ABD'de organik indirme | günde 2-3 | Parasız akış var, büyütülebilir |
 
 Sıra buradan çıkıyor: önce **geri dönüş**, sonra **gelen oyuncudan kaçan gelir**, bunlarla birlikte **parasız tanıtım**. Ücretli reklam, oyuncu başına değer büyüyene kadar bekler.
