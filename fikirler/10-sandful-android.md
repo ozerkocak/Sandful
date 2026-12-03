@@ -81,3 +81,12 @@ Bulut ortamında Android öykünücüsü çalışmıyor; aşağıdakiler ancak t
 - Ozer: "Denemeden direkt çıksak ne olur ki?" Karar: beklemeden incelemeye gönderildi ama **yönetilen yayınlama** açık; inceleme sürerken telefonda denenecek, sorun çıkarsa yayınlamadan düzeltilmiş paket yüklenecek.
   Gerekçe: Android sürümü hiçbir gerçek cihazda çalışmadı; en pahalı risk satın almanın bozuk çıkması ve ilk yorumlar. Google'ın ilk incelemesi zaten günler sürdüğü için test beklemek gün kaybettirmiyor.
 - Play Console'un yeni düzeni bildiğim menü adlarıyla uyuşmuyor; yönlendirme artık yalnızca Ozer'in gönderdiği ekranda görünenlere göre yapılıyor (Ozer: "söylediklerinin çoğunu bulamıyorum").
+
+## 3 Aralık 2026
+
+> Ozer: "Google Play tarafında bence biz yanlış şeylere bakıyoruz, hiç göndermemiş de olabiliriz."
+
+- Haklı çıktı: gönderim yapılmıştı ama **Google 2 Aralık'ta onaylamış**; onay bildirimlerde ve Yayın özeti'ndeki "Yayınlanmaya hazır olan değişiklikler" bölümünde duruyordu (18 değişiklik, "yayınla" düğmesi). İnceleme 26 Kasım - 2 Aralık, altı gün sürdü.
+- Öneri: 7 (1.2) şimdi yayınlansın (bir haftadır bekliyor; eksikleri görsel), satın alma Play'den kurulan sürümde lisans test hesabıyla hemen denensin, 1.2.1 (8) güncelleme olarak arkadan gelsin.
+- Yayından sonra: AdMob'da Android uygulamasını mağaza kaydına bağlamak; %15 hizmet ücreti programına kaydolmak (26 Kasım bildirimi); banka hesabı doğrulaması.
+
