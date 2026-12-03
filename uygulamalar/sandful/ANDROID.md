@@ -7,7 +7,7 @@ Oyunun kaynağı tek: `prototipler/01-kum-sisesi.html`. `npm run build` onu `www
 |---|---|
 | Uygulama adı | Sandful |
 | Paket kimliği (applicationId) | `com.investateknoloji.sandful` (iPhone ile aynı) |
-| Sürüm | Depoda `versionName` **1.2.1**, `versionCode` **8** (30 Kasım: şehir binaları ve düzeltmeler). Play'de incelemeye giden paket `7 (1.2)`. Her Play yüklemesinden önce `versionCode` 1 artar |
+| Sürüm | **Play'de yayında: `7 (1.2)`** (3 Aralık 2026). Depoda `versionName` **1.2.1**, `versionCode` **8** (şehir binaları ve düzeltmeler; imzalı paket MacBook'ta üretilip güncelleme olarak yüklenecek). Her Play yüklemesinden önce `versionCode` 1 artar |
 | En düşük Android | 7.0 (API 24); hedef API 36 |
 | Ekran | Sadece dikey, durum çubuğu gizli |
 | Reklam | AdMob, Android uygulaması `ca-app-pub-2387022770405877~1080974226`; geçiş `…/8576320865`, ödüllü `…/2010912519` (25 Kasım). Deneme APK'sı hep deneme reklamı ister; gerçek birimler sadece Play'den kurulan sürümde |
@@ -29,6 +29,7 @@ Oyunun kaynağı tek: `prototipler/01-kum-sisesi.html`. `npm run build` onu `www
 - [x] Satıcı (ödeme) profili açıldı; Reklamsız ürünü oluşturuldu ve etkinleştirildi (satın alma seçeneği `satin-al`, 3,99 USD, Türkiye ₺199,99).
 - [x] Lisans testi: `Sandful Test` listesi eklendi (Hesabı yönetme → Google Play uygulama ayarları → Lisans testi).
 - [x] **İncelemeye gönderildi (26 Kasım 2026, 15:49):** üretim sürümü `7 (1.2)` (dahili testteki paket, kitaplıktan eklendi), 177 ülke + dünyanın geri kalanı, mağaza girişleri, beyanlar. **Yönetilen yayınlama açık:** onay gelince kendiliğinden yayınlanmaz, Yayın özeti'nden elle yayınlanır.
+- [x] **3 Aralık 2026: Google Play'de yayında.** Ozer "18 değişikliği yayınla"ya bastı; mağaza sayfası açılıyor (`play.google.com/store/apps/details?id=com.investateknoloji.sandful`, PEGI 3, "Reklam içerir · Uygulama içi satın alma", Türkçe ekran görüntüleri). Yayındaki paket 7 (1.2).
 - [x] **Google 2 Aralık 2026'da onayladı** (bildirim: "Son uygulama güncellemeniz onaylandı ve yayınlanmaya hazır"). 3 Aralık'ta Yayın özeti'nde "Yayınlanmaya hazır olan değişiklikler: 18 değişikliği yayınla" düğmesi bekliyor (yönetilen yayınlama).
   Ders: onay "Okunmamış bildirimler"de ve "Yayınlanmaya hazır olan değişiklikler" bölümünde görünür; Kontrol panelindeki "İncelemede" yazısına bakmak yetmez.
 - [x] Önceki not, 2 Aralık öğlen: Google incelemesi yedinci gününde, hâlâ "İncelenmekte olan değişiklikler" (7 (1.2), ülkeler, mağaza girişleri, beyanlar). Yönetilen yayınlama açık. Dokunulmuyor; hafta sonuna kadar sonuç gelmezse Play desteğine yazılacak.

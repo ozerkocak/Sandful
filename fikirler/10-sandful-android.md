@@ -89,4 +89,6 @@ Bulut ortamında Android öykünücüsü çalışmıyor; aşağıdakiler ancak t
 - Haklı çıktı: gönderim yapılmıştı ama **Google 2 Aralık'ta onaylamış**; onay bildirimlerde ve Yayın özeti'ndeki "Yayınlanmaya hazır olan değişiklikler" bölümünde duruyordu (18 değişiklik, "yayınla" düğmesi). İnceleme 26 Kasım - 2 Aralık, altı gün sürdü.
 - Öneri: 7 (1.2) şimdi yayınlansın (bir haftadır bekliyor; eksikleri görsel), satın alma Play'den kurulan sürümde lisans test hesabıyla hemen denensin, 1.2.1 (8) güncelleme olarak arkadan gelsin.
 - Yayından sonra: AdMob'da Android uygulamasını mağaza kaydına bağlamak; %15 hizmet ücreti programına kaydolmak (26 Kasım bildirimi); banka hesabı doğrulaması.
+- **3 Aralık 2026, 14:58: Sandful Google Play'de yayında** (1.2, paket 7). Android fikri 25 Kasım'da açıldı; dokuz günde mağazada.
+  Sıradakiler: Play'den kurulan sürümde satın alma ve geri yükleme denemesi, AdMob'da mağaza bağlantısı, 1.2.1 (8) güncellemesi, %15 hizmet ücreti programı, titreşim.
 

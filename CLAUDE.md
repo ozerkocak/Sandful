@@ -26,7 +26,8 @@ Sandful oyununun deposu (`ozerkocak/Sandful`, önceki adı Game-Ideas); rahatlat
 - Uygulamaya dönüşen oyun `uygulamalar/<oyun-adi>/` altına Capacitor paketi olarak girer (Domino Chase'teki `uygulama/` yapısı örnek alınır).
   Ozer TestFlight'a Domino'daki gibi yükler: GitHub Desktop'tan dalı çeker, Mac'te `scripts/ios-hazirla.sh` ve Xcode Archive. Codemagic sadece yedek yol.
   Her yeni yüklemeden önce iOS projesindeki `CURRENT_PROJECT_VERSION`'ı 1 artır.
-- Sandful Android: aynı Capacitor paketi (`uygulamalar/sandful/android`), rehber `uygulamalar/sandful/ANDROID.md`, kararlar `fikirler/10-sandful-android.md`.
+- Sandful Android (3 Aralık 2026'dan beri Google Play'de): aynı Capacitor paketi (`uygulamalar/sandful/android`), rehber `uygulamalar/sandful/ANDROID.md`, kararlar `fikirler/10-sandful-android.md`.
+  Yükleme anahtarı Ozer'in MacBook'unda (`~/Anahtarlar/sandful-yukleme.jks`); imzalı paket ancak orada üretilir. Play Console'un menüleri sık değişiyor: Ozer'e yalnızca gönderdiği ekranda görünenleri tarif et.
   Oyundaki Android ayrımları `ANDROID` sabitinin arkasında; iPhone davranışını değiştirme. Her Play yüklemesinden önce `android/app/build.gradle`'daki `versionCode`'u 1 artır.
   Bulut ortamında derlenir: Android SDK `/opt/android-sdk` (yoksa `dl.google.com`'dan komut satırı araçları + `platforms;android-36` + `build-tools;36.0.0`),
   `ANDROID_HOME=/opt/android-sdk ./gradlew assembleDebug --max-workers=2`. Maven Central vekil üzerinden 429 verirse bekleyip yeniden dene. Öykünücü çalışmaz (KVM yok).
