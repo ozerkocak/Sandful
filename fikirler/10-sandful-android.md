@@ -94,4 +94,5 @@ Bulut ortamında Android öykünücüsü çalışmıyor; aşağıdakiler ancak t
 - 3 Aralık 16:52, AdMob: Android uygulaması mağaza kaydına bağlandı ("mağaza bilgilerini başarıyla güncellediniz"), ama doğrulama "app-ads.txt bilgileri eşleşmiyor" dedi.
   iPhone'da 11 Kasım'da aynı ileti çıkmış, AdMob'un yeniden taramasıyla 17 Kasım'da kendiliğinden geçmişti (`08-sandful-1-2.md`). Play sayfası iki saat önce yayınlandı; en olası sebep yine tarama gecikmesi.
   Bakılacak tek şey: 26 Kasım'da site kökü yanlışlıkla ezilip geri yüklendiği için `https://www.investa.com.tr/app-ads.txt` hâlâ açılıyor mu (bulut ortamından siteye erişim yok, Ozer tarayıcıda bakacak).
+  Ozer baktı: dosya yayında, satır doğru; "Güncellemeleri kontrol edin"e basıldı. Bizim tarafta yapılacak bir şey yok, AdMob'un taraması bekleniyor (~10 Aralık'a kadar geçmezse desteğe yazılır).
 
