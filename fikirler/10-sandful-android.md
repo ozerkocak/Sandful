@@ -96,3 +96,9 @@ Bulut ortamında Android öykünücüsü çalışmıyor; aşağıdakiler ancak t
   Bakılacak tek şey: 26 Kasım'da site kökü yanlışlıkla ezilip geri yüklendiği için `https://www.investa.com.tr/app-ads.txt` hâlâ açılıyor mu (bulut ortamından siteye erişim yok, Ozer tarayıcıda bakacak).
   Ozer baktı: dosya yayında, satır doğru; "Güncellemeleri kontrol edin"e basıldı. Bizim tarafta yapılacak bir şey yok, AdMob'un taraması bekleniyor (~10 Aralık'a kadar geçmezse desteğe yazılır).
 
+## 4 Aralık 2026
+
+- Ozer MacBook'ta: depo 26 Kasım'daki kayıtta kalmıştı (`fe3f9bd`, `versionCode 7`); ilk denemede çekme olmamış, terminalde `git stash; git pull` ile güncellendi (`1cd2f43`, `versionCode 8`).
+  Ders: paket üretmeden önce terminalde `versionCode` ve son kayıt birlikte kontrol edilir; "8 yazıyor" sözü yetmez, çıktı görülür.
+- **1.2.1 (8) imzalı paketi MacBook'ta üretildi** (anahtar şifresi sorun çıkarmadı). Sırada: Play Console'da üretime güncelleme olarak yüklemek, anahtarı ve şifreyi yedeklemek.
+
