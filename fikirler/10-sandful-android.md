@@ -101,4 +101,6 @@ Bulut ortamında Android öykünücüsü çalışmıyor; aşağıdakiler ancak t
 - Ozer MacBook'ta: depo 26 Kasım'daki kayıtta kalmıştı (`fe3f9bd`, `versionCode 7`); ilk denemede çekme olmamış, terminalde `git stash; git pull` ile güncellendi (`1cd2f43`, `versionCode 8`).
   Ders: paket üretmeden önce terminalde `versionCode` ve son kayıt birlikte kontrol edilir; "8 yazıyor" sözü yetmez, çıktı görülür.
 - **1.2.1 (8) imzalı paketi MacBook'ta üretildi** (anahtar şifresi sorun çıkarmadı). Sırada: Play Console'da üretime güncelleme olarak yüklemek, anahtarı ve şifreyi yedeklemek.
+- 4 Aralık 12:10 civarı: paket Play Console'a üretim sürümü olarak yüklendi (Play "8 sürüm kodu" olarak okudu), sürüm notları girildi, **incelemeye gönderildi**. Yönetilen yayınlama açık: onaydan sonra Ozer Yayın özeti'nden yayınlayacak.
+  Kalanlar: anahtarın ve şifrenin yedeği, Play'den kurulan sürümde satın alma ve geri yükleme denemesi, %15 hizmet ücreti programı, banka hesabı doğrulaması, titreşim.
 

@@ -7,7 +7,7 @@ Oyunun kaynağı tek: `prototipler/01-kum-sisesi.html`. `npm run build` onu `www
 |---|---|
 | Uygulama adı | Sandful |
 | Paket kimliği (applicationId) | `com.investateknoloji.sandful` (iPhone ile aynı) |
-| Sürüm | **Play'de yayında: `7 (1.2)`** (3 Aralık 2026). Depoda `versionName` **1.2.1**, `versionCode` **8** (şehir binaları ve düzeltmeler; imzalı paket MacBook'ta üretilip güncelleme olarak yüklenecek). Her Play yüklemesinden önce `versionCode` 1 artar |
+| Sürüm | **Play'de yayında: `7 (1.2)`** (3 Aralık 2026). **İncelemede: `8 (1.2.1)`** (4 Aralık 2026'da gönderildi). Depoda `versionName` **1.2.1**, `versionCode` **8** (şehir binaları ve düzeltmeler; imzalı paket MacBook'ta üretilip güncelleme olarak yüklenecek). Her Play yüklemesinden önce `versionCode` 1 artar |
 | En düşük Android | 7.0 (API 24); hedef API 36 |
 | Ekran | Sadece dikey, durum çubuğu gizli |
 | Reklam | AdMob, Android uygulaması `ca-app-pub-2387022770405877~1080974226`; geçiş `…/8576320865`, ödüllü `…/2010912519` (25 Kasım). Deneme APK'sı hep deneme reklamı ister; gerçek birimler sadece Play'den kurulan sürümde |
@@ -35,7 +35,8 @@ Oyunun kaynağı tek: `prototipler/01-kum-sisesi.html`. `npm run build` onu `www
   Ders: onay "Okunmamış bildirimler"de ve "Yayınlanmaya hazır olan değişiklikler" bölümünde görünür; Kontrol panelindeki "İncelemede" yazısına bakmak yetmez.
 - [x] Önceki not, 2 Aralık öğlen: Google incelemesi yedinci gününde, hâlâ "İncelenmekte olan değişiklikler" (7 (1.2), ülkeler, mağaza girişleri, beyanlar). Yönetilen yayınlama açık. Dokunulmuyor; hafta sonuna kadar sonuç gelmezse Play desteğine yazılacak.
 - [ ] Telefonda deneme (inceleme sürerken): dahili test bağlantısı ilk gün "uygulama bulunamadı" verdi (yeni uygulamada mağaza kaydının yayılması bekleniyor); beklerken deneme APK'sı ile 1–7. maddeler.
-- [ ] **1.2.1 (8) paketi, bekliyor** (anahtar MacBook'ta; Ozer 30 Kasım akşamı yapacak): önce **dahili teste** yüklenir (incelemedeki 7 (1.2) gönderimine dokunulmaz), 1.2 onaylanınca aynı paket kitaplıktan üretime eklenir.
+- [x] **1.2.1 (8) paketi**: 4 Aralık 2026'da MacBook'ta imzalandı, Play Console'da üretim sürümü olarak yüklendi ve incelemeye gönderildi (tek uyarı: kod gösterme dosyası yok, zararsız).
+- [ ] 1.2.1 (8) onaylanınca **Yayın özeti → "Yayınlanmaya hazır olan değişiklikler"**den yayınlanacak (yönetilen yayınlama açık; onay bildirimlerde görünür, kendiliğinden yayına girmez).
   Önceki not (30 Kasım, Ozer: "bunu Android paketine de ekleyelim"): Mac'te imzalı AAB üretilip Üretim'e yeni sürüm olarak yüklenecek. `7 (1.2)` henüz yayınlanmadıysa onun yerini alır (inceleme yeniden başlar).
 - [ ] Telefonda satın alma ve geri yükleme denemesi (Play'den kurulan sürümle).
 - [ ] **Açık soru (26 Kasım): Android telefonda titreşim gelmedi.** Dahili test bağlantısı açıldı ve oyun telefonda çalışıyor. Henüz ayrılmadı: telefon ayarı mı (Medya/Dokunma titreşimi, pil tasarrufu, Rahatsız etmeyin), oyun mu.
