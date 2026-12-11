@@ -176,3 +176,32 @@ Okuma:
 
 Kurallar aynı; sadece kimlikler ayrı. AdMob'da Android uygulaması ve iki birim (`uygulamalar/sandful/admob.json`), Firebase'de aynı projede Android uygulaması.
 Android'e özel kararlar (bekleyen ödeme, deneme ortamı, geri tuşu): `10-sandful-android.md`.
+
+## Ajansın yapacaklarını kendimiz yapmak (11 Aralık 2026, öneri; Ozer'in onayı bekleniyor)
+
+> Ozer: "Disk Clash için yaptıklarımızı buradan da yapalım. Yani yetki vermeyelim başkasına ama orada uygulanacak şeyler belki burada da uygulayabiliriz."
+
+Kaynak: 30 Ekim tarihli Disk Clash teklifindeki iş listesi (18 Kasım notu, `08-sandful-1-2.md`). Kural: hiçbir hesaba dışarıdan yetki verilmez; panellerde Ozer tıklar, gerisi buradan hazırlanır.
+Ajansın Disk Clash için fiilen ne kurduğunu görmedim; gönderdikleri kurulum listesi ve haftalık raporlar gelirse işe yarayanlar buraya taşınır.
+
+| Teklifteki iş | Sandful'da durum | Yapılacak |
+|---|---|---|
+| Firebase ve Analytics kurulumu | Var (iPhone ve Android) | Android verisinin geldiğini Realtime'da görmek; Firebase'i Google Play'e bağlamak (Android satışları gelir olarak görünsün) |
+| Uygulama içi dönüşüm ölçümü | Olaylar var (`level_start`, `level_end`, reklam, satın alma) | Reklam panelinin hedef alabileceği iki "anahtar olay" (ör. 3. ve 10. bölümü bitirdi): küçük kod eki, 1.3 ile |
+| SKAN kurulumu | Kimlikler uygulamada | Google'ın güncel listesiyle karşılaştırma hâlâ açık |
+| Meta SDK ve Pixel | Yok | Şimdilik hayır: yeni veri toplama demek (gizlilik beyanları, politika, iki mağazada yeniden beyan). Meta'da reklam kararı çıkarsa eklenir |
+| Google reklam yönetimi (uygulama yükleme) | Yok | Android artık yayında: Google Ads'te küçük, tavanlı bir uygulama kampanyası denemesi. Amaç kazanç değil veri (Android'de indirme maliyeti, ilk bölümlerdeki kayıp). Firebase-Google Ads bağlantısı ister, uygulamaya ek kod istemez |
+| Meta reklam yönetimi | Yok | Google denemesinden sonra karar |
+| Anahtar kelime çalışması | Apple'da kelime alanı var; arama reklamı denemesinden veri var (`sand art` gösterim aldı) | iPhone: `painting`, `colored` (1.3 ile). Play: kısa ve tam açıklamada kelimeler; Play Console'un parasız mağaza sayfası deneyi (simge ve ilk görseller A/B) |
+| Reklam söylemi, başlık, açıklama | Yok | Google kampanyası için başlık ve açıklama setleri (EN/TR) buradan yazılır |
+| Reklam görseli ve videosu (teklifte ayrı ücretli) | Yok | Oyundan kare kare üretilen kısa videolar (dikey, kare, yatay) buradan; Ozer telefonda ekran kaydı da ekleyebilir |
+| Hedef kitle ve rakip analizi | Kısmen (`TRENDLER.md`) | Kum/ASMR/rahatlama oyunlarının mağaza sayfaları ve reklamları; 8 Aralık'ta aramada görülen "ünlü tablo" reklamı gibi örnekler toplanır |
+| Strateji ve bütçe | Arama reklamı denemesi okundu (indirme 6,50 $, oyuncu başına gelir ~0,01-0,08 $) | Sıra: önce parasız olanlar ve 1.3 (geri dönüş), para yalnızca veri almak için ve tavanlı |
+| Haftalık bakım ve rapor | Düzensiz | Haftada bir sabit okuma: Firebase, AdMob, Play Console, App Store Connect (ve varsa Google Ads) görüntüleri; okuma bu dosyaya yazılır |
+| Tag Manager, Search Console, site içi form ve buton ölçümü | — | Yapılmaz: web sitesi işleri, oyuna etkisi yok |
+
+Değerlendirme: listenin ölçüm, mağaza ve reklam malzemesi kısımları parasız ve şimdi yapılabilir. Reklam harcaması kısmı için sayılar değişmedi: oyuncu, getirdiğinden pahalıya geliyor; büyütülecek bir kanal yok.
+Yeni olan tek şey Android: orada indirme maliyetini hiç ölçmedik, Google Ads'te ucuz ülkelerde maliyet çok daha düşük olabilir (tahmin, ölçülmedi); küçük bir deneme bunu ve ilk bölümlerdeki kaybı daha çok oyuncuyla gösterir.
+
+Önerilen sıra: (1) ölçüm bağlantıları, (2) Play mağaza sayfası deneyi ve kelimeler, (3) videolar ve reklam metinleri, (4) 1.2.1 Play'de yayına girip AdMob doğrulaması geçtikten sonra tavanlı Google Ads denemesi (bütçeyi Ozer belirler), (5) haftalık okuma.
+
