@@ -228,4 +228,13 @@ Karar: reklam ve tanıtım işinin sorumlusu bu oturum. Dışarıdan kimseye yet
   kullanıcı o tarayıcıda giriş yapıp izleyebiliyor, ödeme gibi riskli adımlarda onay istiyor; 10 Aralık'ta bekleme listesi kalktı. Bu oturumun (Claude Code) öyle bir tarayıcısı yok; yani paneller Duet'ten, plan ve dosyalar buradan.
   İş bölümü önerisi: Duet = panellerde eller ve haftalık veri (Drive'da `Sandful Reklam`); bu oturum = plan, metin, video, okuma. İlk görev salt okunur: `uygulamalar/sandful/magaza/reklam/duet-haftalik-veri.md`.
   Güvenlik önerisi: Duet'in tarayıcısına ana hesapla değil, Ozer'in açacağı ve panellerde sınırlı rol verilen ikinci bir kendi hesabıyla girmek; reklam panellerinde kampanya düzeyinde harcama tavanı. Aylık tavan Ozer başka bir şey diyene kadar 100 $ varsayılır; onaysız harcama yok.
+- **14 Aralık, çalışma şekli kararı (öneri verildi; Ozer: "en doğru yol ile ilerleyelim... hangisi en güvenli ve düzgün yol"):**
+  1. **Okuma otomatik, salt okunur:** Duet her pazartesi Google panellerinden (Firebase, AdMob, Play Console, varsa Google Ads) raporları indirip Drive'daki `Sandful Reklam` klasörüne koyar;
+     Duet'in tarayıcısına Ozer'in açacağı ikinci bir Google hesabıyla girilir, o hesabın panellerde yalnızca görüntüleyici rolü olur. Bu oturum klasörü okuyup haftalık okumayı ve kararları yazar.
+  2. **Para içeren değişiklikler otomatik değil:** kampanya, bütçe ve teklif değerleri buradan hazırlanır (toplu yükleme dosyası); uygulamayı ilk haftalarda Ozer yapar. Duet iki üç hafta salt okunur görevde sorunsuz çalışırsa bu adım da ona verilir,
+     ama panelde harcama tavanı önce girilir ve başlatma Ozer'in onayıyla olur.
+  3. **Tek kanal:** önce yalnızca Android için Google Ads denemesi. Meta yok, Apple arama reklamları kapalı kalır.
+  4. **Ozer'le çalışma ritmi:** canlı adım adım yerine haftada tek liste (`uygulamalar/sandful/OZER-YAPILACAKLAR.md`); ekran görüntüsü yalnızca takılınca.
+  Yapılanlar: Drive'da `Sandful Reklam` klasörü bu oturumdan oluşturuldu (Drive bağlantısı çalışıyor), içine Duet görev metni kondu. Haftalık zamanlanmış okuma, ilk Duet teslimi gelince kurulacak.
+  Duet çalışmazsa (ülke, plan ya da Google'ın giriş engeli): Ozer haftada bir dışa aktarımları elle klasöre bırakır; gerisi aynı.
 

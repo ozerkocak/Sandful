@@ -2,6 +2,8 @@
 
 Bu metin Claude Duet'e yapıştırılmak üzere hazırlandı (14 Aralık 2026). İlk devir bilerek salt okunur: Duet'in panellerde çalışıp çalışmadığını parasız ve risksiz dener.
 Duet'in arayüzü buradan görülmedi; metin "ne yapılacağını" söyler, hangi menüden yapılacağını Duet kendisi bulur.
+İlk aşama yalnızca Google panelleri (Firebase, AdMob, Play Console, Google Ads): tek bir ikinci Google hesabı ve salt okunur rollerle kurulur. Apple tarafı (App Store Connect, Apple Ads) ayrı Apple kimliği ister; şimdilik ayda bir elle dışa aktarım.
+Aynı metin Drive'da `Sandful Reklam` klasöründe de duruyor.
 
 ```
 Görev: Sandful (com.investateknoloji.sandful) için haftalık rapor dosyalarını topla.
@@ -19,8 +21,7 @@ Toplanacaklar (CSV varsa CSV, yoksa ekranın tam sayfa görüntüsü)
    iki uygulamanın (iOS, Android) onay ve app-ads.txt durumu.
 3. Google Play Console, Sandful: istatistiklerde ülkeye göre yüklemeler; mağaza sayfası ziyaretleri ve dönüşüm;
    Yayın özeti sayfasının görüntüsü.
-4. App Store Connect, Sandful: Analytics'te ülkeye göre ilk kez indirme ve sayfa görüntüleme; Sales'te satışlar.
-5. Apple Ads ve Google Ads: yalnızca etkin kampanya varsa kampanya, anahtar kelime ve arama terimi raporları.
+4. Google Ads: yalnızca etkin kampanya varsa kampanya, anahtar kelime ve arama terimi raporları.
 
 Teslim
 - Google Drive'da "Sandful Reklam" klasörü; içinde haftanın pazartesi tarihiyle bir alt klasör (ör. 2026-12-07).
