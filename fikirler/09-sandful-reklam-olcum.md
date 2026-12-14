@@ -222,4 +222,6 @@ Karar: reklam ve tanıtım işinin sorumlusu bu oturum. Dışarıdan kimseye yet
   (b) Ozer'in Mac'indeki Chrome'da Claude eklentisiyle panelleri bu oturumun kullanması: Ozer izler, para içeren her adımı o onaylar. (b) Ozer'in bilgisayarında kurulum ister ve bu oturumda çalışıp çalışmadığı denenmedi.
 - Bekleyen kararlar: aylık tavan; (a) mı (b) mi.
 - Önkoşullar: 1.2.1 (8) Play'de yayında mı (4 Aralık'ta gönderildi, yönetilen yayınlama açık: onaylandıysa "yayınla" bekliyor olabilir); AdMob'da Android `app-ads.txt` doğrulaması geçti mi.
+- 14 Aralık (devam): Ozer (b)'yi istiyor ("ben panellere tek seferlik giriş yapsam sen ilerletebilirsin"). Kontrol edildi: bu oturuma bağlı bilgisayar ya da paylaşılan klasör yok, tarayıcı aracı da yok; yani şu an buradan panel kullanılamıyor.
+  Bulut ortamındaki tarayıcıya giriş yapılmaz (şifre ve oturum buraya taşınmaz). Denenecek yol: Mac'te Claude masaüstü uygulaması → Ayarlar → Claude Code → Remote Control'den Sandful klasörünü paylaşmak, sonra buradan bağlantı istemek ve tarayıcı araçlarının gelip gelmediğine bakmak. Gelmezse (a) ile devam.
 
