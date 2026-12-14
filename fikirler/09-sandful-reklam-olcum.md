@@ -205,3 +205,21 @@ Yeni olan tek şey Android: orada indirme maliyetini hiç ölçmedik, Google Ads
 
 Önerilen sıra: (1) ölçüm bağlantıları, (2) Play mağaza sayfası deneyi ve kelimeler, (3) videolar ve reklam metinleri, (4) 1.2.1 Play'de yayına girip AdMob doğrulaması geçtikten sonra tavanlı Google Ads denemesi (bütçeyi Ozer belirler), (5) haftalık okuma.
 
+## Reklam işinin devri (14 Aralık 2026, çalışma şekli önerisi; Ozer'in iki kararı bekleniyor)
+
+> Ozer: "Burada Sandful ile ilgili reklamlamaları komple sana devretmek istiyorum. Bunu nasıl ilerletiriz?"
+
+Karar: reklam ve tanıtım işinin sorumlusu bu oturum. Dışarıdan kimseye yetki verilmez (11 Aralık).
+
+- **Buradan yapılanlar (Ozer'den bir şey gerekmeden):** strateji ve bütçe planı, kampanya yapısı, anahtar kelimeler, teklif değerleri, reklam metinleri (EN/TR), videolar ve görseller, mağaza sayfası deneyleri, rakip takibi,
+  haftalık okuma ve bir sonraki haftanın kararları. Hepsi bu dosyaya yazılır.
+- **Buradan yapılamayanlar:** panellere giriş (Google Ads, Apple Ads, AdMob, Play Console, App Store Connect, Firebase), ödeme yöntemi, kampanyayı açıp kapatmak. Şifre istenmez, sohbete yazılmaz.
+- **Para kuralları (öneri):** aylık tavanı Ozer belirler ve aşılmaz; yeni kampanya ve bütçe artışı her seferinde Ozer'in "evet"iyle; kısma ve durdurma önerisi onay beklemeden verilir, Ozer uygular.
+  Her denemenin başında bitiş tarihi ve "şu olursa durdur" koşulu yazılır.
+- **Verinin buraya gelmesi (öneri):** Google Drive'da tek bir `Sandful Reklam` klasörü; Ozer haftada bir dışa aktarımları (Firebase, AdMob, Google Ads, Apple Ads, Play Console, App Store Connect) oraya bırakır, oturum Drive bağlantısıyla okur.
+  Haftalık zamanlanmış bir görev pazartesi günleri klasörü okuyup raporu yazar. Ekran görüntüsüyle sohbet yolu yedek olarak kalır.
+- **Panellerde eller (seçenekler):** (a) bugünkü gibi Ozer tıklar, ama tek tek değer girmek yerine buradan hazırlanan toplu yükleme dosyaları kullanılır (Apple Ads ve Google Ads ikisi de toplu yüklemeyi destekler);
+  (b) Ozer'in Mac'indeki Chrome'da Claude eklentisiyle panelleri bu oturumun kullanması: Ozer izler, para içeren her adımı o onaylar. (b) Ozer'in bilgisayarında kurulum ister ve bu oturumda çalışıp çalışmadığı denenmedi.
+- Bekleyen kararlar: aylık tavan; (a) mı (b) mi.
+- Önkoşullar: 1.2.1 (8) Play'de yayında mı (4 Aralık'ta gönderildi, yönetilen yayınlama açık: onaylandıysa "yayınla" bekliyor olabilir); AdMob'da Android `app-ads.txt` doğrulaması geçti mi.
+
