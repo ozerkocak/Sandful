@@ -98,3 +98,9 @@ Bugün iPhone ABD'de bu oran ~%1 (0,08 $ / 6,50 $). Android'de hiç ölçülmedi
 - Oranı reklam bütçesi değil oyun büyütür. Bugünkü yapı: geçiş reklamı 10. bölümden sonra, oyuncuların ~%40'ı ilk üç bölümde bırakıyor; çoğu oyuncu hiç reklam görmüyor. 1.3'teki kaldıraçlar: ilk bölümlerde hoşgörü, bildirim, Günün şişesi (dönüş), ödüllü yeniden deneme (gelir).
   Geçiş reklamını öne çekmek ya da sıklaştırmak önerilmiyor (sakin oyun; önce ödüllü reklamın etkisi ölçülür).
 - Dürüst beklenti: oran bugün yüzde birkaç. %50 için oyuncu başına gelirin 10 kat civarı artması ya da çok ucuz bir ülke bulunması gerekir. O zamana kadar harcama kazanç değil ölçüm aracıdır.
+
+## 15 Aralık: Duet çalışıyor; Meta girişi kişisel hesapla değil
+
+- Duet önce Ozer'in Mac'indeki Chrome'u istedi (reddedildi), sonra kendi bulut tarayıcısında ilerledi. Girişler o tarayıcıda kalıyor (Anthropic'in yazısına göre; şifreyi ve çerezleri model görmüyor, tarayıcı ayrı bir bulut makinesinde; ürün araştırma önizlemesi).
+- Ozer: otelde (Tiny Town Kuyucak) Meta tarafı kişisel Facebook ile değil, otelin Instagram hesabıyla yürüyor. Sandful'da da aynısı: Duet'in tarayıcısına yalnızca `sandfulgame` Instagram hesabıyla girilir; kişisel Facebook ve otelin hesabı o tarayıcıya girmez.
+- Doğrulanacak: uygulama yükleme hedefli kampanya (yüklemeyi ölçen) Meta'da uygulamanın kaydını ve oyunda Meta SDK'sını ister; kayıt için Facebook hesabı gerekebilir. Yalnızca Instagram hesabıyla yapılabilen: paylaşım, öne çıkarma ve mağaza sayfasına trafik reklamı (yükleme Meta'da görünmez, mağaza sayılarından okunur).
