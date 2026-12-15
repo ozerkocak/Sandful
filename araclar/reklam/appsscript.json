@@ -1,0 +1,11 @@
+{
+  "timeZone": "Europe/Istanbul",
+  "dependencies": {
+    "enabledAdvancedServices": [
+      { "userSymbol": "AnalyticsData", "serviceId": "analyticsdata", "version": "v1beta" },
+      { "userSymbol": "AnalyticsAdmin", "serviceId": "analyticsadmin", "version": "v1beta" }
+    ]
+  },
+  "exceptionLogging": "STACKDRIVER",
+  "runtimeVersion": "V8"
+}

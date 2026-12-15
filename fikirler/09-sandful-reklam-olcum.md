@@ -237,4 +237,7 @@ Karar: reklam ve tanıtım işinin sorumlusu bu oturum. Dışarıdan kimseye yet
   4. **Ozer'le çalışma ritmi:** canlı adım adım yerine haftada tek liste (`uygulamalar/sandful/OZER-YAPILACAKLAR.md`); ekran görüntüsü yalnızca takılınca.
   Yapılanlar: Drive'da `Sandful Reklam` klasörü bu oturumdan oluşturuldu (Drive bağlantısı çalışıyor), içine Duet görev metni kondu. Haftalık zamanlanmış okuma, ilk Duet teslimi gelince kurulacak.
   Duet çalışmazsa (ülke, plan ya da Google'ın giriş engeli): Ozer haftada bir dışa aktarımları elle klasöre bırakır; gerisi aynı.
+- **15 Aralık 2026:** Ozer ölçüm ve reklam panellerinin doğrudan bu oturumca yönetilmesini istedi (oteldeki düzen gibi). Plan ve kurallar: `12-sandful-reklam-otomasyonu.md`. İlk parça yazıldı: `araclar/reklam/ga4-aktarim.gs`.
+  Ayrıca: Apple Ads anahtar kelime tablosundan ilk beş satır okundu (25 Kasım-2 Aralık): `sand art` 28,80 $ / 1.150 gösterim / 14 dokunuş / indirme başına 9,60 $; `sand art game` 23,36 $ / 620 / 13 / 5,84 $; `sand painting` 17,21 $ / 658 / 8 / 5,74 $; `[asmr games]` 8,97 $ / 116 / 5 / 8,97 $; `colored sand` 2,56 $ / 232 / 2 / 2,56 $.
+  Instagram hesabı açılıyor: kullanıcı adı `sandfulgame`, ad "Sandful: Relaxing Sand Art" önerildi.
 

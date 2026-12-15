@@ -1,0 +1,48 @@
+# 12 · Sandful reklam ve ölçüm otomasyonu
+
+> Ozer (15 Aralık 2026): "Kendi otelimizde bütün reklamları AI ile yapıyoruz... bütçe ayarlama... otomatik olarak yapılıyor. Aynı mantıkla bu düzeni Sandful için de oluşturmak istiyorum.
+> Benim giriş yapıp sen tarif ettikten sonra ayarlamam hem uzun sürüyor hem de optimizasyonu sağlamakta zorlanırız. Bu zamana kadar açtığımız Firebase Analytics, Meta vs. hepsini senin yönetmeni istiyorum."
+
+Karar: ölçüm ve reklam panellerini Ozer değil bu oturum yönetir. Ozer her platformda **bir kez** bağlantıyı kurar; sonrası otomatik. Ekran görüntüsüyle adım adım tarif yolu yalnızca kurulumda ve takılınca.
+14 Aralık'taki "Duet rapor toplasın" önerisi yedek yola düştü; asıl yol aşağıdaki doğrudan bağlantılar.
+
+## Nasıl çalışır
+
+| Parça | Bağlantı | Gizli anahtar nerede |
+|---|---|---|
+| Firebase Analytics (iPhone + Android; AdMob geliri ve satın alma dahil) | Ozer'in Google hesabında çalışan küçük bir Apps Script her sabah raporları Drive'daki `Sandful Reklam` klasörüne yazar; oturum Drive bağlantısıyla okur | Hiçbir yerde: betik Google'ın içinde, Ozer'in izniyle çalışır; yalnızca okur |
+| Google Ads (Android uygulama kampanyası) | Google Ads hesabının içinde çalışan betik: raporu Drive'a yazar, Drive'daki komut dosyasını (bütçe, teklif, aç/kapat) uygular | Hiçbir yerde; betikte sabit günlük tavan |
+| Meta (Facebook, Instagram) | Meta'nın reklam API'si; sistem kullanıcısı anahtarı bu oturumun ortamına **güvenli formla** kaydedilir (sohbete yazılmaz, oturum değeri göremez) | Ortamın ağ sırlarında; yalnızca `graph.facebook.com` isteklerine eklenir |
+| Karar ve kayıt | Zamanlanmış görev her gün veriyi okur, kurallara göre değişiklik yapar, depoya günlük yazar, haftada bir özet bildirir | — |
+
+Bulut ortamındaki bu oturum sürekli açık değildir; zamanlanmış görev uyandırır. Ozer'in bilgisayarının açık olması gerekmez.
+
+## Aşamalar
+
+1. **Veri (şimdi).** `araclar/reklam/ga4-aktarim.gs`: günlük kullanıcı, olaylar, bölüm hunisi, reklam olayları, elde tutma, kaynak, sürüm. Ozer'in işi ~5 dk: betiği yapıştırıp bir kez çalıştırmak.
+   Bu aşama reklamdan bağımsız değerli: 1.3 kararları (ilk bölümlerdeki kayıp, ertesi gün dönüşü) artık her gün güncel veriyle verilir.
+2. **Google Ads, Android.** Uygulamaya kod gerekmez (Firebase zaten içinde). Gerekenler: Google Ads hesabı ve ödeme yöntemi (Ozer), Firebase-Google Ads bağlantısı (Ozer, bir kez), betik (buradan). Reklam metinleri ve videolar buradan.
+3. **Meta.** Gerekenler: işletme hesabı, reklam hesabı, Sandful sayfası ve Instagram hesabı (`sandfulgame`, 15 Aralık'ta açılıyor), Meta uygulama kaydı, sistem kullanıcısı anahtarı.
+   Yükleme için optimizasyon uygulamada Meta SDK ister: 1.3 ile eklenir ve iki mağazada gizlilik beyanları güncellenir. SDK'sız yalnızca "bağlantı tıklaması" kampanyası olur; para harcamaya değmez.
+4. **Apple arama reklamları API'si.** Yalnızca Apple'da yeniden reklam kararı çıkarsa.
+
+## Para ve güvenlik kuralları
+
+- **Aylık tavanı Ozer belirler.** Tavanın içinde kampanya açma, bütçe ve teklif değiştirme, durdurma kararlarını oturum kendisi verir ve bildirir; tavanı aşan her şey Ozer'in onayıyla.
+- **Tavan platformda da sabitlenir:** Meta'da hesap harcama sınırı, Google Ads'te betiğin içindeki sınır ve kampanya bütçesi. Oturum ya da betik hata yapsa bile sınır aşılamaz; bu sınırları yalnızca Ozer değiştirir.
+- **En az yetki:** Meta anahtarı yalnızca Sandful reklam hesabına; Analytics betiği salt okunur.
+- **Anahtarlar ayrı bir "Sandful" ortamında** saklanır (Ozer'in diğer projelerinin oturumları görmesin). Depoya, sohbete, Drive'a anahtar girmez.
+- **Her değişiklik depoya yazılır** (`uygulamalar/sandful/magaza/reklam/gunluk.md`): ne değişti, neden, önceki değer.
+- **Durdurma:** Ozer Meta'da anahtarı iptal eder ya da Google Ads'te betiği kapatır; ikisi de tek tık.
+- Her denemenin başında bitiş tarihi ve durdurma koşulu yazılır.
+
+## Dürüst sınırlar
+
+- Otomasyon birim ekonomisini değiştirmez. Bugünkü sayılar: iPhone'da indirme 6,50 $, oyuncu başına gelir ~0,01-0,08 $. Otelde her rezervasyon büyük gelir; burada optimize edilecek değer henüz sentler düzeyinde.
+  Küçük bütçeyle platformların öğrenme eşiği de (haftada onlarca dönüşüm) zor aşılır. Sistem şimdi ölçümü ve küçük denemeleri hızlandırır; asıl getirisi 1.3 geri dönüşü ve geliri yükselttiğinde gelir.
+- App Store Connect ve Apple Ads için otomatik bağlantı şimdilik yok (anahtarın oturumun içinde durması gerekir); iPhone verisi Firebase'den gelir.
+- Betikler burada sahte servislerle sınandı, gerçek hesapta ilk kez Ozer çalıştırınca görülecek; hata olursa `ga4-durum.json` dosyasına yazılır ve buradan okunur.
+
+## Ozer'den bir kez gerekenler
+
+Güncel liste: `uygulamalar/sandful/OZER-YAPILACAKLAR.md`.
