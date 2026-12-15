@@ -65,3 +65,16 @@ Değerlendirme: üçüncü taraf köprü en az uğraştıran ve en "doğrudan" y
 Platform tarafındaki harcama sınırları hangi yol seçilirse seçilsin girilir.
 Reklam metinleri hazır: `uygulamalar/sandful/magaza/reklam/google-ads-metinler.md`.
 
+## 15 Aralık (karar): tarayıcıdan yöneten ajan, üçüncü şirket yok
+
+> Ozer: "Ortağım Chrome'da açmış her şeyi, giriş yapmış; Claude oradan okuyor, yönetiyor, kampanya açıyor, rapor yazıyor. Ben de bu tarz bir şey olsun diyorum; sen her şeyi yönet. Onun yaptığında bilgisayar sürekli açık kalıyor; bunun daha gelişmiş halini yapalım. Araya ikinci, üçüncü şirket sokmaya gerek kalmadan."
+
+Bu karar yukarıdaki iki yolu da değiştirir: üçüncü taraf köprüler (Supermetrics, Windsor vb.) elendi; betik köprüsü yedeğe düştü.
+
+- Ortağın düzeni: Chrome'daki Claude eklentisi. Kendi tarayıcısında, kendi girişleriyle çalışır; bilgisayar açık kalmak zorunda.
+- Bilgisayarsız karşılığı: **Claude Duet** (Anthropic'in; kendi bulut bilgisayarı ve tarayıcısı var, Ozer o tarayıcıda panellere bir kez giriş yapar, izleyip devralabilir; ödeme ve silme gibi işlerde onay ister). Araya Anthropic dışında şirket girmez.
+  Denenmedi; Türkiye'de ve Ozer'in hesabında açık mı, girişler görevler arasında kalıyor mu bilinmiyor. İlk denemede bakılacak.
+- Bu Claude Code oturumunun tarayıcısı yok (giriş yapılacak bir pencere açamaz). İş bölümü: Duet panellerde el; bu oturum oyun, strateji, reklam görselleri ve Duet'in raporlarının yorumu. İkisi Drive'daki `Sandful Reklam` klasöründen konuşur:
+  kılavuz (`uygulamalar/sandful/magaza/reklam/duet-kilavuz.md`, Drive'da "Duet kılavuzu: Sandful reklam ve ölçüm yönetimi") bu oturumdan yazılır, raporlar (`rapor-YYYY-AA-GG`, `gunluk`) Duet'ten gelir.
+- Duet açılmazsa: bu oturum Ozer'in Mac'ine Remote Control ile bağlanıp Claude masaüstü uygulamasının tarayıcısını kullanabilir (ortağın düzeninin aynısı, Mac açıkken). O da denenmedi.
+- Para kuralları aynı: tavan söylenmeden harcama yok; yeni kampanya duraklatılmış kurulur, Ozer onaylar; platformda hesap düzeyinde harcama sınırı girilir.
