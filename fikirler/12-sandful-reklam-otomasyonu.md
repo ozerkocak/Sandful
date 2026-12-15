@@ -110,3 +110,4 @@ Bugün iPhone ABD'de bu oran ~%1 (0,08 $ / 6,50 $). Android'de hiç ölçülmedi
 - 15 Aralık (Meta kurulumu): Instagram bağlanınca `sandfulgame` portföye **tam yetkili** kullanıcı olarak eklenmişti (portföyü silebilecek kadar); Ozer bunu kısmi erişime (Basic, Finance kapalı) indirdi.
   "Sandful" adlı ayrı reklam hesabı açıldı (Disk Clash'inkinden ayrı). `sandfulgame` kullanıcısına atananlar: Sandful reklam hesabı (kampanya yönetimi + performans görüntüleme; hesap yönetimi yok) ve Instagram hesabı.
   Duet Meta'ya yalnızca `sandfulgame` Instagram girişiyle girecek. Kart ve hesap harcama sınırı Ozer'in kendi girişinde kalır. Ders: Instagram'ı portföye bağladıktan sonra Users → People'da verilen yetkiye bakılır.
+- 15 Aralık (karar, Ozer): Meta'daki Sandful reklam hesabı TL; hesap harcama sınırı aylık, 100 doların TL karşılığı ("50 az geliyor bana, 100 yapalım"). Sınırı yalnızca Ozer değiştirir. Duet kılavuzuna 3a bölümü (Meta) eklendi.
