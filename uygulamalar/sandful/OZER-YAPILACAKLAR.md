@@ -13,8 +13,8 @@ Sandful için Ozer'in elinden geçmesi gereken her şey burada, önem sırasıyl
 ## B. Bekleyen kontroller (toplam ~10 dk)
 
 - [x] ~~Play'de 1.2.1 (8) yayında mı?~~ Yayında (15 Aralık'ta mağaza sayfasından doğrulandı).
-- [ ] **Play Console'da mağaza girişine web sitesi ekle:** `https://www.investa.com.tr`. AdMob'un Android doğrulaması bunu bekliyor. Kaydedip incelemeye gönder; onaylanınca Yayın özeti'nden yayınla.
-- [ ] Web sitesi mağaza sayfasında göründükten sonra **AdMob → Uygulamayı doğrula → "Güncellemeleri kontrol edin"**.
+- [x] ~~Play Console'da mağaza girişine web sitesi~~ Eklendi; 15 Aralık'ta mağaza sayfasında görünüyor.
+- [ ] **AdMob → Uygulamayı doğrula → "Güncellemeleri kontrol edin"** (Android). Sonuç birkaç gün sürebilir.
 - [ ] **Firebase → Proje ayarları → Entegrasyonlar:** Google Play bağlı mı? (Android satışları gelir olarak görünsün.)
 
 ## C. Android'de açık işler

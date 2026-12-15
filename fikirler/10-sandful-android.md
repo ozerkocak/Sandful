@@ -115,4 +115,5 @@ Bulut ortamında Android öykünücüsü çalışmıyor; aşağıdakiler ancak t
 - Yapılacak: Play Console'da mağaza girişi iletişim bilgilerine web sitesi `https://www.investa.com.tr` (iPhone'daki Marketing URL ile aynı, kök adres). Mağaza sayfasında göründükten sonra AdMob'da "Güncellemeleri kontrol edin".
 - Aynı okumada görüldü: **1.2.1 (8) Play'de yayında** (sayfada sürüm 1.2.1, "Updated on Dec 4, 2026", yeni sürüm notu).
 - Ders: "beklemekle geçer" demeden önce mağaza sayfasının kendisi okunur. 3 Aralık'ta iPhone'daki gecikmeyle aynı sanıldı, 12 gün boşa beklendi.
+- 15 Aralık 11:15 civarı: Ozer web sitesini ekleyip yayınladı. Mağaza sayfasında doğrulandı: "Website" satırı `https://www.investa.com.tr` olarak görünüyor. Kalan: AdMob'da "Güncellemeleri kontrol edin" ve taramayı beklemek.
 

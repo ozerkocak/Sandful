@@ -37,7 +37,8 @@ Oyunun kaynağı tek: `prototipler/01-kum-sisesi.html`. `npm run build` onu `www
 - [ ] Telefonda deneme (inceleme sürerken): dahili test bağlantısı ilk gün "uygulama bulunamadı" verdi (yeni uygulamada mağaza kaydının yayılması bekleniyor); beklerken deneme APK'sı ile 1–7. maddeler.
 - [x] **1.2.1 (8) paketi**: 4 Aralık 2026'da MacBook'ta imzalandı, Play Console'da üretim sürümü olarak yüklendi ve incelemeye gönderildi (tek uyarı: kod gösterme dosyası yok, zararsız).
 - [x] **1.2.1 (8) Play'de yayında** (15 Aralık 2026'da herkese açık mağaza sayfasından doğrulandı: sürüm 1.2.1, "Updated on Dec 4, 2026", sürüm notu yeni binalar).
-- [ ] **Play mağaza girişine geliştirici web sitesi eklenecek** (`https://www.investa.com.tr`). 15 Aralık'ta sayfada yalnızca destek e-postası ve gizlilik politikası var, "Website" satırı yok; AdMob `app-ads.txt` dosyasını bu adresten bulduğu için Android doğrulaması 12 gündür geçmiyor. Dosyanın kendisi doğru (kök adreste, 200, `text/plain`, bayt bayt aynı).
+- [x] Play mağaza girişine geliştirici web sitesi eklendi (`https://www.investa.com.tr`, 15 Aralık 2026; mağaza sayfasında görünüyor). AdMob `app-ads.txt` dosyasını bu adresten bulur; eksik olduğu için Android doğrulaması 12 gün geçmemişti.
+- [ ] AdMob'da Android uygulamasının doğrulaması ("Güncellemeleri kontrol edin" basıldıktan sonra tarama bekleniyor).
   Önceki not (30 Kasım, Ozer: "bunu Android paketine de ekleyelim"): Mac'te imzalı AAB üretilip Üretim'e yeni sürüm olarak yüklenecek. `7 (1.2)` henüz yayınlanmadıysa onun yerini alır (inceleme yeniden başlar).
 - [ ] Telefonda satın alma ve geri yükleme denemesi (Play'den kurulan sürümle).
 - [ ] **Açık soru (26 Kasım): Android telefonda titreşim gelmedi.** Dahili test bağlantısı açıldı ve oyun telefonda çalışıyor. Henüz ayrılmadı: telefon ayarı mı (Medya/Dokunma titreşimi, pil tasarrufu, Rahatsız etmeyin), oyun mu.
