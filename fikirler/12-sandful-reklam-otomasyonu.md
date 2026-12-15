@@ -107,3 +107,6 @@ Bugün iPhone ABD'de bu oran ~%1 (0,08 $ / 6,50 $). Android'de hiç ölçülmedi
 - 15 Aralık: İnvesta Teknoloji A.Ş. portföyünde "Sandful" Facebook sayfası oluşturuldu (Disk Clash ve travolo.io ile aynı portföy). Kapak ve profil görseli: `uygulamalar/sandful/magaza/sosyal/` (`scripts/sosyal-gorsel.js` üretir).
   Plan: Sandful'a ayrı reklam hesabı ve harcama sınırı; Duet için yalnızca Sandful varlıklarını gören kısmi yetkili kullanıcı. Sırf bunun için ikinci kişisel Facebook profili açılmaz (Meta kuralı; kısıtlama portföye sıçrayabilir).
 - 15 Aralık (devam): Instagram `sandfulgame` açıldı (kategori Oyunlar/Oyuncaklar) ve sayfaya bağlandı; kapak ve profil görseli yüklendi. Sırada: ayrı reklam hesabı, harcama sınırı, Duet kullanıcısı.
+- 15 Aralık (Meta kurulumu): Instagram bağlanınca `sandfulgame` portföye **tam yetkili** kullanıcı olarak eklenmişti (portföyü silebilecek kadar); Ozer bunu kısmi erişime (Basic, Finance kapalı) indirdi.
+  "Sandful" adlı ayrı reklam hesabı açıldı (Disk Clash'inkinden ayrı). `sandfulgame` kullanıcısına atananlar: Sandful reklam hesabı (kampanya yönetimi + performans görüntüleme; hesap yönetimi yok) ve Instagram hesabı.
+  Duet Meta'ya yalnızca `sandfulgame` Instagram girişiyle girecek. Kart ve hesap harcama sınırı Ozer'in kendi girişinde kalır. Ders: Instagram'ı portföye bağladıktan sonra Users → People'da verilen yetkiye bakılır.
