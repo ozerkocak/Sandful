@@ -78,3 +78,23 @@ Bu karar yukarıdaki iki yolu da değiştirir: üçüncü taraf köprüler (Supe
   kılavuz (`uygulamalar/sandful/magaza/reklam/duet-kilavuz.md`, Drive'da "Duet kılavuzu: Sandful reklam ve ölçüm yönetimi") bu oturumdan yazılır, raporlar (`rapor-YYYY-AA-GG`, `gunluk`) Duet'ten gelir.
 - Duet açılmazsa: bu oturum Ozer'in Mac'ine Remote Control ile bağlanıp Claude masaüstü uygulamasının tarayıcısını kullanabilir (ortağın düzeninin aynısı, Mac açıkken). O da denenmedi.
 - Para kuralları aynı: tavan söylenmeden harcama yok; yeni kampanya duraklatılmış kurulur, Ozer onaylar; platformda hesap düzeyinde harcama sınırı girilir.
+
+## 15 Aralık: bütçe tavanı sabit değil, sonuca bağlı (öneri, Ozer'in onayı bekleniyor)
+
+> Ozer: "Aylık limiti geri dönüşlere, reklam yapısına göre beraber dizayn etmeliyiz. En optimum şekilde."
+
+Ölçü tek sayı: **geri dönüş oranı = yüklemenin ilk 7 günde getirdiği gelir (reklam + satın alma) / yükleme başına maliyet**, ülke ve platform bazında.
+Bugün iPhone ABD'de bu oran ~%1 (0,08 $ / 6,50 $). Android'de hiç ölçülmedi.
+
+| Aşama | Ne zaman | Bütçe | Soru |
+|---|---|---|---|
+| 1. Ölçüm | Şimdi | Tek seferlik 50 $ (Android, Türkiye, 5 $/gün, 10 gün) | Yükleme maliyeti, ertesi gün dönüş, ilk üç bölümdeki kayıp, yükleme başına gelir |
+| 2. Sürüm denemesi | Her yeni sürümde (ilki 1.3) | Sürüm başına en çok 50 $, aynı kampanya | Sürüm dönüşü ve geliri iyileştirdi mi (önce/sonra) |
+| 3. Ölçekleme | Bir ülkede oran %50'yi geçince | Günlük bütçe üç günde bir %20 artar, oran düşerse aynı hızla iner; ilk tavan ayda 300 $ | Oran büyürken korunuyor mu |
+| 4. Kendini ödeyen | Oran %100'ü geçince | Tavanı Ozer yeniden belirler | - |
+
+- Aşama 3'e kadar aylık toplam 100 $'ı geçmez. Aşama atlaması Ozer'in onayıyla olur.
+- 50 $'ın gerekçesi: ertesi gün dönüşü ±4-6 puan hassasiyetle ölçmek için 170-300 yükleme gerekir; Türkiye'de Android yükleme maliyeti 0,15-0,30 $ tahmin ediliyor (tahmin; ilk üç günde ölçülecek). Üç gün sonunda 1 $'ın üstündeyse durur.
+- Oranı reklam bütçesi değil oyun büyütür. Bugünkü yapı: geçiş reklamı 10. bölümden sonra, oyuncuların ~%40'ı ilk üç bölümde bırakıyor; çoğu oyuncu hiç reklam görmüyor. 1.3'teki kaldıraçlar: ilk bölümlerde hoşgörü, bildirim, Günün şişesi (dönüş), ödüllü yeniden deneme (gelir).
+  Geçiş reklamını öne çekmek ya da sıklaştırmak önerilmiyor (sakin oyun; önce ödüllü reklamın etkisi ölçülür).
+- Dürüst beklenti: oran bugün yüzde birkaç. %50 için oyuncu başına gelirin 10 kat civarı artması ya da çok ucuz bir ülke bulunması gerekir. O zamana kadar harcama kazanç değil ölçüm aracıdır.
