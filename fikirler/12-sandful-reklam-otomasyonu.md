@@ -46,3 +46,22 @@ Bulut ortamındaki bu oturum sürekli açık değildir; zamanlanmış görev uya
 ## Ozer'den bir kez gerekenler
 
 Güncel liste: `uygulamalar/sandful/OZER-YAPILACAKLAR.md`.
+
+## 15 Aralık (devam): doğrudan bağlayıcılar
+
+> Ozer: "Senin direkt bu programlara girip devamlı analiz, iyileştirme yapacağın bir sistem daha iyi olmaz mı?"
+
+Evet; mümkün olan yerde betik köprüsü yerine **bağlayıcı** (Claude ayarlarından bir kez bağlanan hesap; oturum araç olarak okur ve değiştirir) tercih edilir. Bakıldı (Claude bağlayıcı dizini ve web; hiçbiri denenmedi):
+
+| Platform | Doğrudan yol | Not |
+|---|---|---|
+| Meta reklamları | Meta'nın kendi sunucusu (`mcp.facebook.com/ads`; raporlama, kampanya oluşturma ve düzenleme; Nisan 2026'da çıktığı yazılıyor) | Araya üçüncü taraf girmez. Claude'a özel bağlayıcı olarak eklenir. Doğrulanacak |
+| Google Ads | Google'ın kendi sunucusu var ama kendi makinende çalıştırılıyor ve yazma yetkisi çok sınırlı | Pratikte ya üçüncü taraf bağlayıcı ya da hesabın içindeki betik |
+| Google Analytics (Firebase) | Google'ın kendi sunucusu var, salt okunur, yine kendi makinende çalışır | Pratikte ya üçüncü taraf bağlayıcı ya da yazılan Apps Script |
+| Hepsi tek yerden | Claude dizinindeki üçüncü taraf köprüler: Supermetrics, Windsor.ai (köklü veri şirketleri), Adspirer, Opus Growth (tanınmıyor) | Okuma ve kampanya yönetimi. Ücretli (Windsor ~19 $/ay'dan, sınırlı ücretsiz katman; Supermetrics abonelik ya da deneme). Hesaplara erişimi o şirket tutar |
+
+Değerlendirme: üçüncü taraf köprü en az uğraştıran ve en "doğrudan" yol, ama 11 Aralık'taki "başkasına yetki vermeyelim" kuralına değiyor (kişi değil yazılım, yine de erişim başka bir şirkette durur). Karar Ozer'in.
+Öneri: Meta için resmî bağlayıcı; Google tarafı için otelde kullanılan araç neyse o (zaten ödeniyor ve deneniyorsa); otelde böyle bir araç yoksa önce ücretsiz ve üçüncü tarafsız yol (yazılan betik), Google Ads denemesi büyürse köprü.
+Platform tarafındaki harcama sınırları hangi yol seçilirse seçilsin girilir.
+Reklam metinleri hazır: `uygulamalar/sandful/magaza/reklam/google-ads-metinler.md`.
+
