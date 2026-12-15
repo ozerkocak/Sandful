@@ -104,3 +104,15 @@ Bulut ortamında Android öykünücüsü çalışmıyor; aşağıdakiler ancak t
 - 4 Aralık 12:10 civarı: paket Play Console'a üretim sürümü olarak yüklendi (Play "8 sürüm kodu" olarak okudu), sürüm notları girildi, **incelemeye gönderildi**. Yönetilen yayınlama açık: onaydan sonra Ozer Yayın özeti'nden yayınlayacak.
   Kalanlar: anahtarın ve şifrenin yedeği, Play'den kurulan sürümde satın alma ve geri yükleme denemesi, %15 hizmet ücreti programı, banka hesabı doğrulaması, titreşim.
 
+## 15 Aralık 2026
+
+> Ozer (AdMob "Uygulamayı doğrula" ekranı): "Bu kısım hâlâ böyle bekliyor."
+
+- Bu sefer beklemekle geçmeyecek; sebep bulundu. Bulut ortamına `play.google.com` ve şirket sitesi için erişim izni alındı (Ozer onayladı) ve iki taraf buradan okundu:
+  - `app-ads.txt` doğru: `https://www.investa.com.tr/app-ads.txt` ve `https://investa.com.tr/app-ads.txt` Google robotu kimliğiyle 200, `text/plain`, 59 bayt, satır AdMob'un gösterdiğiyle bayt bayt aynı.
+  - **Play mağaza sayfasında geliştirici web sitesi yok.** "App support" bölümünde yalnızca destek e-postası ve gizlilik politikası var. AdMob dosyayı mağaza girişindeki web sitesinin alan adında arar; adres olmayınca bulamıyor.
+    iPhone'da aynı iş Marketing URL ile çözülmüştü (9-17 Kasım). `play-metinleri.md`'de web sitesi yazılıydı ama Play Console'a girilmemiş.
+- Yapılacak: Play Console'da mağaza girişi iletişim bilgilerine web sitesi `https://www.investa.com.tr` (iPhone'daki Marketing URL ile aynı, kök adres). Mağaza sayfasında göründükten sonra AdMob'da "Güncellemeleri kontrol edin".
+- Aynı okumada görüldü: **1.2.1 (8) Play'de yayında** (sayfada sürüm 1.2.1, "Updated on Dec 4, 2026", yeni sürüm notu).
+- Ders: "beklemekle geçer" demeden önce mağaza sayfasının kendisi okunur. 3 Aralık'ta iPhone'daki gecikmeyle aynı sanıldı, 12 gün boşa beklendi.
+

@@ -1,6 +1,6 @@
 # Ozer'in yapılacakları (tek liste)
 
-Sandful için Ozer'in elinden geçmesi gereken her şey burada, önem sırasıyla. Yeni iş çıkınca buraya eklenir, biten işaretlenir. Son güncelleme: 14 Aralık 2026.
+Sandful için Ozer'in elinden geçmesi gereken her şey burada, önem sırasıyla. Yeni iş çıkınca buraya eklenir, biten işaretlenir. Son güncelleme: 15 Aralık 2026.
 
 ## A. Reklam devri: bir kerelik kurulum (~30 dk)
 
@@ -12,8 +12,9 @@ Sandful için Ozer'in elinden geçmesi gereken her şey burada, önem sırasıyl
 
 ## B. Bekleyen kontroller (toplam ~10 dk)
 
-- [ ] **Play Console → Yayın özeti:** 1.2.1 (8) onaylandı mı? "Yayınlanmaya hazır olan değişiklikler" varsa yayınla (4 Aralık'ta gönderildi, yönetilen yayınlama açık).
-- [ ] **AdMob:** Android uygulamasında `app-ads.txt` doğrulaması geçti mi?
+- [x] ~~Play'de 1.2.1 (8) yayında mı?~~ Yayında (15 Aralık'ta mağaza sayfasından doğrulandı).
+- [ ] **Play Console'da mağaza girişine web sitesi ekle:** `https://www.investa.com.tr`. AdMob'un Android doğrulaması bunu bekliyor. Kaydedip incelemeye gönder; onaylanınca Yayın özeti'nden yayınla.
+- [ ] Web sitesi mağaza sayfasında göründükten sonra **AdMob → Uygulamayı doğrula → "Güncellemeleri kontrol edin"**.
 - [ ] **Firebase → Proje ayarları → Entegrasyonlar:** Google Play bağlı mı? (Android satışları gelir olarak görünsün.)
 
 ## C. Android'de açık işler
