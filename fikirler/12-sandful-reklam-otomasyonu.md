@@ -112,3 +112,11 @@ Bugün iPhone ABD'de bu oran ~%1 (0,08 $ / 6,50 $). Android'de hiç ölçülmedi
   Duet Meta'ya yalnızca `sandfulgame` Instagram girişiyle girecek. Kart ve hesap harcama sınırı Ozer'in kendi girişinde kalır. Ders: Instagram'ı portföye bağladıktan sonra Users → People'da verilen yetkiye bakılır.
 - 15 Aralık (karar, Ozer): Meta'daki Sandful reklam hesabı TL; hesap harcama sınırı aylık, 100 doların TL karşılığı ("50 az geliyor bana, 100 yapalım"). Sınırı yalnızca Ozer değiştirir. Duet kılavuzuna 3a bölümü (Meta) eklendi.
 - 15 Aralık (düzeltme): Ozer Meta hesap harcama sınırını aylık 15.000 TL girdi (100 $ konuşulmuştu; kur bu oturumda bilinmiyor, bilinen kurlarla 100 $'ın epey üstünde). Emniyet sınırı olarak kayda geçti; kampanya bütçeleri ayrıca onaylanır.
+
+## 16 Aralık: Duet'in ilk kampanyaları (Duet'in mesajından; panellerden doğrulanmadı)
+
+- Duet iki kampanya açtığını bildirdi; ikisi de 28 Aralık'ta başlıyor, 6 Ocak'ta bitiyor, henüz harcama yok.
+  Google Android Türkiye: günlük 250 TL, en çok 49 $. Apple Ads iOS Türkiye: günlük 2 $, en çok 18 $.
+- Duet'in andığı aylık tavan 75 $; 8 $'ı Meta'ya ayrılmış, Meta ertelendi (açık iş).
+- Kılavuzla fark: kılavuz "yeni kampanya duraklatılmış kurulur, Ozer onaylar" ve "Apple Ads yalnızca okuma" diyordu. Kampanyalar başlangıç tarihli ve açık. Ozer Duet'e doğrudan onay verdiyse kılavuz buna göre güncellenecek; teyit bekleniyor.
+- Duet apple.com için ikinci kez giriş formu gösterdi; Apple Ads oturumu zaten açık olduğundan gerek yok ("Şimdi değil").
