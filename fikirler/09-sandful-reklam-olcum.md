@@ -241,3 +241,24 @@ Karar: reklam ve tanıtım işinin sorumlusu bu oturum. Dışarıdan kimseye yet
   Ayrıca: Apple Ads anahtar kelime tablosundan ilk beş satır okundu (25 Kasım-2 Aralık): `sand art` 28,80 $ / 1.150 gösterim / 14 dokunuş / indirme başına 9,60 $; `sand art game` 23,36 $ / 620 / 13 / 5,84 $; `sand painting` 17,21 $ / 658 / 8 / 5,74 $; `[asmr games]` 8,97 $ / 116 / 5 / 8,97 $; `colored sand` 2,56 $ / 232 / 2 / 2,56 $.
   Instagram hesabı açılıyor: kullanıcı adı `sandfulgame`, ad "Sandful: Relaxing Sand Art" önerildi.
 
+
+## Ajansın Disk Clash ölçüm kurulumundan Sandful'a alınacaklar (16 Aralık 2026)
+
+> Ozer: "Disk Clash için bir firmayla reklam anlaşması yaptık. Bu şekilde ilerliyor. Sandful için buradan ilham alacağımız bir şey varsa alalım, fikir olarak uygulayalım."
+
+Ajansın Disk Clash geliştiricilerine gönderdiği kurulum yazısı (15 Aralık) Sandful'un durumuyla karşılaştırıldı. Olay listesi tablosu okunamadı (erişim yok).
+
+| Ajansın istediği | Sandful'da durum | Karar / öneri |
+|---|---|---|
+| Firebase SDK, iki platform | Var (1.2'den beri) | - |
+| Bölüm olayları, standart adlarla | `level_start`, `level_end` var; Firebase'in önerdiği `level_name` ve `success` parametreleri yok | 1.3'te iki parametre eklenir (mevcut parametreler kalır) |
+| Kilometre taşı olayları (`level_5/10/20`, bir kez) | Yok | **Şimdi, güncelleme gerekmeden:** Analytics'te `level_end`'den `level_3`, `level_10`, `level_20` türetilir; `level_10` önemli olay. Sandful'da 3 (erken kayıp eşiği), 10 (1. dünya bitti, reklam başlıyor), 20 (2. dünya bitti). Duet kılavuzu 6a. 1.3'te oyundan "ilk geçişte bir kez" olarak da gönderilir |
+| Meta SDK, iki platform, otomatik olaylar | Yok | **Karar gerekli (1.3):** Meta'da yüklemeyi ölçen ve ona göre optimize eden kampanya bunsuz olmaz. Bedeli: Meta'da uygulama kaydı, gizlilik politikası ve mağaza veri beyanlarının güncellenmesi, uçtan uca test. Öneri: 1.3'te önce Android |
+| Satın alma: sunucuda makbuz doğrulama + Meta CAPI | Sunucu yok; tek ürün (Reklamsız) | **Alınmıyor.** Tek ürün ve bu gelir düzeyi için sunucu kurmaya değmez; satın alma Firebase'in otomatik olayıyla ve (gelirse) Meta SDK olayıyla ölçülür |
+| iOS'ta ATT penceresi (ilk bölümden sonra) | Yok; karar "ATT yok, kişiselleştirilmemiş reklam" (`08-sandful-1-2.md`) | Karar duruyor. Not: ATT'ye evet diyen oyuncuda reklam geliri artabilir; oyuncu başına gelir çok düşükken yeniden bakılabilir. Ozer isterse 1.3'te tartışılır |
+| SKAdNetwork / AdAttributionKit | Info.plist'te reklam ağı kimlikleri var | Meta SDK gelirse onun kimlikleri eklenir |
+| AB için rıza ekranı (UMP), sonucu Firebase ve Meta'ya iletme | UMP var (8. bölümden sonra, ana ekranda) | Meta SDK gelirse rıza sonucu ona da iletilir |
+| Reklamdan önce: zor bölümlerin ve bozuk mekaniğin düzeltilmesi | İlk üç bölümde ~%40 kayıp biliniyor; düzeltme 1.3'te | Aynı mantık bütçe kademelerinde var: 28 Aralık denemesi taban ölçümü, asıl harcama 1.3'ten sonra |
+| Ödüllü reklam, mutlu anda puan isteme, günlük ödül, harcanacak içerik | Ödüllü reklam ve puan isteme var (5. bölüm, 3 yıldız); günlük içerik 1.3'te (Günün şişesi); satılık tema yok | Tema satışı şimdilik yok (oyunda para birimi yok) |
+| Test kanalı, DebugView, Events Manager erişimi | Ajans yok; Duet panellerde | Kampanyadan önce Android olaylarının geldiği doğrulanır (Duet kılavuzu 6a.1) |
+| Video kurgusu için kreatif kütüphane (yazı tipi, logo, simge, varlıklar, sesler) | Dağınık (mağaza görselleri, `sosyal/`) | Bu oturumda tek klasörde toplanır; reklam videoları bunun üstüne üretilir |

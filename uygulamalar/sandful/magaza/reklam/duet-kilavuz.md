@@ -78,6 +78,22 @@ Etkin kampanya varken ayrıca her gün: harcama tavana göre nerede, yükleme ba
    - Durdurma koşulu: üç gün sonunda yükleme başına maliyet 1 $'ın üstündeyse durdur ve yaz.
    - Amaç kazanç değil veri: Android'de yükleme maliyeti ve ilk üç bölümdeki kayıp.
 
+### 6a. Kampanyalar başlamadan (28 Aralık'tan önce) ölçüm hazırlığı
+
+Bunlar harcama içermez; yalnızca Firebase / Google Analytics ayarıdır. Her birini yaptıktan sonra `gunluk` belgesine yaz.
+
+1. Android verisi geliyor mu: Analytics'te platform = Android için son 7 günde `first_open`, `level_start`, `level_end` sayıları. Sıfırsa dur ve Ozer'e yaz (kampanya ölçülemez).
+2. Kilometre taşı olayları: Analytics yönetiminde olay oluşturma ("Create event") ile, mevcut `level_end` olayından üç yeni olay türet:
+   - `level_3`: `event_name` = `level_end` ve `level` = 3
+   - `level_10`: `event_name` = `level_end` ve `level` = 10
+   - `level_20`: `event_name` = `level_end` ve `level` = 20
+   Parametreler kaynaktan kopyalansın. Olay oluşturma ekranı bu koşulları kabul etmezse zorlamadan yaz.
+3. `level_10` olayını önemli olay (key event) olarak işaretle; sayım "oturum başına bir kez".
+4. Google Ads'te `level_3` ve `level_10` dönüşümlerini içe aktar, **ikincil** (yalnızca gözlem) olarak bırak. Kampanyanın optimizasyon hedefi yükleme olarak kalır; hedefi değiştirme.
+5. Haftalık rapora ekle: kampanyadan gelen yüklemelerin kaçı `level_3` ve `level_10`'a ulaştı; ülke ve platform bazında.
+
+Neden: oyuncuların ~%40'ı ilk üç bölümde bırakıyor, reklam 10. bölümden sonra başlıyor. Yükleme sayısı tek başına bir şey söylemez; 10. bölüme ulaşan oyuncunun maliyeti asıl ölçüdür.
+
 ## 7. Reklam metinleri
 
 Türkçe başlıklar (en çok 30 karakter): Kumu Dök, Manzara Olsun · Rahatlatan Kum Sanatı Oyunu · Süre Yok. Acele Yok. · 130 Sakin Kum Sahnesi · Dök, Nefes Al, Rahatla
