@@ -120,3 +120,16 @@ Bugün iPhone ABD'de bu oran ~%1 (0,08 $ / 6,50 $). Android'de hiç ölçülmedi
 - Duet'in andığı aylık tavan 75 $; 8 $'ı Meta'ya ayrılmış, Meta ertelendi (açık iş).
 - Kılavuzla fark: kılavuz "yeni kampanya duraklatılmış kurulur, Ozer onaylar" ve "Apple Ads yalnızca okuma" diyordu. Kampanyalar başlangıç tarihli ve açık. Ozer Duet'e doğrudan onay verdiyse kılavuz buna göre güncellenecek; teyit bekleniyor.
 - Duet apple.com için ikinci kez giriş formu gösterdi; Apple Ads oturumu zaten açık olduğundan gerek yok ("Şimdi değil").
+
+## 17 Aralık: Meta testi için oyun videosu
+
+- Duet Meta testi için dikey oyun videosu istedi (1080×1920, 10-20 sn, ilk 2 saniyede renkli kum dökülsün, sessiz ya da ticari kullanıma açık müzik).
+  Önerdiği test: toplam en çok 250 TL, Türkiye, 25 Aralık bitiş, duraklatılmış kurulur; "Yayınla"ya Ozer basar.
+- Video bu oturumda oyunun kendisinden üretildi: `uygulamalar/sandful/magaza/reklam/video/sandful-tr-gunbatimi-1080x1920.mp4`
+  (8. bölüm Gün batımı, tohum 8, kusursuz bot, 1,3 kat hız; 19,5 sn, 30 kare/sn, sessiz; %96 ve 3 yıldızla bitiyor, sonda kapanış kartı "Kumu dök, manzara olsun. / Ücretsiz indir").
+  İngilizce eşi aynı klasörde (`sandful-en-…`; ipucu satırı gizli, `IPUCU=0`). Üretici: `uygulamalar/sandful/scripts/reklam-video.js` (başka bölüm, tohum ve dil için yeniden koşulur).
+- Yöntem (ders): SwiftShader saniyede ~1 kare verdiği için gerçek zamanlı kayıt olmaz. Oyun `freeze` ile durdurulur, her video karesi için `__game.run(n)` ile adım atılır,
+  CSS animasyonları (`document.getAnimations()`) video saatine çekilir, kare tek tek yakalanır, ffmpeg birleştirir. Tohum `seed=N` ile sabitlenince koşu birebir tekrarlanır.
+- Arayüz Türkçe olan video yalnızca Türkiye hedefli reklamda kullanılır; diğer ülkelere İngilizcesi.
+- Drive bağlayıcısı çağrı başına en çok ~7,5 MB dosya taşıyor; 8,7 MB'lık video Drive'a bu oturumdan yüklenemedi. Ozer'e dosya olarak gönderildi.
+- Ses: şimdilik sessiz. Oyunun kendi sentez sesi (dökülme, bitiş) videoya eklenebilir; istenirse ayrı iş.

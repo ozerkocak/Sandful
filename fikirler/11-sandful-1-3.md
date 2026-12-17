@@ -150,3 +150,8 @@ Serbest atölye: Ozer'in kararına göre 1.3'e ya da sonrasına. Topluluk: oyunc
   Kayık çıkarıldı (dik yüzde süs bloğu katmanları bozuyordu). Sınır: kum, öne devrilen dalga kıvrımını yapamaz; tanınırlık çizgilerden, köpükten ve küçük Fuji'den geliyor.
   Botlar: kusursuz %93, insan %77 (1 yıldız), dağınık %48: bu haliyle zor; Galeri'nin zorluk ayarı ayrıca yapılacak.
 
+
+## 17 Aralık: reklam videosu çekerken görülen yerleşim hatası (1.3'te düzeltilecek)
+
+- 360 nokta genişlikte (yaygın Android genişliği) İngilizce uzun ipuçları 3 satıra taşıyor ve geri al / üfle düğmelerinin alt kenarının altına giriyor (8. bölüm Sunset'te görüldü; Türkçesi 2 satır, sığıyor).
+  `#hint` ekranın altına sabit, düğmelerle arasında pay yok. Çözüm adayı: ipucu 2 satırı geçince yazıyı küçült ya da düğmeleri ipucunun yüksekliği kadar yukarı al. Diğer dillerde ve bölümlerde de taranacak.
