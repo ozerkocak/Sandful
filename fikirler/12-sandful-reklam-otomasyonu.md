@@ -126,11 +126,16 @@ Bugün iPhone ABD'de bu oran ~%1 (0,08 $ / 6,50 $). Android'de hiç ölçülmedi
 - Duet Meta testi için dikey oyun videosu istedi (1080×1920, 10-20 sn, ilk 2 saniyede renkli kum dökülsün, sessiz ya da ticari kullanıma açık müzik).
   Önerdiği test: toplam en çok 250 TL, Türkiye, 25 Aralık bitiş, duraklatılmış kurulur; "Yayınla"ya Ozer basar.
 - Video bu oturumda oyunun kendisinden üretildi: `uygulamalar/sandful/magaza/reklam/video/sandful-tr-gunbatimi-1080x1920.mp4`
-  (8. bölüm Gün batımı, tohum 8, kusursuz bot, 1,3 kat hız; 19,5 sn, 30 kare/sn, sessiz; %96 ve 3 yıldızla bitiyor, sonda kapanış kartı "Kumu dök, manzara olsun. / Ücretsiz indir").
+  (8. bölüm Gün batımı, tohum 8, kusursuz bot, 1,3 kat hız; 19,5 sn, 30 kare/sn, oyunun kendi sesiyle; %96 ve 3 yıldızla bitiyor, sonda kapanış kartı "Kumu dök, manzara olsun. / Ücretsiz indir").
   İngilizce eşi aynı klasörde (`sandful-en-…`; ipucu satırı gizli, `IPUCU=0`). Üretici: `uygulamalar/sandful/scripts/reklam-video.js` (başka bölüm, tohum ve dil için yeniden koşulur).
 - Yöntem (ders): SwiftShader saniyede ~1 kare verdiği için gerçek zamanlı kayıt olmaz. Oyun `freeze` ile durdurulur, her video karesi için `__game.run(n)` ile adım atılır,
   CSS animasyonları (`document.getAnimations()`) video saatine çekilir, kare tek tek yakalanır, ffmpeg birleştirir. Tohum `seed=N` ile sabitlenince koşu birebir tekrarlanır.
 - Arayüz Türkçe olan video yalnızca Türkiye hedefli reklamda kullanılır; diğer ülkelere İngilizcesi.
 - Drive bağlayıcısı çağrı başına en çok ~7,5 MB dosya taşıyor; 8,7 MB'lık video Drive'a bu oturumdan yüklenemedi. Ozer'e dosya olarak gönderildi.
   18 Aralık (Ozer: "hafif kopyayı yükle"): Türkçe videonun 5,7 MB'lık kopyası (aynı çözünürlük ve süre, biraz daha sıkı kodlama) Drive'daki "Sandful Reklam" klasörüne aynı adla yüklendi. Depodaki 8,7 MB'lık dosya asıl kopya.
-- Ses: şimdilik sessiz. Oyunun kendi sentez sesi (dökülme, bitiş) videoya eklenebilir; istenirse ayrı iş.
+- Ses (18 Aralık; Ozer: "videolarda ses duyamadım"): ilk sürüm sessizdi. İki videoya oyunun kendi sesi eklendi: gerçek kum kaydı, marimba ezgisi, bitiş akoru, yıldız notaları; hepsi oyunun kendi kaydı ve sentezi, dışarıdan müzik yok.
+  Yöntem: aynı tohumlu koşu 3D'siz ikinci kez oynatılır; oyunun `AudioContext`'i `OfflineAudioContext` ile değiştirilir ve her video karesinde `suspend` ile durdurulup adım atılır, böylece sesler görüntüyle aynı ana düşer
+  (iki koşuda sonuç karesi aynı: 470; betik tutmazsa durur). Yıldız sesleri oyunda gerçek saatli zamanlayıcıyla çaldığı için sonuç karesinde elle sıralanır.
+  Düzey +10 dB yükseltildi: -14 LUFS, tepe -3,8 dBFS (oyun içi düzey -25 LUFS). Kum 0,3. saniyede başlıyor, kapanış kartı sessiz. `YALNIZ_SES=1` kareleri yeniden çekmeden sesi yeniler.
+  Bu oturumda ses dinlenemiyor; düzey ve spektrum ölçüldü, kulakla Ozer bakacak.
+  Drive'a sesli hafif kopya ayrıca yüklendi (`sandful-tr-gunbatimi-sesli-1080x1920.mp4`, 6,1 MB); önceki sessiz kopya da klasörde duruyor.
