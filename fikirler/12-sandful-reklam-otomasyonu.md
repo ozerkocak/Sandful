@@ -139,3 +139,13 @@ Bugün iPhone ABD'de bu oran ~%1 (0,08 $ / 6,50 $). Android'de hiç ölçülmedi
   Düzey +10 dB yükseltildi: -14 LUFS, tepe -3,8 dBFS (oyun içi düzey -25 LUFS). Kum 0,3. saniyede başlıyor, kapanış kartı sessiz. `YALNIZ_SES=1` kareleri yeniden çekmeden sesi yeniler.
   Bu oturumda ses dinlenemiyor; düzey ve spektrum ölçüldü, kulakla Ozer bakacak.
   Drive'a sesli hafif kopya ayrıca yüklendi (`sandful-tr-gunbatimi-sesli-1080x1920.mp4`, 6,1 MB); önceki sessiz kopya da klasörde duruyor.
+
+## 18 Aralık: Meta testi taslağı (Duet'in mesajından; panelden doğrulanmadı)
+
+- Duet taslağı kurdu, yayınlanmadı. Meta, mağaza bağlantısını "trafik" kampanyasında kabul etmedi (yalnızca "uygulama tanıtımı" amacında).
+  Duet'in iki yolu: (1) bağlantısız video izlenme, 250 TL, Türkiye, Android; (2) uygulama tanıtımı: Sandful'un Meta for Developers'a kaydı gerekir, SDK olmadığı için yükleme yine sayılmaz.
+- Taslaktaki farklar: bitiş 22 Aralık (Meta günde en az 51,42 TL istiyor), video 3,4 MB'a sıkıştırılmış, 19,5 sn (Meta en çok 15 sn öneriyor), Meta'nın yapay zekâ eklemeleri kapalı.
+- Öneri (bu oturum): video izlenme. 250 TL ile yükleme ölçülmez; bu test yalnızca videonun ilgi tutup tutmadığını gösterir
+  (3 saniye izlenme oranı, ortalama izlenme süresi, 15 saniyeyi gören oranı, izlenme başı maliyet). Play Console'daki Türkiye artışı bu bütçede gürültüden ayrılmaz, sonuç diye okunmaz.
+  Uygulama tanıtımı Ocak'a, Meta SDK'lı sürüme kalır; bunun için 1.3'e Meta SDK kararı gerekiyor (hâlâ açık). Ocak için 15 saniyelik kurgu da hazırlanacak.
+- Karar Ozer'in; "Yayınla"ya o basar.
