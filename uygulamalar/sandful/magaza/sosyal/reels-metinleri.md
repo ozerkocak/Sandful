@@ -37,3 +37,12 @@ Sandful is free on the App Store and Google Play.
 - Kapak: dolu şişenin göründüğü kare (15. saniye civarı).
 - Ücretli ortaklık etiketi kapalı.
 - Reklam bu gönderi üzerinden kurulursa gönderi silinmez; açıklama değiştirilirse reklam yeniden incelemeye girebilir.
+
+## Profil (bio) ve mağaza bağlantıları (18 Aralık 2026)
+
+Instagram açıklamasındaki bağlantıya tıklanmaz; mağaza bağlantıları profildeki bağlantı alanına girer. Reklam olmayan gönderilerde açıklamanın sonuna "Download: link in bio." eklenir.
+
+- Bio: `Relaxing sand art game. Pour sand, make art. Free on iPhone & Android.`
+- App Store: `https://apps.apple.com/app/id6822243071`
+- Google Play: `https://play.google.com/store/apps/details?id=com.investateknoloji.sandful`
+- 18 Aralık kararı (öneri, Ozer sordu): profilde önce İngilizce video; Türkçe video yalnızca Türkiye reklamında, Drive'daki dosyadan.
