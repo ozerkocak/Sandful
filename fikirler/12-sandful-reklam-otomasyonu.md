@@ -132,4 +132,5 @@ Bugün iPhone ABD'de bu oran ~%1 (0,08 $ / 6,50 $). Android'de hiç ölçülmedi
   CSS animasyonları (`document.getAnimations()`) video saatine çekilir, kare tek tek yakalanır, ffmpeg birleştirir. Tohum `seed=N` ile sabitlenince koşu birebir tekrarlanır.
 - Arayüz Türkçe olan video yalnızca Türkiye hedefli reklamda kullanılır; diğer ülkelere İngilizcesi.
 - Drive bağlayıcısı çağrı başına en çok ~7,5 MB dosya taşıyor; 8,7 MB'lık video Drive'a bu oturumdan yüklenemedi. Ozer'e dosya olarak gönderildi.
+  18 Aralık (Ozer: "hafif kopyayı yükle"): Türkçe videonun 5,7 MB'lık kopyası (aynı çözünürlük ve süre, biraz daha sıkı kodlama) Drive'daki "Sandful Reklam" klasörüne aynı adla yüklendi. Depodaki 8,7 MB'lık dosya asıl kopya.
 - Ses: şimdilik sessiz. Oyunun kendi sentez sesi (dökülme, bitiş) videoya eklenebilir; istenirse ayrı iş.
