@@ -25,11 +25,15 @@ Karar (15 Aralık): panelleri Claude kendi tarayıcısından yönetsin; bilgisay
 ### 4. Meta
 
 - [x] İşletme portföyü, Sandful reklam hesabı (TL), Sandful sayfası, Instagram `sandfulgame`, Duet'in kısıtlı girişi (15 Aralık).
-- [ ] **Meta SDK için uygulama kaydı (1.3, Android):** developers.facebook.com'da kendi girişinle Sandful için bir uygulama aç, Android platformunu ekle
-  (paket adı `com.investateknoloji.sandful`), İnvesta Teknoloji portföyüne ve Sandful reklam hesabına bağla. Sonra **App ID** ile **Client token**'ı bu oturuma yaz
-  (ikisi de uygulamanın içine gömülen, gizli olmayan değerler). **App Secret'ı hiçbir yere yazma.** Ekranları görmedim; takıldığın yerde ekran görüntüsü at.
-- [ ] Kimlikler girilince: deneme sürümünü telefonda aç, `ANDROID.md` 8. bölümdeki maddelere bak.
-- [ ] 1.3 Android yüklenmeden önce: gizlilik politikasının yeni halini siteye koy (taslak `magaza/gizlilik-politikasi.md` sonunda).
+- [ ] **Meta SDK için uygulama kaydı (1.3):** developers.facebook.com'da kendi girişinle (ekranları görmedim; takıldığın yerde ekran görüntüsü at):
+  1. Sandful için yeni bir uygulama aç; İnvesta Teknoloji işletme portföyüne bağla.
+  2. Android platformunu ekle: paket adı `com.investateknoloji.sandful`, mağaza Google Play.
+  3. iOS platformunu ekle: Bundle ID `com.investateknoloji.sandful`, App Store ID `6822243071`.
+  4. Uygulamayı Sandful reklam hesabına (1042713595547844) bağla ki o hesaptan uygulama kampanyası kurulabilsin.
+  5. **App ID** ile **Client token**'ı (ayarların gelişmiş bölümünde olmalı) bu oturuma yaz. İkisi de uygulamanın içine gömülen, gizli olmayan değerler. **App Secret'ı hiçbir yere yazma.**
+- [ ] Kimlikler girilince: Android deneme sürümünü telefonda aç (`ANDROID.md` 8. bölüm); Mac'te iPhone'u derle (`TESTFLIGHT.md` 8. bölüm, Swift kodu ilk kez orada derlenecek).
+- [ ] Karar: iPhone'da App Store gizlilik beyanı "takip: hayır" kalsın mı, yoksa iPhone'da Meta SDK'sı ertelensin mi (ayrıntı `fikirler/09`).
+- [ ] 1.3 yüklenmeden önce: gizlilik politikasının yeni halini siteye koy (taslak `magaza/gizlilik-politikasi.md` sonunda).
 
 Yedek (şimdilik gerekmiyor): `araclar/reklam/ga4-aktarim.gs` (Analytics'i her gün Drive'a yazan betik). Duet panelleri okuyamazsa kurulur.
 

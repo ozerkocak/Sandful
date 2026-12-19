@@ -90,12 +90,12 @@ Investa Teknoloji Anonim Şirketi, Gülbahçe Mahallesi, İçmeler Caddesi D:B05
 
 ## 1.3 taslağı (henüz yayında değil): Meta SDK paragrafı
 
-1.3 Android yüklenmeden önce "Kullanım istatistikleri"nden sonra eklenir; "Paylaşım" paragrafına Meta ve bağlantısı eklenir, tarih güncellenir. `site/privacy.html` de o zaman değişir.
+1.3 yüklenmeden önce "Kullanım istatistikleri"nden sonra eklenir; "Paylaşım" paragrafına Meta ve bağlantısı eklenir, tarih güncellenir. `site/privacy.html` de o zaman değişir.
 
-**Reklam ölçümü (Android, 1.3 sürümünden itibaren).**
+**Reklam ölçümü (1.3 sürümünden itibaren).**
 
-Oyunun Android sürümü, Facebook ve Instagram'daki reklamlarımızın kaç yüklemeye yol açtığını ölçmek için Meta'nın yazılım geliştirme kitini (Meta SDK) kullanır. Bu amaçla Meta; cihazınızın reklam kimliğini, Oyunun yüklendiğini ve açıldığını, 3., 10. ve 20. bölümü ilk kez bitirdiğinizi ve satın alma yapılıp yapılmadığını alabilir. Reklam onayı penceresinin gösterildiği bölgelerde (Avrupa Ekonomik Alanı, Birleşik Krallık, İsviçre) Meta SDK çalıştırılmaz. iPhone sürümünde Meta SDK yoktur. Reklam kimliğinizi Android ayarlarından sıfırlayabilir ya da silebilirsiniz. Meta'nın gizlilik politikası: facebook.com/privacy/policy (https://www.facebook.com/privacy/policy).
+Oyun, Facebook ve Instagram'daki reklamlarımızın kaç yüklemeye yol açtığını ölçmek için Meta'nın yazılım geliştirme kitini (Meta SDK) kullanır. Bu amaçla Meta; Android'de cihazınızın reklam kimliğini, Oyunun yüklendiğini ve açıldığını, 3., 10. ve 20. bölümü ilk kez bitirdiğinizi ve satın alma yapılıp yapılmadığını alabilir. Reklam onayı penceresinin gösterildiği bölgelerde (Avrupa Ekonomik Alanı, Birleşik Krallık, İsviçre) Meta SDK çalıştırılmaz. iPhone'da takip izni istenmez ve reklam kimliği toplanmaz. Android'de reklam kimliğinizi ayarlardan sıfırlayabilir ya da silebilirsiniz. Meta'nın gizlilik politikası: facebook.com/privacy/policy (https://www.facebook.com/privacy/policy).
 
-**Ad measurement (Android, from version 1.3).**
+**Ad measurement (from version 1.3).**
 
-The Android version of the Game uses Meta's software development kit (Meta SDK) to measure how many installs our ads on Facebook and Instagram lead to. For this purpose Meta may receive your device's advertising ID, the fact that the Game was installed and opened, that you finished level 3, 10 or 20 for the first time, and whether a purchase was made. The Meta SDK is not run in regions where the ad consent window is shown (European Economic Area, United Kingdom, Switzerland). The iPhone version does not include the Meta SDK. You can reset or delete your advertising ID in Android settings. Meta's privacy policy: facebook.com/privacy/policy (https://www.facebook.com/privacy/policy).
+The Game uses Meta's software development kit (Meta SDK) to measure how many installs our ads on Facebook and Instagram lead to. For this purpose Meta may receive, on Android, your device's advertising ID, the fact that the Game was installed and opened, that you finished level 3, 10 or 20 for the first time, and whether a purchase was made. The Meta SDK is not run in regions where the ad consent window is shown (European Economic Area, United Kingdom, Switzerland). On iPhone the Game does not ask for tracking permission and does not collect the advertising identifier. On Android you can reset or delete your advertising ID in settings. Meta's privacy policy: facebook.com/privacy/policy (https://www.facebook.com/privacy/policy).

@@ -32,8 +32,8 @@ function sahte(cfg){const _now=Date.now.bind(Date);window.__skew=0;Date.now=()=>
    prepareRewardVideoAd:o=>{log.push('AdMob.prepareReward');ad.opts.push(o);return ad.fail?Promise.reject(new Error('no fill')):Promise.resolve({adUnitId:o.adId});},
    showInterstitial:()=>{log.push('AdMob.showInterstitial');return Promise.resolve();},
    showRewardVideoAd:()=>{log.push('AdMob.showReward');return new Promise(res=>{ad.rewardRes=res;});}}};
- // Meta köprüsü yalnızca Android paketinde var; kimlik girilmemişse (metaKimlik:false) açılmaz
- window.__metaEv=[];if(cfg.platform==='android')P.Meta={ayarla:o=>{log.push('Meta.ayarla:'+!!(o&&o.acik));const k=cfg.metaKimlik!==false;return Promise.resolve({acik:!!(o&&o.acik)&&k,kimlik:k});},
+ // Meta köprüsü iki pakette de var (metaYok: köprüsüz eski paket); kimlik girilmemişse (metaKimlik:false) açılmaz
+ window.__metaEv=[];if(!cfg.metaYok)P.Meta={ayarla:o=>{log.push('Meta.ayarla:'+!!(o&&o.acik));const k=cfg.metaKimlik!==false;return Promise.resolve({acik:!!(o&&o.acik)&&k,kimlik:k});},
   olay:o=>{window.__metaEv.push([o.ad,o.p]);return Promise.resolve();}};
  if(cfg.native!==false)window.Capacitor={isNativePlatform:()=>true,getPlatform:()=>cfg.platform||'ios',Plugins:P};}
 async function launch(cfg={}){const b=await chromium.launch();const ctx=await b.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true,locale:cfg.locale||'tr-TR'});
@@ -253,7 +253,7 @@ async function launch(cfg={}){const b=await chromium.launch();const ctx=await b.
   ok('Yeni metinlerin İngilizcesi var (Türkçe harfli satır yok)',r.trHarf.length===0&&r.ceviri.length===0,[r.trHarf.slice(0,4),r.ceviri]);
   ok('Sürüm yazısına 5 dokunuşta tanı satırları açılır',r.tani===4,r.tani);
   ok('Önizleme testinde sayfa hatası yok',errs.length===0,errs.slice(0,3));await b.close();}
- // Meta SDK kuralları (1.3, yalnızca Android): rıza gerekmeyen ülkede açılır, kilometre taşları ilk geçişte bir kez gider
+ // Meta SDK kuralları (1.3): rıza gerekmeyen ülkede açılır, kilometre taşları ilk geçişte bir kez gider
  {const {b,p,errs}=await launch({platform:'android',isaret:'magaza'});
   const r=await p.evaluate(async()=>{const o={};await bekle(100);o.ayar=[cnt('Meta.ayarla:true'),cnt('Meta.ayarla:false'),META.acik];
    for(let k=0;k<3;k++)bitir(k);o.uc=JSON.stringify(__metaEv);bitir(2);bitir(1);o.tekrar=__metaEv.length;
@@ -275,6 +275,12 @@ async function launch(cfg={}){const b=await chromium.launch();const ctx=await b.
   const r=await p.evaluate(async()=>{await bekle(100);for(let k=0;k<3;k++)bitir(k);return [META.acik,__metaEv.length];});
   ok('Meta kimliği girilmemişse köprü kapalı kalır, olay gitmez',r[0]===false&&r[1]===0,r);await b.close();}
  {const {b,p,errs}=await launch({env:'Production'});
+  const r=await p.evaluate(async()=>{await bekle(100);for(let k=0;k<3;k++)bitir(k);bitir(2);return [META.acik,cnt('Meta.ayarla:true'),cnt('Meta.ayarla:false'),JSON.stringify(__metaEv)];});
+  ok('iPhone, rıza gerekmeyen ülke: Meta açılır, 3. bölümde bir olay gider',r[0]===true&&r[1]===1&&r[2]===0&&r[3]==='[["fb_mobile_tutorial_completion",{"fb_success":"1"}]]',r);ok('iPhone Meta testinde sayfa hatası yok',errs.length===0,errs.slice(0,3));await b.close();}
+ {const {b,p,errs}=await launch({env:'Production',consent:{status:'REQUIRED',isConsentFormAvailable:true,canRequestAds:false,privacyOptionsRequirementStatus:'REQUIRED'}});
+  const r=await p.evaluate(async()=>{await bekle(100);for(let k=0;k<3;k++)bitir(k);return [META.acik,cnt('Meta.ayarla:true'),__metaEv.length];});
+  ok('iPhone, AB: Meta açılmaz',r[0]===false&&r[1]===0&&r[2]===0,r);await b.close();}
+ {const {b,p,errs}=await launch({env:'Production',metaYok:true});
   const r=await p.evaluate(async()=>{await bekle(100);for(let k=0;k<3;k++)bitir(k);return [META.acik,cnt('Meta.ayarla:true')+cnt('Meta.ayarla:false'),__metaEv.length];});
-  ok('iPhone\'da Meta köprüsü yok: hiçbir çağrı yapılmaz',r[0]===false&&r[1]===0&&r[2]===0,r);ok('iPhone Meta testinde sayfa hatası yok',errs.length===0,errs.slice(0,3));await b.close();}
+  ok('Köprüsüz pakette (eski sürüm) hiçbir Meta çağrısı yapılmaz, hata olmaz',r[0]===false&&r[1]===0&&r[2]===0&&errs.length===0,[r,errs.slice(0,2)]);await b.close();}
  const bad=results.filter(x=>!x.ok);console.log('\n'+(results.length-bad.length)+'/'+results.length+' geçti');process.exit(bad.length?1:0);})();

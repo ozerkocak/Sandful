@@ -156,6 +156,6 @@ Serbest atölye: Ozer'in kararına göre 1.3'e ya da sonrasına. Topluluk: oyunc
 - 360 nokta genişlikte (yaygın Android genişliği) İngilizce uzun ipuçları 3 satıra taşıyor ve geri al / üfle düğmelerinin alt kenarının altına giriyor (8. bölüm Sunset'te görüldü; Türkçesi 2 satır, sığıyor).
   `#hint` ekranın altına sabit, düğmelerle arasında pay yok. Çözüm adayı: ipucu 2 satırı geçince yazıyı küçült ya da düğmeleri ipucunun yüksekliği kadar yukarı al. Diğer dillerde ve bölümlerde de taranacak.
 
-## 19 Aralık: Meta SDK 1.3'e girdi (yalnızca Android)
+## 19 Aralık: Meta SDK 1.3'e girdi (Android ve iPhone)
 
-Ozer onayladı ("meta sdk ekle 1.3e"). Kurallar ve ayrıntı: `09-sandful-reklam-olcum.md` → "Meta SDK (1.3, yalnızca Android)". Kod oyun dosyasında ve Android paketinde hazır; kimlikler girilince ve telefonda denenince tamamlanır.
+Ozer onayladı ("meta sdk ekle 1.3e"). Kurallar ve ayrıntı: `09-sandful-reklam-olcum.md` → "Meta SDK (1.3, yalnızca Android)". Kod oyun dosyasında, Android paketinde ve iPhone için yerel eklentide hazır; kimlikler girilince ve telefonda denenince tamamlanır. iPhone tarafı Mac'te hiç derlenmedi; App Store gizlilik beyanı kararı açık.

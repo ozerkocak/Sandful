@@ -291,3 +291,18 @@ Neden: Meta, SDK olmadan yüklemeyi sayamıyor; 18 Aralık'taki 250 TL'lik test 
   **Sınanamayan:** telefonda çalışması (öykünücü yok). Telefonda bakılacaklar `ANDROID.md`'de.
 - **Firebase'deki `level_3/10/20`:** hâlâ Analytics'teki türetme kuralından geliyor; oyun Firebase'e ayrı kilometre taşı göndermiyor (çift sayım olmasın). Oyundan göndermeye geçilirse türetme kuralları kaldırılır.
 - **Gizlilik politikası:** 1.3 Android yüklenmeden önce güncellenir; taslak `magaza/gizlilik-politikasi.md` sonunda.
+
+### 19 Aralık (aynı gün, ek): iPhone tarafı da eklendi
+
+> Ozer'in başka bir Claude sohbetinden onayıyla gelen istek: "Android ve iOS için Meta SDK'yı ekle... Mağazaya yeni sürüm göndermeden önce bana sor."
+
+Yukarıdaki "yalnızca Android" kapsamı genişledi; kurallar iki platformda aynı (rıza gerekmeyen ülkede açılır, kendiliğinden açılmaz, kimlik boşken kapalı, üç kilometre taşı).
+
+- **iPhone'da nasıl:** `uygulamalar/sandful/eklentiler/sandful-meta` adlı yerel Capacitor eklentisi (Swift, `facebook-ios-sdk` 19.0.1, yalnız `FacebookCore`). `npx cap sync ios` onu kendisi bağlıyor (`CapApp-SPM/Package.swift` ve eklenti sınıf listesi bulutta üretilip doğrulandı).
+  Kimlikler `ios/App/App/Info.plist`'te (`FacebookAppID`, `FacebookClientToken`; şimdilik boş).
+- **Takip izni (ATT) yine yok**, reklam kimliği (IDFA) toplanmıyor (`FacebookAdvertiserIDCollectionEnabled` = false). Meta iPhone'da yüklemeyi Apple'ın toplu bildirimiyle (SKAdNetwork) sayar; Meta'nın iki SKAdNetwork kimliği Info.plist'te zaten vardı.
+- **Derlenemedi:** Swift kodu bulutta derlenemiyor. API adları SDK'nın 19.0.1 kaynağından tek tek doğrulandı, ama ilk gerçek derleme Ozer'in Mac'inde olacak (`TESTFLIGHT.md` 8. bölüm).
+- **Açık karar (App Store gizlilik beyanı):** Meta'nın iPhone SDK'sı kendi gizlilik bildiriminde "takip için kullanılır" diyor (cihaz kimliği, `ep1.facebook.com`). Biz takip izni istemediğimiz için iPhone o adresi kendisi engelliyor ve fiilen takip olmuyor;
+  yine de paket bu bildirimi taşıyor, mağazadaki beyanımız ise "takip: hayır". Çoğu uygulama böyle yayında, ama Apple incelemesinde soru çıkabilir. iPhone'a göndermeden önce Ozer'e sorulacak: beyan "takip: hayır" kalsın mı, iPhone'da Meta SDK'sı ertelensin mi.
+  Ertelemek tek satır: `package.json`'dan `sandful-meta` çıkarılır, `cap sync ios` yeniden koşulur.
+- **Yayın kuralı:** Ozer sormadan mağazaya (App Store, Play) yeni sürüm gönderilmez.

@@ -163,7 +163,7 @@ Bütün metinler, görsellerin yerleri ve beyan cevapları `magaza/play-metinler
 
 ## 8 · Meta SDK (1.3): kimlikler ve telefonda bakılacaklar
 
-Kurallar: `fikirler/09-sandful-reklam-olcum.md` → "Meta SDK". Bulutta derlendi ve sahte köprüyle sınandı; **telefonda hiç çalıştırılmadı**.
+Kurallar: `fikirler/09-sandful-reklam-olcum.md` → "Meta SDK" (iPhone tarafı: `TESTFLIGHT.md` 8. bölüm). Bulutta derlendi ve sahte köprüyle sınandı; **telefonda hiç çalıştırılmadı**.
 
 1. Kimlikler: Meta for Developers'ta Sandful uygulaması açılınca App ID ve Client token `android/app/src/main/res/values/meta.xml`'e yazılır (App Secret değil). Boşken SDK açılmaz.
 2. Deneme APK'sı ya da iç test sürümü telefona kurulur, oyun açılır (internet açık, Türkiye'de).

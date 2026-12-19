@@ -123,6 +123,16 @@ Uygulama Bilgileri'nde **Türkçe** yerelleştirmeyi ekle; ad her dilde aynı ka
 14. **Ekran görüntüleri ve metinler:** eski 7 görüntüyü sil, `magaza/ekran-goruntuleri/en/` ve `tr/` içindeki 8 yeni görüntüyü 01 → 08 sırasıyla sürükle.
     Açıklama, tanıtım metni ve "What's New" metinlerini İngilizce ve Türkçe sayfaya yapıştır. Satın alma ürününün **Review Screenshot** alanına `magaza/satin-alma-inceleme.png`.
 
+### 8. 1.3: Meta SDK (iPhone'da ilk kez; bulutta derlenemedi)
+
+Kurallar: `fikirler/09-sandful-reklam-olcum.md` → "Meta SDK". iPhone tarafı `eklentiler/sandful-meta` adlı yerel eklenti; Swift kodu **hiç derlenmedi**, ilk derleme burada.
+
+1. `sh scripts/ios-hazirla.sh` (her zamanki gibi). Xcode açılınca paketleri çözerken ilk kez `facebook-ios-sdk`'yı indirir (birkaç dakika sürebilir).
+2. Önce yalnızca derle (Product → Build). Hata çıkarsa hata satırının ekran görüntüsünü gönder; yükleme yapma.
+3. Derlenirse telefonda çalıştır: oyun eskisi gibi açılmalı. Kimlikler boşken Meta SDK hiç devreye girmez; bu adım yalnızca "paket bozulmadı mı"yı gösterir.
+4. Kimlikler girildikten sonra (Info.plist: `FacebookAppID`, `FacebookClientToken`): telefonda aç, Meta Events Manager'da iOS uygulamasında yükleme ve açılış görünmeli; 3. bölüm ilk kez bitince "Complete tutorial".
+5. TestFlight'a ya da mağazaya göndermeden önce bu oturuma sor (App Store gizlilik beyanı kararı açık). `CURRENT_PROJECT_VERSION` sıradaki: 8.
+
 ### Sorunlar
 
 - **Xcode'da `Missing package product 'app_CapacitorApp'`** (9 Kasım 2026, depo yeni klasöre klonlandıktan sonra): File > Packages > **Reset Package Caches**, "Resolving packages" bitince Product > **Clean Build Folder**, sonra Archive. Olmazsa Xcode kapalıyken `rm -rf ~/Library/Developer/Xcode/DerivedData/App-*` ve `sh scripts/ios-hazirla.sh`.

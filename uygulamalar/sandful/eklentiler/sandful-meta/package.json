@@ -1,0 +1,15 @@
+{
+  "name": "sandful-meta",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sandful: Meta (Facebook) SDK köprüsü, iPhone tarafı. Android tarafı uygulamanın içinde (android/.../MetaPlugin.java).",
+  "files": [
+    "ios/Plugin/",
+    "Package.swift"
+  ],
+  "capacitor": {
+    "ios": {
+      "src": "ios"
+    }
+  }
+}
