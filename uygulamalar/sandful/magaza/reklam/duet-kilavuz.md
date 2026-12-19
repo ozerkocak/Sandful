@@ -91,6 +91,9 @@ Bunlar harcama içermez; yalnızca Firebase / Google Analytics ayarıdır. Her b
 3. `level_10` olayını önemli olay (key event) olarak işaretle; sayım "oturum başına bir kez".
 4. Google Ads'te `level_3` ve `level_10` dönüşümlerini içe aktar, **ikincil** (yalnızca gözlem) olarak bırak. Kampanyanın optimizasyon hedefi yükleme olarak kalır; hedefi değiştirme.
 5. Haftalık rapora ekle: kampanyadan gelen yüklemelerin kaçı `level_3` ve `level_10`'a ulaştı; ülke ve platform bazında.
+6. Okurken: `level_3/10/20` oyunun gönderdiği olaylar değil, Analytics'te `level_end`'den türetilir ve **kuralın kurulduğu günden sonrasını** sayar; geçmişe işlemez.
+   Bu yüzden "bölüm bitiren herkes" ile kıyaslanmaz. Doğru sağlama: kuralın kurulduğu günün ertesinden başlayan aynı tarih aralığında,
+   `level_end` olup `level` = 3 olan kullanıcı sayısı ile `level_3` kullanıcı sayısı eşit olmalı. Bölüm yeniden oynanınca olay yine gelir; olay sayısına değil kullanıcı sayısına bak.
 
 Neden: oyuncuların ~%40'ı ilk üç bölümde bırakıyor, reklam 10. bölümden sonra başlıyor. Yükleme sayısı tek başına bir şey söylemez; 10. bölüme ulaşan oyuncunun maliyeti asıl ölçüdür.
 

@@ -262,3 +262,10 @@ Ajansın Disk Clash geliştiricilerine gönderdiği kurulum yazısı (15 Aralık
 | Ödüllü reklam, mutlu anda puan isteme, günlük ödül, harcanacak içerik | Ödüllü reklam ve puan isteme var (5. bölüm, 3 yıldız); günlük içerik 1.3'te (Günün şişesi); satılık tema yok | Tema satışı şimdilik yok (oyunda para birimi yok) |
 | Test kanalı, DebugView, Events Manager erişimi | Ajans yok; Duet panellerde | Kampanyadan önce Android olaylarının geldiği doğrulanır (Duet kılavuzu 6a.1) |
 | Video kurgusu için kreatif kütüphane (yazı tipi, logo, simge, varlıklar, sesler) | Dağınık (mağaza görselleri, `sosyal/`) | Bu oturumda tek klasörde toplanır; reklam videoları bunun üstüne üretilir |
+
+### 19 Aralık: "level_3 herkeste tetiklenmiyor" notu (Duet) hata değil
+
+- Duet: 108 kişi bölüm bitirmiş, `level_3` yalnızca 11 kişide. Kod kontrol edildi: oyun `level_3` göndermez; `level_end` her bölüm bitişinde (`saveResult`) `level` = bölüm numarası (1'den başlar) ile gider.
+  `level_3` Analytics'te Duet'in 16 Aralık'tan sonra kurduğu türetme kuralından geliyor; türetilen olay geçmişe işlemez, ayrıca yalnızca 3. bölümü bitirenleri sayar. 108 (herhangi bir bölümü bitirenler, uzun aralık) ile kıyas yanlış.
+- Sağlama Duet'e verildi: kuraldan sonraki aynı aralıkta `level_end` + `level` = 3 kullanıcıları ile `level_3` kullanıcıları eşit mi. Eşit değilse kuralın koşulu yanlıştır (kod değil).
+- 1.3'te oyun kilometre taşlarını kendisi, ilk geçişte bir kez gönderecek; o zaman yeniden oynama sayımı şişirmez.
