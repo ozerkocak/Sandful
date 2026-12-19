@@ -22,9 +22,14 @@ Karar (15 Aralık): panelleri Claude kendi tarayıcısından yönetsin; bilgisay
 
 - [ ] Mac'te Claude masaüstü uygulaması → Ayarlar → Claude Code → Remote Control'ü aç, bir klasör paylaş. Bu oturum Mac'e bağlanıp uygulamanın tarayıcısından panelleri yönetir (ortağının düzeninin aynısı; fark: Mac açıkken çalışır). Denenmedi.
 
-### 4. Meta — 1.3 ile
+### 4. Meta
 
-- [ ] İşletme hesabı, reklam hesabı, Sandful sayfası, Instagram `sandfulgame`. Giriş yine Duet'in tarayıcısından.
+- [x] İşletme portföyü, Sandful reklam hesabı (TL), Sandful sayfası, Instagram `sandfulgame`, Duet'in kısıtlı girişi (15 Aralık).
+- [ ] **Meta SDK için uygulama kaydı (1.3, Android):** developers.facebook.com'da kendi girişinle Sandful için bir uygulama aç, Android platformunu ekle
+  (paket adı `com.investateknoloji.sandful`), İnvesta Teknoloji portföyüne ve Sandful reklam hesabına bağla. Sonra **App ID** ile **Client token**'ı bu oturuma yaz
+  (ikisi de uygulamanın içine gömülen, gizli olmayan değerler). **App Secret'ı hiçbir yere yazma.** Ekranları görmedim; takıldığın yerde ekran görüntüsü at.
+- [ ] Kimlikler girilince: deneme sürümünü telefonda aç, `ANDROID.md` 8. bölümdeki maddelere bak.
+- [ ] 1.3 Android yüklenmeden önce: gizlilik politikasının yeni halini siteye koy (taslak `magaza/gizlilik-politikasi.md` sonunda).
 
 Yedek (şimdilik gerekmiyor): `araclar/reklam/ga4-aktarim.gs` (Analytics'i her gün Drive'a yazan betik). Duet panelleri okuyamazsa kurulur.
 

@@ -857,9 +857,9 @@ function finaleStep(){const f=T-finT;
  else if(f>2.6)waveY=-9;
  if(f>=2.75&&!snapped){snapped=true;saveResult();}
  if(f>=2.85&&!resultShown){resultShown=true;state='result';showResult();}}
-function saveResult(){const r=SAVE.lv[LV]||{p:0,s:0};const p=Math.round(pct);
+function saveResult(){const ilk=!SAVE.lv[LV],r=SAVE.lv[LV]||{p:0,s:0};const p=Math.round(pct);
  if(p>=r.p){const im=snapshot();if(im)r.img=im;r.p=p;}r.s=Math.max(r.s||0,finalStars);SAVE.lv[LV]=r;rk().b++;persist();
- OLC.ev('level_end',Object.assign(olcB(),{pct:p,stars:finalStars,sec:Math.round(T),undo:kulU,puff:kulP}));OLC.oz('levels_done',Object.keys(SAVE.lv).length);}
+ OLC.ev('level_end',Object.assign(olcB(),{pct:p,stars:finalStars,sec:Math.round(T),undo:kulU,puff:kulP}));OLC.oz('levels_done',Object.keys(SAVE.lv).length);if(ilk)META.tas(LV+1);}
 function showResult(){
  const p=Math.round(pct),s=finalStars;
  $('rTitle').textContent=t(['Şişe hazır','Güzel bir şişe','Çok güzel!','Kusursuz şişe!'][s]);
@@ -1989,6 +1989,14 @@ const simdi=()=>Date.now(),gunAd=()=>new Date().toISOString().slice(0,10),olcB=(
 // Ölçüm (Firebase Analytics): kişisel veri yok; sadece bölüm ve oyun olayları
 const OLC={ev(ad,p){try{if(window.__olc)window.__olc.push([ad,p||{}]);if(PLG.FirebaseAnalytics)PLG.FirebaseAnalytics.logEvent({name:ad,params:p||{}}).catch(()=>{});}catch(e){}},
  oz(k,v){try{if(PLG.FirebaseAnalytics)PLG.FirebaseAnalytics.setUserProperty({key:k,value:String(v)}).catch(()=>{});}catch(e){}}};
+// Meta SDK (1.3, yalnızca Android; köprü uygulamadaki MetaPlugin): Meta reklamları yüklemeyi sayabilsin diye.
+// Yalnızca rıza gerekmeyen ülkede açılır (UMP durumu NOT_REQUIRED); AB'de, rıza bilgisi alınamayınca ve AdMob yokken kapalı kalır, Meta'ya istek gitmez.
+// Kilometre taşları bölüm ilk kez bitince bir kez gider; Meta'nın standart olay adlarıyla (reklamda hedef seçilebilsin diye üçü ayrı olay).
+const META_TAS={3:['fb_mobile_tutorial_completion',{fb_success:'1'}],10:['fb_mobile_level_achieved',{fb_level:'10'}],20:['fb_mobile_achievement_unlocked',{fb_description:'level_20'}]};
+const META={acik:false,
+ async ayarla(){const M=PLG.Meta;if(!M)return;const ok=!!REK.onay&&REK.onay.status==='NOT_REQUIRED';try{const r=await M.ayarla({acik:ok});META.acik=!!(r&&r.acik);}catch(e){META.acik=false;}},
+ ev(ad,p){try{if(META.acik&&PLG.Meta)PLG.Meta.olay({ad,p:p||{}}).catch(()=>{});}catch(e){}},
+ tas(n){const m=META_TAS[n];if(m)META.ev(m[0],m[1]);}};
 // reklam sayacı kayıtta durur: t son reklamın zamanı, b son geçiş reklamından beri biten bölüm, n bugünkü geçiş reklamı, top toplam
 const rk=()=>{const g=gunAd();if(!SAVE.rk||typeof SAVE.rk!=='object')SAVE.rk={t:0,b:0,g,n:0,top:0};if(SAVE.rk.g!==g){SAVE.rk.g=g;SAVE.rk.n=0;}return SAVE.rk;};
 const izinVar=o=>!!o&&o.canRequestAds!==false&&o.status!=='REQUIRED';
@@ -1999,10 +2007,11 @@ const REK={test:false,oto:false,izin:false,onay:null,gY:false,oY:false,acik:fals
   try{REK.oto=await SAT.denemeOrtami();}catch(e){}if(!BIRIM_VAR)REK.oto=true;REK.test=REK.oto||!!SAVE.rt; // TestFlight ve inceleme: Google'ın test reklamları (SAVE.rt: tanı ekranından elle)
   try{await A.initialize({});}catch(e){return;}
   try{REK.onay=await A.requestConsentInfo({});REK.izin=izinVar(REK.onay);}catch(e){REK.izin=false;} // onay bilgisi alınamadıysa bu oturumda reklam istenmez
+  META.ayarla();
   REK.hazirla();setTexts();},
  // Avrupa onay penceresi: açılışta değil, reklamların başlamasına yakın ve ana ekranda
  async onayGoster(){if(!PLG.AdMob||!REK.onay||REK.onaySoruldu||SAVE.rs||REK.onay.status!=='REQUIRED'||!REK.onay.isConsentFormAvailable||Object.keys(SAVE.lv).length<REKLAM.onayBolum)return;
-  REK.onaySoruldu=true;try{REK.onay=await PLG.AdMob.showConsentForm();REK.izin=izinVar(REK.onay);}catch(e){}REK.hazirla();setTexts();},
+  REK.onaySoruldu=true;try{REK.onay=await PLG.AdMob.showConsentForm();REK.izin=izinVar(REK.onay);}catch(e){}META.ayarla();REK.hazirla();setTexts();},
  gizlilikGerek(){return !!(PLG.AdMob&&REK.onay&&REK.onay.privacyOptionsRequirementStatus==='REQUIRED');},
  hazirla(){if(!PLG.AdMob||!REK.izin||SAVE.rs)return;if(!REK.oY)REK.yukle('odul');if(!REK.gY&&Object.keys(SAVE.lv).length>=REKLAM.ilkBolum-2)REK.yukle('gecis');},
  yukle(tur){const A=PLG.AdMob;if(!A||REK.yukleniyor[tur])return;REK.yukleniyor[tur]=true;

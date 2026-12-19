@@ -40,6 +40,8 @@ dependencies {
     androidTestImplementation "androidx.test.ext:junit:$androidxJunitVersion"
     androidTestImplementation "androidx.test.espresso:espresso-core:$androidxEspressoCoreVersion"
     implementation project(':capacitor-cordova-android-plugins')
+    // Meta SDK (yalnızca olay ve yükleme ölçümü; giriş ve paylaşım modülleri yok). Köprü: MetaPlugin.java
+    implementation 'com.facebook.android:facebook-core:19.0.1'
 }
 
 apply from: 'capacitor.build.gradle'

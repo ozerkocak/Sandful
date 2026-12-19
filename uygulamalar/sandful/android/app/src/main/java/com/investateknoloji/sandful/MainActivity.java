@@ -13,6 +13,9 @@ public class MainActivity extends BridgeActivity {
         // Mağazadan (iç test dahil) kurulan sürüm "magaza" yazar: deneyen kişi tanı ekranındaki "Deneme reklamı" düğmesini açar.
         boolean deneme = (getApplicationInfo().flags & ApplicationInfo.FLAG_DEBUGGABLE) != 0;
         getSharedPreferences("CapacitorStorage", MODE_PRIVATE).edit().putString("sandful_ortam", deneme ? "sandbox" : "magaza").apply();
+        // Meta SDK köprüsü (yalnızca Android). Önceki oturumda izin verilmişse SDK etkinlik başlamadan açılır.
+        registerPlugin(MetaPlugin.class);
+        MetaPlugin.erkenBaslat(getApplication());
         super.onCreate(savedInstanceState);
     }
 }

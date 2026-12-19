@@ -32,6 +32,8 @@ Sandful oyununun deposu (`ozerkocak/Sandful`, önceki adı Game-Ideas); rahatlat
   Bulut ortamında derlenir: Android SDK `/opt/android-sdk` (yoksa `dl.google.com`'dan komut satırı araçları + `platforms;android-36` + `build-tools;36.0.0`),
   `ANDROID_HOME=/opt/android-sdk ./gradlew assembleDebug --max-workers=2`. Maven Central vekil üzerinden 429 verirse bekleyip yeniden dene. Öykünücü çalışmaz (KVM yok).
   Yükleme anahtarı ve şifreleri depoya girmez.
+- Meta SDK (1.3'ten beri, yalnızca Android): köprü `android/app/src/main/java/.../MetaPlugin.java`, oyunda `META`; kimlikler `android/app/src/main/res/values/meta.xml` (boşken kapalı).
+  Yalnızca rıza gerekmeyen ülkede açılır, kendiliğinden açılmaz; kurallar `fikirler/09-sandful-reklam-olcum.md`. App Secret depoya ve sohbete girmez.
 
 ## Test
 

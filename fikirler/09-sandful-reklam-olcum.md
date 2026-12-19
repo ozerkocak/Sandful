@@ -269,3 +269,25 @@ Ajansın Disk Clash geliştiricilerine gönderdiği kurulum yazısı (15 Aralık
   `level_3` Analytics'te Duet'in 16 Aralık'tan sonra kurduğu türetme kuralından geliyor; türetilen olay geçmişe işlemez, ayrıca yalnızca 3. bölümü bitirenleri sayar. 108 (herhangi bir bölümü bitirenler, uzun aralık) ile kıyas yanlış.
 - Sağlama Duet'e verildi: kuraldan sonraki aynı aralıkta `level_end` + `level` = 3 kullanıcıları ile `level_3` kullanıcıları eşit mi. Eşit değilse kuralın koşulu yanlıştır (kod değil).
 - 1.3'te oyun kilometre taşlarını kendisi, ilk geçişte bir kez gönderecek; o zaman yeniden oynama sayımı şişirmez.
+
+## Meta SDK (1.3, yalnızca Android): karar ve kurallar (19 Aralık 2026)
+
+> Ozer (19 Aralık): "meta sdk ekle 1.3e"
+
+Neden: Meta, SDK olmadan yüklemeyi sayamıyor; 18 Aralık'taki 250 TL'lik test bu yüzden yalnızca video izlenme olarak kurulabildi. Ocak'taki ölçümlü "uygulama tanıtımı" kampanyası SDK'lı sürüme bağlı.
+
+- **Kapsam:** yalnızca Android. iPhone'da ATT penceresi yok kararı duruyor; ATT'siz Meta SDK'nın getirisi az, App Store gizlilik beyanını da değiştirir. iPhone sonraya.
+- **Ne eklendi:** `com.facebook.android:facebook-core:19.0.1` (yalnız ölçüm çekirdeği; giriş ve paylaşım yok) ve uygulamanın içinde küçük bir köprü (`MetaPlugin.java`, oyunda `META`). Üçüncü bir Capacitor eklentisi yok.
+- **Ne zaman açılır:** yalnızca Google'ın rıza hizmeti "rıza gerekmez" dediğinde (UMP durumu `NOT_REQUIRED`; Türkiye böyle).
+  AB, Birleşik Krallık ve İsviçre'de (rıza penceresi çıkan yerlerde) 1.3'te **hiç açılmaz**, pencerede "kabul" dense bile: pencere Google'ın, Meta'ya verilen rızayı ondan okumak ayrı iş. Rıza bilgisi alınamazsa (internet yok) o oturumda açılmaz.
+  Sonuç: Meta'da ölçümlü kampanya şimdilik AB dışına yapılır.
+- **Kendiliğinden açılmaz:** SDK'nın açılış sağlayıcısı (`FacebookInitProvider`) manifestten çıkarıldı; oyun "aç" demeden Meta'ya tek istek gitmez. İzin bir kez verilince saklanır, sonraki açılışlarda SDK etkinlik başlamadan açılır (oturumlar ancak böyle sayılıyor). İlk açılışta yükleme bildirilir, o ilk oturum sayılmayabilir.
+- **Reklam kimliği:** Meta'ya gider (`meta.xml`'de `meta_reklam_kimligi` = true). Firebase'de kapalıydı; burada açık, çünkü Meta reklam tıklamasını yüklemeyle bununla eşleştiriyor. Play'de reklam kimliği beyanı zaten "Reklam + Analiz". Kapatmak tek satır.
+- **Olaylar:** yükleme ve oturum (SDK kendisi), artı üç kilometre taşı, bölüm **ilk kez** bitince bir kez; reklamda hedef seçilebilsin diye üçü ayrı standart olay:
+  3. bölüm `fb_mobile_tutorial_completion`, 10. bölüm `fb_mobile_level_achieved` (`fb_level` 10), 20. bölüm `fb_mobile_achievement_unlocked` (`level_20`). Satın alma elle gönderilmiyor.
+- **İzinler:** pakete yeni izin girmedi. SDK'nın eklediği `ACCESS_ADSERVICES_CUSTOM_AUDIENCE` (yeniden pazarlama kitlesi) çıkarıldı; diğer reklam izinleri AdMob'la zaten vardı (birleşmiş manifestte 12 izin, öncesiyle aynı).
+- **Kimlikler:** `android/app/src/main/res/values/meta.xml` (App ID ve Client token; ikisi de uygulamaya gömülen, gizli olmayan değerler; App Secret hiçbir yere yazılmaz). Boşken SDK hiç açılmaz; şu an boş, Ozer Meta for Developers'a kaydedince girilecek.
+- **Sınananlar:** `testler/sandful-para.js`'e sahte köprüyle 12 madde eklendi (Android'de açılır, AB'de açılmaz, kimlik yokken açılmaz, iPhone'da çağrı yok, kilometre taşları bir kez). Android paketi bulutta derlendi (SDK'nın gerçek sınıflarıyla).
+  **Sınanamayan:** telefonda çalışması (öykünücü yok). Telefonda bakılacaklar `ANDROID.md`'de.
+- **Firebase'deki `level_3/10/20`:** hâlâ Analytics'teki türetme kuralından geliyor; oyun Firebase'e ayrı kilometre taşı göndermiyor (çift sayım olmasın). Oyundan göndermeye geçilirse türetme kuralları kaldırılır.
+- **Gizlilik politikası:** 1.3 Android yüklenmeden önce güncellenir; taslak `magaza/gizlilik-politikasi.md` sonunda.

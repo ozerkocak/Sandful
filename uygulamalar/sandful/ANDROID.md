@@ -160,3 +160,16 @@ Bütün metinler, görsellerin yerleri ve beyan cevapları `magaza/play-metinler
 - Gizlilik ve destek sayfaları Android'i de kapsayacak şekilde güncellendi (`magaza/site/privacy.html`, `index.html`); siteye yeniden yüklenmeleri gerekir.
 
 Üretime göndermeden önce: dahili testte 1. bölümdeki liste ve 6. bölümdeki satın alma denemesi tamamlanmış olmalı.
+
+## 8 · Meta SDK (1.3): kimlikler ve telefonda bakılacaklar
+
+Kurallar: `fikirler/09-sandful-reklam-olcum.md` → "Meta SDK". Bulutta derlendi ve sahte köprüyle sınandı; **telefonda hiç çalıştırılmadı**.
+
+1. Kimlikler: Meta for Developers'ta Sandful uygulaması açılınca App ID ve Client token `android/app/src/main/res/values/meta.xml`'e yazılır (App Secret değil). Boşken SDK açılmaz.
+2. Deneme APK'sı ya da iç test sürümü telefona kurulur, oyun açılır (internet açık, Türkiye'de).
+3. Bakılacaklar:
+   - Oyun eskisi gibi açılıyor, çökme yok (en önemli madde; SDK açılışta devreye giriyor).
+   - Meta Events Manager'da Sandful'un Android uygulamasında birkaç dakika içinde yükleme (Install) ve uygulama açılışı görünüyor.
+   - 3. bölüm ilk kez bitince "Complete tutorial", 10. bölümde "Achieve level" görünüyor; aynı bölüm yeniden oynanınca yeni olay gelmiyor.
+   - Uygulama kapatılıp yeniden açılınca yine açılış olayı geliyor.
+4. Yüklemeden önce: gizlilik politikası güncellenir (taslak `magaza/gizlilik-politikasi.md` sonunda), Play'de veri güvenliği formuna bakılır (veri türleri aynı; alıcılara Meta eklendi), `versionCode` 1 artırılır.
