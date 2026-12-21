@@ -358,3 +358,8 @@ mağaza metinleri (What's New, App Review notu, App Privacy amaç eklemesi, Play
   Reklam vermeyi hiçbir ülkede kısıtlamaz. Google Ads ölçümü (Firebase) ve oyunun içinde gösterilen AdMob reklamları bu kuralın dışındadır; onlar Google'ın rıza penceresiyle çalışır.
 - Tek etkisi: Meta'da yükleme sayan "uygulama tanıtımı" kampanyası AB, Birleşik Krallık ve İsviçre'ye yapılırsa Meta yüklemeyi göremez. Ölçümlü Meta kampanyası bu yüzden AB dışına kurulur.
 - **Karar: kural aynen kalır, 1.2.2 değişiklik yapılmadan çıkar.** AB'de Meta ölçümü (rıza sonucunu Meta için de okuyup yalnızca kabul edenlerde açmak) ayrı iştir; AB hedef pazar olursa 1.3 ya da sonrası için yeniden konuşulur.
+
+### 21 Aralık: iPhone 1.2.2 (build 8) App Store incelemesine gönderildi
+
+- Gizlilik sayfası siteye yüklendi ve doğrulandı; paket Xcode'dan yüklendi; App Store Connect'te yenilikler metni, inceleme notuna Meta paragrafı ve App Privacy'de üç satıra "Developer's Advertising or Marketing" girildi (üçü de kimliğe bağlı, takip: hayır).
+- Android 1.2.2 (versionCode 9) sırada: anahtarın olduğu MacBook'ta imzalanıp Play'e yüklenecek.
