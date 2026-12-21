@@ -27,9 +27,9 @@ Karar (15 Aralık): panelleri Claude kendi tarayıcısından yönetsin; bilgisay
 - [x] İşletme portföyü, Sandful reklam hesabı (TL), Sandful sayfası, Instagram `sandfulgame`, Duet'in kısıtlı girişi (15 Aralık).
 - [x] **Meta SDK için uygulama kaydı (1.3), 21 Aralık:** developers.facebook.com'da Sandful uygulaması açıldı (kullanım amacı: Meta Ads Manager ile uygulama reklamı), Android ve iOS platformları eklendi,
   App ID ile Client token alındı ve koda girildi. **App Secret hiçbir yere yazılmaz.**
-- [ ] Meta uygulamasında kalanlar: Advanced sayfasında "Authorised ad account IDs" kutusuna Sandful reklam hesabını (1042713595547844) ekle; sonra uygulamayı yayınla (sol menüde "Publish"; mağaza yayını değil, Meta'daki kaydın açılması).
+- [ ] Meta uygulamasında kalanlar: Advanced sayfasında "Authorised ad account IDs" kutusuna Sandful reklam hesabını (1042713595547844) ekle; uygulama 21 Aralık'ta yayınlandı (Publish).
 - [ ] Kimlikler girildi (21 Aralık); sırada: Android deneme sürümünü telefonda aç (`ANDROID.md` 8. bölüm); Mac'te iPhone'u derle (`TESTFLIGHT.md` 8. bölüm, Swift kodu ilk kez orada derlenecek).
-- [ ] Karar: iPhone'da App Store gizlilik beyanı "takip: hayır" kalsın mı, yoksa iPhone'da Meta SDK'sı ertelensin mi (ayrıntı `fikirler/09`).
+- [x] Karar (21 Aralık): Meta SDK iPhone'da da kalır; App Store beyanı "takip: hayır". 1.3 gönderilmeden önce App Privacy'de amaç eklemesi var (`magaza/app-store-metinleri.md`).
 - [ ] 1.3 yüklenmeden önce: gizlilik politikasının yeni halini siteye koy (taslak `magaza/gizlilik-politikasi.md` sonunda).
 
 Yedek (şimdilik gerekmiyor): `araclar/reklam/ga4-aktarim.gs` (Analytics'i her gün Drive'a yazan betik). Duet panelleri okuyamazsa kurulur.

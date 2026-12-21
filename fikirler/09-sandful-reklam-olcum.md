@@ -322,3 +322,12 @@ Ozer ekran görüntüleriyle ilerledi; yapılanlar:
 - Panelde gösterilen "Install Referrer decryption key" kullanılmıyor, depoya girmez. App Secret hiç görülmedi.
 - Kalan (Ozer): reklam hesabını uygulamaya yetkilendirmek (Advanced → Authorised ad account IDs), Meta uygulamasını yayınlamak (Publish), telefonda deneme (Android `ANDROID.md` 8, iPhone `TESTFLIGHT.md` 8).
   Açık karar: iPhone'da App Store gizlilik beyanı. Mağazaya gönderim Ozer'e sorulmadan yapılmaz.
+
+### 21 Aralık (devam): Meta uygulaması yayınlandı; iPhone kararı
+
+> Ozer: "yayınladım, iphone'da da kalsın"
+
+- Meta for Developers'taki Sandful uygulaması yayınlandı (Publish). Mağaza yayını değil; kayıt açıldı.
+- **Karar: Meta SDK iPhone'da da kalır.** App Store beyanı "takip: hayır" olarak kalır; 1.3 gönderilmeden önce App Privacy'de üç satırın amacına "Developer's Advertising or Marketing" eklenir (`magaza/app-store-metinleri.md`).
+  Apple incelemede SDK'nın takip bildirimini sorarsa: izin istenmiyor, IDFA toplanmıyor. Israr ederse iPhone'dan çıkarılır.
+- Sırada: telefonda deneme (Android, sonra Mac'te iPhone derlemesi). Reklam hesabının uygulamaya yetkilendirildiği Ozer'den teyit edilmedi.
