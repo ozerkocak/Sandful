@@ -177,3 +177,14 @@ Kurallar: `fikirler/09-sandful-reklam-olcum.md` → "Meta SDK" (iPhone tarafı: 
    **21 Aralık 2026, sanal telefon (Android Studio, Medium Phone API 37.0; Ozer'in Mac'inde derlendi):** oyun çökmeden açıldı; tanıda `reklam: test · ortam Sandbox · onay NOT_REQUIRED` ve `meta: eklenti ✓ · açık · kimlik ✓ · son olay -`.
    Gerçek telefonda denenmedi. Meta panelinde olayların göründüğü ayrıca doğrulanacak.
 4. Yüklemeden önce: gizlilik politikası güncellenir (taslak `magaza/gizlilik-politikasi.md` sonunda), Play'de veri güvenliği formuna bakılır (veri türleri aynı; alıcılara Meta eklendi), `versionCode` 1 artırılır.
+
+## Açık soru: sanal telefonda sahnenin arkasında siyah üçgen (21 Aralık 2026)
+
+> Ozer: "androidde şişenin arkasında siyahlık var arka planda o neden bozukluk mu var"
+
+- Görülen: Android Studio sanal telefonunda (Medium Phone API 37.0, Mac) 3. bölümde sahnenin üst yarısında köşegenle kesilmiş siyah bir üçgen; huninin bir kısmını da kapatıyor, masa ve şişenin alt yarısı düzgün.
+  Şişenin ön camı siyahı kırarak gösteriyor, yani siyahlık ilk geçişte (sahnenin dokuya çizildiği çoklu örneklemeli ara doku) oluşuyor.
+- Meta SDK ile ilgisi yok; çizim kodu Play'deki 1.2.1 ile aynı. Sanal iPhone'da ve buluttaki yazılım çiziminde (SwiftShader) görülmedi.
+- **Bilinmeyen:** yalnızca sanal telefonun grafik çevirisine mi özgü, yoksa bazı gerçek Android telefonlarda da var mı. Gerçek telefonda varsa Android kampanyasındaki erken kaybı açıklayabilir; bu yüzden kapatılmadan geçilmeyecek.
+- Bakılacaklar: (1) Play Console'daki yayın öncesi raporun gerçek cihaz ekran görüntüleri, (2) Play sürümü kurulu herhangi bir gerçek Android telefon, (3) sanal telefonda başka sistem görüntüsü ya da yazılım grafiği.
+  Gerçek cihazda da çıkarsa ilk şüpheli: çoklu örneklemeli ara doku (`WebGLMultisampleRenderTarget`); Android'de onu kapatıp yedek cam yoluna düşmek denenecek.
