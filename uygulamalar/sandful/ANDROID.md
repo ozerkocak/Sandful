@@ -111,6 +111,10 @@ Yeni birimlerin reklam göstermeye başlaması bir saat kadar sürebilir; uygula
 - Depo Mac'te `~/Documents/GitHub/Sandful/Sandful` altında (iCloud'la eşitlenen Belgeler klasörü; Android Studio "Project in Protected Folder" uyarısı verir, derleme çalışıyor). İzin sorunu çıkarsa `~/Developer/Sandful`'a taşınır.
 - **`' ' is not a valid file-based resource name character` hatası (21 Aralık 2026, 1.2.2 paketi):** iCloud, Belgeler klasöründeki depoda çakışma kopyası üretmiş (`android/app/src/main/res/xml/config 2.xml`); Android dosya adında boşluk kabul etmez.
   Çözüm: kopyayı sil (`rm "android/app/src/main/res/xml/config 2.xml"`), başka kopya var mı bak (`find . \( -name "* [2-9].*" -o -name "* [2-9]" \) -not -path "./node_modules/*"`), paketi yeniden üret. Kalıcı çözüm depoyu iCloud dışına (`~/Developer/Sandful`) taşımak.
+  Aynı gün ikinci belirti: derleme başarılı ama paketin içine eski bir oyun kopyası girmiş (`base/assets/public/index 2.html`; iCloud kopyayı `android/app/build/intermediates` içinde üretmiş). Zararsız ama gereksiz.
+  Çözüm: `rm -rf android/app/build`, sonra `find www android -name "* [2-9].*" -print -delete`, paketi yeniden üret.
+  **Her Play yüklemesinden önce paketi denetle** (`uygulamalar/sandful` içinde): `unzip -p android/app/release/app-release.aab base/assets/public/index.html | grep -o "Sandful 1\.[0-9.]*" | head -1` doğru sürümü yazmalı;
+  `unzip -l android/app/release/app-release.aab | grep " [2-9]\."` boş dönmeli. 21 Aralık'ta ikinci üretimde ikisi de doğru çıktı.
 - Android Studio Gradle için JVM 25 önerir; proje **JVM 21** ile derlenir ("Use JVM 21").
 - İmzalı paket: Build → **Generate Signed App Bundle or APK…** (Build menüsünde doğrudan duran satır; 21 Aralık'ta MacBook'ta böyle) → Android App Bundle → anahtar → listede **release** satırına tıkla → Create.
   Üstündeki "Generate App Bundles or APKs → Generate Bundles" imzasız paket üretir, Play kabul etmez.
