@@ -10,6 +10,7 @@ Kod, sürüm numaraları ve metinler dalda hazır (`claude/clever-wright-10sbmw`
 - [ ] **2. Android (anahtarın olduğu MacBook):** Pull → `sh scripts/android-hazirla.sh` → imzalı AAB (her zamanki yol, `ANDROID.md` 5) → Play Console'da Üretim'e yeni sürüm (`9 (1.2.2)`), sürüm notu `magaza/play-metinleri.md` → 1.2.2.
   Göndermeden önce Veri güvenliği formunda tek satır: İşlem geçmişi → Paylaşılıyor Evet, amaca Reklam veya pazarlama.
 - [ ] **3. iPhone (Xcode'lu Mac):** Pull → `sh scripts/ios-hazirla.sh` → Archive → Distribute. App Store Connect'te 1.2.2: What's New, App Review notuna ek paragraf, App Privacy'de üç satıra "Developer's Advertising or Marketing" (`magaza/app-store-metinleri.md` → 1.2.2).
+  Durum (21 Aralık): paket 1.2.2 (8) Apple'a yüklendi (üç dSYM uyarısı, zararsız); 1.2.2 sayfasına metinler ve inceleme notu girildi; App Privacy'de üç satıra amaç eklendi ve yayınlandı (üçü de "Linked to the user's identity"). Kalan: paketi seçip incelemeye göndermek.
 - [ ] **4. Yayından sonra:** Events Manager'da gerçek oyunculardan yükleme geldiğine bak; Duet'e Meta uygulama kampanyasının artık kurulabileceğini yaz (kampanya duraklatılmış kurulur, sen yayınlarsın).
 
 ## A. Reklam ve ölçüm yönetiminin devri (plan: `fikirler/12-sandful-reklam-otomasyonu.md`)
