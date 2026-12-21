@@ -178,7 +178,7 @@ Kurallar: `fikirler/09-sandful-reklam-olcum.md` → "Meta SDK" (iPhone tarafı: 
    Gerçek telefonda denenmedi. Meta panelinde olayların göründüğü ayrıca doğrulanacak.
 4. Yüklemeden önce: gizlilik politikası güncellenir (taslak `magaza/gizlilik-politikasi.md` sonunda), Play'de veri güvenliği formuna bakılır (veri türleri aynı; alıcılara Meta eklendi), `versionCode` 1 artırılır.
 
-## Açık soru: sanal telefonda sahnenin arkasında siyah üçgen (21 Aralık 2026)
+## Sanal telefonda sahnenin arkasında siyah üçgen (21 Aralık 2026): gerçek telefonda yok
 
 > Ozer: "androidde şişenin arkasında siyahlık var arka planda o neden bozukluk mu var"
 
@@ -188,3 +188,5 @@ Kurallar: `fikirler/09-sandful-reklam-olcum.md` → "Meta SDK" (iPhone tarafı: 
 - **Bilinmeyen:** yalnızca sanal telefonun grafik çevirisine mi özgü, yoksa bazı gerçek Android telefonlarda da var mı. Gerçek telefonda varsa Android kampanyasındaki erken kaybı açıklayabilir; bu yüzden kapatılmadan geçilmeyecek.
 - Bakılacaklar: (1) Play Console'daki yayın öncesi raporun gerçek cihaz ekran görüntüleri, (2) Play sürümü kurulu herhangi bir gerçek Android telefon, (3) sanal telefonda başka sistem görüntüsü ya da yazılım grafiği.
   Gerçek cihazda da çıkarsa ilk şüpheli: çoklu örneklemeli ara doku (`WebGLMultisampleRenderTarget`); Android'de onu kapatıp yedek cam yoluna düşmek denenecek.
+- **Sonuç (21 Aralık, Ozer: "telefonda çıkmıyormuş"):** Ozer'in bir tanıdığı gerçek Android telefonda denedi, siyahlık yok. Sanal telefonun grafik çevirisine özgü sayılıyor; kod değiştirilmedi.
+  Sınır: tek telefon (modeli bilinmiyor). Başka bir gerçek cihazdan aynı görüntü gelirse yukarıdaki ilk şüpheliyle yeniden açılır. Sanal telefon görüntü denemesi için güvenilir değil; Meta ve açılış denemesi için yeterli.
