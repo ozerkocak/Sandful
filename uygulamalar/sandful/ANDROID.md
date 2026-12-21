@@ -174,4 +174,6 @@ Kurallar: `fikirler/09-sandful-reklam-olcum.md` → "Meta SDK" (iPhone tarafı: 
    - Meta Events Manager'da Sandful'un Android uygulamasında birkaç dakika içinde yükleme (Install) ve uygulama açılışı görünüyor.
    - 3. bölüm ilk kez bitince "Complete tutorial", 10. bölümde "Achieve level" görünüyor; aynı bölüm yeniden oynanınca yeni olay gelmiyor.
    - Uygulama kapatılıp yeniden açılınca yine açılış olayı geliyor.
+   **21 Aralık 2026, sanal telefon (Android Studio, Medium Phone API 37.0; Ozer'in Mac'inde derlendi):** oyun çökmeden açıldı; tanıda `reklam: test · ortam Sandbox · onay NOT_REQUIRED` ve `meta: eklenti ✓ · açık · kimlik ✓ · son olay -`.
+   Gerçek telefonda denenmedi. Meta panelinde olayların göründüğü ayrıca doğrulanacak.
 4. Yüklemeden önce: gizlilik politikası güncellenir (taslak `magaza/gizlilik-politikasi.md` sonunda), Play'de veri güvenliği formuna bakılır (veri türleri aynı; alıcılara Meta eklendi), `versionCode` 1 artırılır.
