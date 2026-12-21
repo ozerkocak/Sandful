@@ -119,6 +119,8 @@ Yeni birimlerin reklam göstermeye başlaması bir saat kadar sürebilir; uygula
 - İmzalı paket: Build → **Generate Signed App Bundle or APK…** (Build menüsünde doğrudan duran satır; 21 Aralık'ta MacBook'ta böyle) → Android App Bundle → anahtar → listede **release** satırına tıkla → Create.
   Üstündeki "Generate App Bundles or APKs → Generate Bundles" imzasız paket üretir, Play kabul etmez.
   Çıktı: `android/app/release/app-release.aab`.
+- Play Console (21 Aralık 2026): yeni sürüm Test edin ve yayınlayın → Üretim; beyanlar İzleyin ve geliştirin → Politika ve programlar → Uygulama içeriği. **Yönetilen yayınlama açık:** onaydan sonra Yayın özeti'nde elle yayınlanır.
+  Sürüm önizlemesindeki "kod gösterme dosyası mevcut değil" uyarısı zararsız (karartma kapalı).
 - Play Console'da ürün sayfası: sol menüyü genişlet → Google Play ile para kazanın → Ürünler → Tek seferlik ürünler (dar menüde simgeye basmak tanıtım sayfasına götürür).
 
 ## 5 · Mac'te imzalı paket (AAB) ve Play'e yükleme

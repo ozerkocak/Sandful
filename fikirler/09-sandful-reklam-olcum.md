@@ -363,3 +363,10 @@ mağaza metinleri (What's New, App Review notu, App Privacy amaç eklemesi, Play
 
 - Gizlilik sayfası siteye yüklendi ve doğrulandı; paket Xcode'dan yüklendi; App Store Connect'te yenilikler metni, inceleme notuna Meta paragrafı ve App Privacy'de üç satıra "Developer's Advertising or Marketing" girildi (üçü de kimliğe bağlı, takip: hayır).
 - Android 1.2.2 (versionCode 9) sırada: anahtarın olduğu MacBook'ta imzalanıp Play'e yüklenecek.
+
+### 21 Aralık: Android 1.2.2 (versionCode 9) Play incelemesine gönderildi
+
+- MacBook'ta imzalı paket üretildi. iCloud, Belgeler klasöründeki depoda "… 2" adlı çakışma kopyaları üretmişti: biri derlemeyi durdurdu (`config 2.xml`), biri ilk pakete karıştı (`index 2.html`). Temizlenip yeniden üretildi; paketin içinde `Sandful 1.2.2` var, fazlalık dosya yok. Denetim komutları `ANDROID.md`'de.
+- Play Console: Üretim'e `9 (1.2.2)`, sürüm notu, Veri güvenliği'nde İşlem geçmişi artık "Paylaşıldı" (Analiz + Reklam veya pazarlama). İkisi birlikte incelemeye gönderildi.
+- Yönetilen yayınlama açık: Google onaylayınca Ozer Yayın özeti'nden elle yayınlar. iPhone tarafında da onaydan sonra elle yayınlama gerekebilir.
+- İki mağaza da çıktıktan sonra: Events Manager'da gerçek oyunculardan yükleme geldiğine bakılır, Duet'e Meta uygulama kampanyasının duraklatılmış olarak kurulabileceği yazılır.

@@ -7,10 +7,12 @@ Sandful için Ozer'in elinden geçmesi gereken her şey burada, önem sırasıyl
 Kod, sürüm numaraları ve metinler dalda hazır (`claude/clever-wright-10sbmw`). Sırayla:
 
 - [x] **1. Gizlilik sayfası:** 21 Aralık'ta yüklendi (cPanel girişi: `investa.com.tr/cpanel` → Dosya Yöneticisi → `public_html/sandful/`). Canlı sayfa depodaki `magaza/site/privacy.html` ile bayt bayt aynı; tarih 21 Aralık 2026 · 1.2.2.
-- [ ] **2. Android (anahtarın olduğu MacBook):** Pull → `sh scripts/android-hazirla.sh` → imzalı AAB (her zamanki yol, `ANDROID.md` 5) → Play Console'da Üretim'e yeni sürüm (`9 (1.2.2)`), sürüm notu `magaza/play-metinleri.md` → 1.2.2.
-  Göndermeden önce Veri güvenliği formunda tek satır: İşlem geçmişi → Paylaşılıyor Evet, amaca Reklam veya pazarlama.
+- [x] **2. Android (anahtarın olduğu MacBook):** 21 Aralık'ta imzalı paket üretildi (iCloud kopyaları temizlendikten sonra; paket denetlendi), Play Console'da Üretim'e `9 (1.2.2)` yüklendi, sürüm notu girildi,
+  Veri güvenliği formunda İşlem geçmişi "Paylaşıldı" + Reklam veya pazarlama yapıldı ve ikisi birlikte **incelemeye gönderildi**.
+- [ ] **2b. Android onayından sonra elle yayınla:** Play Console'da "Yönetilen yayınlama" açık. Google onaylayınca değişiklikler Yayın özeti → "Yayınlanmaya hazır olan değişiklikler" altında bekler; orada yayınlama düğmesine basman gerekir.
 - [x] **3. iPhone (Xcode'lu Mac):** Pull → `sh scripts/ios-hazirla.sh` → Archive → Distribute. App Store Connect'te 1.2.2: What's New, App Review notuna ek paragraf, App Privacy'de üç satıra "Developer's Advertising or Marketing" (`magaza/app-store-metinleri.md` → 1.2.2).
   Durum (21 Aralık): paket 1.2.2 (8) Apple'a yüklendi (üç dSYM uyarısı, zararsız); 1.2.2 sayfasına metinler ve inceleme notu girildi; App Privacy'de üç satıra amaç eklendi ve yayınlandı (üçü de "Linked to the user's identity"). **İncelemeye gönderildi (21 Aralık, build 8).** Yayın şekli gönderirken "Manually release" seçiliydi; Ozer değiştirdiyse kendiliğinden çıkar, değiştirmediyse onaydan sonra "Release this version" düğmesine basması gerekir.
+- [ ] **3b. iPhone onayından sonra:** yayın şekli "Manually release" kaldıysa App Store Connect'te 1.2.2 sayfasında "Release this version"a bas.
 - [ ] **4. Yayından sonra:** Events Manager'da gerçek oyunculardan yükleme geldiğine bak; Duet'e Meta uygulama kampanyasının artık kurulabileceğini yaz (kampanya duraklatılmış kurulur, sen yayınlarsın).
 
 ## A. Reklam ve ölçüm yönetiminin devri (plan: `fikirler/12-sandful-reklam-otomasyonu.md`)
@@ -38,7 +40,7 @@ Karar (15 Aralık): panelleri Claude kendi tarayıcısından yönetsin; bilgisay
 - [x] İşletme portföyü, Sandful reklam hesabı (TL), Sandful sayfası, Instagram `sandfulgame`, Duet'in kısıtlı girişi (15 Aralık).
 - [x] **Meta SDK için uygulama kaydı (1.3), 21 Aralık:** developers.facebook.com'da Sandful uygulaması açıldı (kullanım amacı: Meta Ads Manager ile uygulama reklamı), Android ve iOS platformları eklendi,
   App ID ile Client token alındı ve koda girildi. **App Secret hiçbir yere yazılmaz.**
-- [ ] Meta uygulamasında kalanlar: Advanced sayfasında "Authorised ad account IDs" kutusuna Sandful reklam hesabını (1042713595547844) ekle; uygulama 21 Aralık'ta yayınlandı (Publish).
+- [x] Meta uygulamasında reklam hesabı (1042713595547844) yetkili (Ozer: "zaten ekli yapmıştık"); uygulama 21 Aralık'ta yayınlandı (Publish).
 - [ ] Kimlikler girildi (21 Aralık); sırada: Android deneme sürümünü telefonda aç (`ANDROID.md` 8. bölüm); Mac'te iPhone'u derle (`TESTFLIGHT.md` 8. bölüm, Swift kodu ilk kez orada derlenecek).
 - [x] Karar (21 Aralık): Meta SDK iPhone'da da kalır; App Store beyanı "takip: hayır". 1.3 gönderilmeden önce App Privacy'de amaç eklemesi var (`magaza/app-store-metinleri.md`).
 - [ ] 1.3 yüklenmeden önce: gizlilik politikasının yeni halini siteye koy (taslak `magaza/gizlilik-politikasi.md` sonunda).

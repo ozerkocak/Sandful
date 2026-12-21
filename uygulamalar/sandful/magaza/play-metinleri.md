@@ -102,6 +102,8 @@ Play, ekran görüntüsünde en fazla 2:1 oran kabul eder; App Store kareleri (1
 
 ## Uygulama içeriği beyanları (Politika → Uygulama içeriği)
 
+Menüdeki yeri (21 Aralık 2026): **İzleyin ve geliştirin → Politika ve programlar → Uygulama içeriği → Tamamlananlar** sekmesi. Veri güvenliği beş adımlı sihirbaz; satırlar 4. adımda (Veri kullanımı ve işleme) düzenlenir, kaydedince değişiklik Yayın özeti'ne düşer.
+
 App Store'daki beyanların karşılığı. Ekranlar sırayla gelince birlikte doldurulur; aşağısı hedef cevaplar.
 
 | Beyan | Cevap |
@@ -121,7 +123,7 @@ Veri toplanıyor: **Evet**. Aktarımda şifreli: **Evet**. Hesap oluşturma: **y
 
 | Play'deki veri türü | Toplanıyor | Paylaşılıyor | Geçici işleme | Zorunlu | Amaç (toplama ve paylaşma) |
 |---|---|---|---|---|---|
-| Finansal bilgiler → İşlem geçmişi | Evet | Hayır | Hayır | Zorunlu | Analiz |
+| Finansal bilgiler → İşlem geçmişi | Evet | **Evet** (1.2.2'den beri; Meta SDK) | Hayır | Zorunlu | Analiz, Reklam veya pazarlama |
 | Konum → Yaklaşık konum | Evet | Evet | Hayır | Zorunlu | Analiz, Reklam veya pazarlama |
 | Uygulama bilgileri ve performansı → Kilitlenme günlükleri | Evet | Evet | Hayır | Zorunlu | Analiz, Reklam veya pazarlama |
 | Uygulama bilgileri ve performansı → Teşhisler | Evet | Evet | Hayır | Zorunlu | Analiz, Reklam veya pazarlama |
@@ -156,7 +158,7 @@ Perde arkasında iyileştirmeler. Bölümlerin ve ilerlemen aynen duruyor.
 </tr-TR>
 ```
 
-Yüklemeden önce **Veri güvenliği** formunda tek değişiklik: **Finansal bilgiler → İşlem geçmişi** satırında "Paylaşılıyor" **Evet** olur ve amaca **Reklam veya pazarlama** eklenir
+**21 Aralık 2026'da yapıldı ve sürümle birlikte incelemeye gönderildi.** **Veri güvenliği** formunda tek değişiklik: **Finansal bilgiler → İşlem geçmişi** satırında "Paylaşılıyor" **Evet** olur ve amaca **Reklam veya pazarlama** eklenir
 (Meta SDK reklamsız satın alımını Meta'ya bildiriyor). Diğer satırlar zaten "paylaşılıyor"; reklam kimliği beyanı zaten Evet (Reklamcılık veya pazarlama + Analiz). Gizlilik politikası adresi aynı, içeriği güncellendi.
 
 ### 1.2.1 (versionCode 8)
