@@ -349,3 +349,12 @@ Ozer ekran görüntüleriyle ilerledi; yapılanlar:
 
 Yukarıda "1.3" diye geçen Meta SDK kuralları 1.2.2 için geçerlidir. Hazırlananlar: sürüm numaraları (Android 9 / 1.2.2, iPhone build 8 / 1.2.2), gizlilik politikası (Meta paragrafı ana metne girdi, `site/privacy.html` güncellendi; siteye Ozer yükler),
 mağaza metinleri (What's New, App Review notu, App Privacy amaç eklemesi, Play veri güvenliğinde tek satır). Mağazaya gönderim Ozer'in elinde; paketler onun Mac'inde üretilir.
+
+### 21 Aralık: AB kuralı gözden geçirildi, 1.2.2 bu haliyle çıkıyor
+
+> Ozer: "ölçüm çok önemli değil sanki şu anda. ama reklam çıkmamızı kısıtlamasın"
+
+- Ozer App Review notundaki "The Meta SDK is not started in the EEA, the UK or Switzerland" cümlesini "AB'de reklam yapmayacağım" diye okudu. Öyle değil: kural yalnızca Meta'nın ölçüm paketinin o ülkelerdeki oyuncuların telefonunda açılmamasıdır.
+  Reklam vermeyi hiçbir ülkede kısıtlamaz. Google Ads ölçümü (Firebase) ve oyunun içinde gösterilen AdMob reklamları bu kuralın dışındadır; onlar Google'ın rıza penceresiyle çalışır.
+- Tek etkisi: Meta'da yükleme sayan "uygulama tanıtımı" kampanyası AB, Birleşik Krallık ve İsviçre'ye yapılırsa Meta yüklemeyi göremez. Ölçümlü Meta kampanyası bu yüzden AB dışına kurulur.
+- **Karar: kural aynen kalır, 1.2.2 değişiklik yapılmadan çıkar.** AB'de Meta ölçümü (rıza sonucunu Meta için de okuyup yalnızca kabul edenlerde açmak) ayrı iştir; AB hedef pazar olursa 1.3 ya da sonrası için yeniden konuşulur.
