@@ -123,7 +123,7 @@ Uygulama Bilgileri'nde **Türkçe** yerelleştirmeyi ekle; ad her dilde aynı ka
 14. **Ekran görüntüleri ve metinler:** eski 7 görüntüyü sil, `magaza/ekran-goruntuleri/en/` ve `tr/` içindeki 8 yeni görüntüyü 01 → 08 sırasıyla sürükle.
     Açıklama, tanıtım metni ve "What's New" metinlerini İngilizce ve Türkçe sayfaya yapıştır. Satın alma ürününün **Review Screenshot** alanına `magaza/satin-alma-inceleme.png`.
 
-### 8. 1.3: Meta SDK (iPhone'da ilk kez; bulutta derlenemedi)
+### 8. 1.2.2: Meta SDK (iPhone'da ilk kez; bulutta derlenemedi)
 
 Kurallar: `fikirler/09-sandful-reklam-olcum.md` → "Meta SDK". iPhone tarafı `eklentiler/sandful-meta` adlı yerel eklenti; Swift kodu **hiç derlenmedi**, ilk derleme burada.
 
@@ -136,7 +136,7 @@ Kurallar: `fikirler/09-sandful-reklam-olcum.md` → "Meta SDK". iPhone tarafı `
    Not: sanal telefonda ortam "Production" sayılıyor (`ortam hatası: Failed to get app transaction`), yani gerçek reklam istenir; denemeden önce tanıdaki "Deneme reklamı" düğmesiyle deneme reklamına geç.
    `eklenti ✗`: eklenti pakete girmemiş. `kimlik ✗`: Info.plist'te değer yok. `kapalı`: onay durumu NOT_REQUIRED değil (ikinci satırdaki `onay` alanına bak) ya da SDK açılamadı.
 4. Kimlikler 21 Aralık'ta girildi (Info.plist: `FacebookAppID`, `FacebookClientToken`): telefonda aç, Meta Events Manager'da iOS uygulamasında yükleme ve açılış görünmeli; 3. bölüm ilk kez bitince "Complete tutorial".
-5. TestFlight'a ya da mağazaya göndermeden önce bu oturuma sor (App Store gizlilik beyanı kararı açık). `CURRENT_PROJECT_VERSION` sıradaki: 8.
+5. 1.2.2 için `CURRENT_PROJECT_VERSION` 8, `MARKETING_VERSION` 1.2.2 projede hazır (21 Aralık). Göndermeden önce: gizlilik sayfası sitede güncel, App Privacy'de amaç eklemesi, What's New ve App Review notu (`magaza/app-store-metinleri.md` → 1.2.2).
 
 ### Sorunlar
 

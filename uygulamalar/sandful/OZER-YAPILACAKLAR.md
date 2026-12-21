@@ -2,6 +2,16 @@
 
 Sandful için Ozer'in elinden geçmesi gereken her şey burada, önem sırasıyla. Yeni iş çıkınca buraya eklenir, biten işaretlenir. Son güncelleme: 15 Aralık 2026.
 
+## 1.2.2 (Meta SDK): gönderim sırası (21 Aralık 2026'da hazırlandı)
+
+Kod, sürüm numaraları ve metinler dalda hazır (`claude/clever-wright-10sbmw`). Sırayla:
+
+- [ ] **1. Gizlilik sayfası:** `uygulamalar/sandful/magaza/site/privacy.html` dosyasını cPanel → Dosya Yöneticisi → `public_html/sandful/` altına yükle (eskisinin üstüne). Yükleyince haber ver; canlı sayfayı ben kontrol ederim.
+- [ ] **2. Android (anahtarın olduğu MacBook):** Pull → `sh scripts/android-hazirla.sh` → imzalı AAB (her zamanki yol, `ANDROID.md` 5) → Play Console'da Üretim'e yeni sürüm (`9 (1.2.2)`), sürüm notu `magaza/play-metinleri.md` → 1.2.2.
+  Göndermeden önce Veri güvenliği formunda tek satır: İşlem geçmişi → Paylaşılıyor Evet, amaca Reklam veya pazarlama.
+- [ ] **3. iPhone (Xcode'lu Mac):** Pull → `sh scripts/ios-hazirla.sh` → Archive → Distribute. App Store Connect'te 1.2.2: What's New, App Review notuna ek paragraf, App Privacy'de üç satıra "Developer's Advertising or Marketing" (`magaza/app-store-metinleri.md` → 1.2.2).
+- [ ] **4. Yayından sonra:** Events Manager'da gerçek oyunculardan yükleme geldiğine bak; Duet'e Meta uygulama kampanyasının artık kurulabileceğini yaz (kampanya duraklatılmış kurulur, sen yayınlarsın).
+
 ## A. Reklam ve ölçüm yönetiminin devri (plan: `fikirler/12-sandful-reklam-otomasyonu.md`)
 
 Karar (15 Aralık): panelleri Claude kendi tarayıcısından yönetsin; bilgisayar açık kalmasın, araya başka şirket girmesin. Bunun yolu Claude Duet (Anthropic'in kendi bulut tarayıcısı olan uygulaması).

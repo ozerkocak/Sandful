@@ -1,12 +1,12 @@
 # Sandful · Gizlilik Politikası / Privacy Policy
 
-> Yayınlanan sürüm: `site/privacy.html` (bu dosya ile aynı metin). Siteye yükleme: cPanel → Dosya Yöneticisi → `public_html/sandful/` (köke değil; kökteki `index.html` şirketin ana sayfasıdır). Android'i kapsayan sürüm 26 Kasım 2026'da yüklendi. 1.2 ile reklam, ölçüm ve satın alma eklendi; yayınlamadan önce hukuk danışmanına gösterilmesi iyi olur.
+> Yayınlanan sürüm: `site/privacy.html` (bu dosya ile aynı metin). Siteye yükleme: cPanel → Dosya Yöneticisi → `public_html/sandful/` (köke değil; kökteki `index.html` şirketin ana sayfasıdır). Android'i kapsayan sürüm 26 Kasım 2026'da yüklendi. **1.2.2 metni (Meta SDK paragrafı, 21 Aralık 2026) hazır; 1.2.2 mağazaya gönderilmeden önce siteye yüklenmeli.** 1.2 ile reklam, ölçüm ve satın alma eklendi; yayınlamadan önce hukuk danışmanına gösterilmesi iyi olur.
 
 ---
 
 ## Gizlilik Politikası
 
-**Son güncelleme: 25 Kasım 2026 · 1.2 sürümünden itibaren geçerlidir (iPhone ve Android)**
+**Son güncelleme: 21 Aralık 2026 · 1.2.2 sürümünden itibaren geçerlidir (iPhone ve Android)**
 
 Sandful ("Oyun"), Investa Teknoloji Anonim Şirketi ("biz") tarafından geliştirilmektedir. Oyun hesap gerektirmez; adınızı, e-posta adresinizi, rehberinizi, fotoğraflarınızı ya da kesin konumunuzu hiçbir zaman istemez.
 
@@ -23,13 +23,17 @@ Avrupa Ekonomik Alanı, Birleşik Krallık ya da İsviçre'deyseniz Oyun, herhan
 
 Oyun, nasıl oynandığını anlamak için Google Analytics for Firebase kullanır: örneğin hangi bölümün başladığı ya da bittiği, puan ve yıldızlar, bölümün ne kadar sürdüğü, hangi ayarın değiştiği, reklam gösterilip gösterilmediği ya da satın alma yapılıp yapılmadığı. Bu istatistikler kimliğinize değil, uygulamaya özel bir tanımlayıcıya bağlıdır ve genel cihaz bilgilerini (model, işletim sistemi, dil, ülke) içerir. Oyun bu istatistikler için reklam tanımlayıcısını kullanmaz.
 
+**Reklam ölçümü.**
+
+1.2.2 sürümünden itibaren Oyun, Facebook ve Instagram'daki reklamlarımızın kaç yüklemeye yol açtığını ölçmek için Meta'nın yazılım geliştirme kitini (Meta SDK) kullanır. Bu amaçla Meta; Oyunun yüklendiğini ve açıldığını, 3., 10. ve 20. bölümü ilk kez bitirdiğinizi, satın alma yapılıp yapılmadığını, genel cihaz bilgilerini (model, işletim sistemi, dil, saat dilimi), IP adresinizi, uygulamaya özel bir tanımlayıcıyı ve yalnızca Android'de cihazınızın reklam kimliğini alabilir. Reklam onayı penceresinin gösterildiği bölgelerde (Avrupa Ekonomik Alanı, Birleşik Krallık, İsviçre) Meta SDK çalıştırılmaz. iPhone'da takip izni istenmez ve reklam kimliği toplanmaz. Android'de reklam kimliğinizi cihaz ayarlarından sıfırlayabilir ya da silebilirsiniz.
+
 **Satın almalar.**
 
 İsteğe bağlı "Reklamsız oyna" satın alması, Oyunu indirdiğiniz mağaza (Apple App Store ya da Google Play) tarafından işlenir. Ödeme bilgileriniz bize ulaşmaz; Oyun yalnızca satın almanın var olup olmadığını öğrenir ve reklamları kaldırır. Satın almayı Ayarlar > Satın alımları geri yükle bölümünden geri getirebilirsiniz.
 
 **Paylaşım.**
 
-Verilerinizi satmayız. Yukarıda anlatılan bilgiler Google (reklam ve istatistik) ve satın almada Apple ya da Google Play tarafından kendi gizlilik politikalarına göre işlenir: policies.google.com/privacy (https://policies.google.com/privacy), Google, hizmetlerini kullanan uygulamalardan gelen bilgileri nasıl kullanır (https://policies.google.com/technologies/partner-sites), apple.com/legal/privacy (https://www.apple.com/legal/privacy/).
+Verilerinizi satmayız. Yukarıda anlatılan bilgiler Google (reklam ve istatistik), Meta (reklam ölçümü) ve satın almada Apple ya da Google Play tarafından kendi gizlilik politikalarına göre işlenir: policies.google.com/privacy (https://policies.google.com/privacy), Google, hizmetlerini kullanan uygulamalardan gelen bilgileri nasıl kullanır (https://policies.google.com/technologies/partner-sites), apple.com/legal/privacy (https://www.apple.com/legal/privacy/), facebook.com/privacy/policy (https://www.facebook.com/privacy/policy).
 
 **Çocuklar.**
 
@@ -47,7 +51,7 @@ Investa Teknoloji Anonim Şirketi, Gülbahçe Mahallesi, İçmeler Caddesi D:B05
 
 ## Privacy Policy
 
-**Last updated: November 25, 2026 · applies from version 1.2 (iPhone and Android)**
+**Last updated: December 21, 2026 · applies from version 1.2.2 (iPhone and Android)**
 
 Sandful (the "Game") is developed by Investa Teknoloji Anonim Şirketi ("we"). The Game needs no account and never asks for your name, email address, contacts, photos or precise location.
 
@@ -65,13 +69,17 @@ If you are in the European Economic Area, the United Kingdom or Switzerland, the
 
 The Game uses Google Analytics for Firebase to understand how it is played: for example which level was started or finished, the score and stars, how long it took, which settings were changed, and whether an ad was shown or a purchase was made. These statistics are linked to an app-specific identifier, not to your identity, and include general device information (model, operating system, language, country). The Game does not use the advertising identifier for these statistics.
 
+**Ad measurement.**
+
+From version 1.2.2 the Game uses Meta's software development kit (Meta SDK) to measure how many installs our ads on Facebook and Instagram lead to. For this purpose Meta may receive the fact that the Game was installed and opened, that you finished level 3, 10 or 20 for the first time, whether a purchase was made, general device information (model, operating system, language, time zone), your IP address, an app-specific identifier and, on Android only, your device's advertising ID. The Meta SDK is not run in regions where the ad consent window is shown (European Economic Area, United Kingdom, Switzerland). On iPhone the Game does not ask for tracking permission and does not collect the advertising identifier. On Android you can reset or delete your advertising ID in your device settings.
+
 **Purchases.**
 
 The optional "Play without ads" purchase is processed by the store you downloaded the Game from (Apple App Store or Google Play). We do not receive your payment details; the Game only learns whether the purchase exists so it can remove ads. You can restore it under Settings > Restore purchases.
 
 **Sharing.**
 
-We do not sell your data. The information described above is processed by Google (ads and statistics) and, for purchases, by Apple or Google Play under their own privacy policies: policies.google.com/privacy (https://policies.google.com/privacy), How Google uses information from apps that use its services (https://policies.google.com/technologies/partner-sites), apple.com/legal/privacy (https://www.apple.com/legal/privacy/).
+We do not sell your data. The information described above is processed by Google (ads and statistics), Meta (ad measurement) and, for purchases, by Apple or Google Play under their own privacy policies: policies.google.com/privacy (https://policies.google.com/privacy), How Google uses information from apps that use its services (https://policies.google.com/technologies/partner-sites), apple.com/legal/privacy (https://www.apple.com/legal/privacy/), facebook.com/privacy/policy (https://www.facebook.com/privacy/policy).
 
 **Children.**
 
@@ -84,18 +92,3 @@ You can remove ads with the one-time purchase, change your ad choices under Sett
 **Contact.**
 
 Investa Teknoloji Anonim Şirketi, Gülbahçe Mahallesi, İçmeler Caddesi D:B05, No:14-1, 35433 Urla, İzmir, Türkiye · develop@investa.com.tr
-
-
----
-
-## 1.3 taslağı (henüz yayında değil): Meta SDK paragrafı
-
-1.3 yüklenmeden önce "Kullanım istatistikleri"nden sonra eklenir; "Paylaşım" paragrafına Meta ve bağlantısı eklenir, tarih güncellenir. `site/privacy.html` de o zaman değişir.
-
-**Reklam ölçümü (1.3 sürümünden itibaren).**
-
-Oyun, Facebook ve Instagram'daki reklamlarımızın kaç yüklemeye yol açtığını ölçmek için Meta'nın yazılım geliştirme kitini (Meta SDK) kullanır. Bu amaçla Meta; Android'de cihazınızın reklam kimliğini, Oyunun yüklendiğini ve açıldığını, 3., 10. ve 20. bölümü ilk kez bitirdiğinizi ve satın alma yapılıp yapılmadığını alabilir. Reklam onayı penceresinin gösterildiği bölgelerde (Avrupa Ekonomik Alanı, Birleşik Krallık, İsviçre) Meta SDK çalıştırılmaz. iPhone'da takip izni istenmez ve reklam kimliği toplanmaz. Android'de reklam kimliğinizi ayarlardan sıfırlayabilir ya da silebilirsiniz. Meta'nın gizlilik politikası: facebook.com/privacy/policy (https://www.facebook.com/privacy/policy).
-
-**Ad measurement (from version 1.3).**
-
-The Game uses Meta's software development kit (Meta SDK) to measure how many installs our ads on Facebook and Instagram lead to. For this purpose Meta may receive, on Android, your device's advertising ID, the fact that the Game was installed and opened, that you finished level 3, 10 or 20 for the first time, and whether a purchase was made. The Meta SDK is not run in regions where the ad consent window is shown (European Economic Area, United Kingdom, Switzerland). On iPhone the Game does not ask for tracking permission and does not collect the advertising identifier. On Android you can reset or delete your advertising ID in settings. Meta's privacy policy: facebook.com/privacy/policy (https://www.facebook.com/privacy/policy).

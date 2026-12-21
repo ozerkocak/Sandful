@@ -143,6 +143,22 @@ Google Play'de ilk sürüm: sekiz dünyada 130 sakin kum sanatı sahnesi.
 </tr-TR>
 ```
 
+### 1.2.2 (versionCode 9): Meta reklam ölçümü (21 Aralık 2026'da hazırlandı)
+
+Oyunda oyuncunun göreceği değişiklik yok; Meta SDK eklendi (kurallar `fikirler/09-sandful-reklam-olcum.md`).
+
+```
+<en-US>
+Behind-the-scenes improvements. Your levels and progress stay exactly the same.
+</en-US>
+<tr-TR>
+Perde arkasında iyileştirmeler. Bölümlerin ve ilerlemen aynen duruyor.
+</tr-TR>
+```
+
+Yüklemeden önce **Veri güvenliği** formunda tek değişiklik: **Finansal bilgiler → İşlem geçmişi** satırında "Paylaşılıyor" **Evet** olur ve amaca **Reklam veya pazarlama** eklenir
+(Meta SDK reklamsız satın alımını Meta'ya bildiriyor). Diğer satırlar zaten "paylaşılıyor"; reklam kimliği beyanı zaten Evet (Reklamcılık veya pazarlama + Analiz). Gizlilik politikası adresi aynı, içeriği güncellendi.
+
 ### 1.2.1 (versionCode 8)
 
 Android henüz yayınlanmadıysa 1.2.1 ilk herkese açık sürüm olur: sürüm notu yukarıdaki "First release…" metni olarak kalır.

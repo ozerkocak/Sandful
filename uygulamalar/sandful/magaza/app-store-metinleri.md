@@ -5,6 +5,30 @@ App Store Connect > Sandful > Distribution > **iOS App Version 1.1** ve **App In
 Birincil dil İngilizce (ABD); Türkçe yerelleştirmede (sağ üstteki dil menüsü > Türkçe) Türkçe sütun girilir.
 Karakter sınırları kontrol edildi.
 
+## 1.2.2: Meta reklam ölçümü (21 Aralık 2026'da hazırlandı; build 8)
+
+Ozer'in kararı (21 Aralık): Meta SDK 1.3'ü beklemeden küçük bir 1.2.2 sürümüyle çıkar. Oyunda oyuncunun göreceği değişiklik yok.
+Değişen alanlar: "Bu sürümde yenilikler", **App Privacy** (aşağıda "Uygulama gizliliği"ndeki 1.2.2 notu) ve App Review notuna bir paragraf. Ad, açıklama, ekran görüntüleri, satın alma ürünü aynı.
+Göndermeden önce sitedeki gizlilik sayfası güncel olmalı (`magaza/site/privacy.html`).
+
+**What's New · İngilizce**
+
+```
+Behind-the-scenes improvements. Your levels and progress stay exactly the same.
+```
+
+**What's New · Türkçe**
+
+```
+Perde arkasında iyileştirmeler. Bölümlerin ve ilerlemen aynen duruyor.
+```
+
+**App Review notuna eklenecek paragraf (İngilizce, mevcut notun sonuna):**
+
+```
+Version 1.2.2 adds the Meta (Facebook) SDK only to measure installs from our own ads. The app still does not request tracking permission (no ATT prompt) and does not collect the advertising identifier (IDFA). The Meta SDK is not started in the EEA, the UK or Switzerland. Gameplay, ads and the in-app purchase are unchanged.
+```
+
 ## 1.2.1: şehir binaları ve düzeltmeler (30 Kasım 2026'da hazırlandı)
 
 Yalnızca "Bu sürümde yenilikler" değişir; ad, açıklama, ekran görüntüleri, gizlilik beyanı ve satın alma ürünü aynı kalır.
@@ -93,7 +117,7 @@ Etkisi sadece mağaza sayfasındaki etiketin başlığı ("Data Linked to You");
 | Purchases > Purchase History | Analytics | "Reklamsız alındı" olayı (ödeme bilgisi yok) |
 | Diagnostics > Crash Data, Performance Data, Other Diagnostic Data | Analytics, App Functionality | Reklam ve ölçüm SDK'larının tanı verileri (Crash Data: reklam SDK'sı çökme kaydı gönderebildiği için, eksik beyan etmemek adına) |
 
-**1.3 (Meta SDK iPhone'da; Ozer'in kararı 21 Aralık 2026: "iphone'da da kalsın"). 1.3 gönderilmeden önce App Privacy'de:**
+**1.2.2 (Meta SDK iPhone'da; Ozer'in kararı 21 Aralık 2026: "iphone'da da kalsın"). 1.2.2 gönderilmeden önce App Privacy'de:**
 veri türleri aynı kalır; **Device ID**, **Product Interaction** ve **Purchase History** satırlarının amaçlarına **Developer's Advertising or Marketing** eklenir (veri, bizim reklamımızı gösteren Meta ile paylaşılıyor).
 **Tracking: No** kalır: takip izni istenmiyor, reklam kimliği (IDFA) toplanmıyor, Meta yüklemeyi Apple'ın toplu bildirimiyle sayıyor.
 Bilinen risk: Meta SDK'sının kendi gizlilik bildirimi "takip" diyor; Apple incelemede sorarsa cevap budur. Israr ederse iPhone'dan SDK çıkarılır (`package.json`'dan `sandful-meta`, sonra `cap sync ios`).

@@ -161,7 +161,7 @@ Bütün metinler, görsellerin yerleri ve beyan cevapları `magaza/play-metinler
 
 Üretime göndermeden önce: dahili testte 1. bölümdeki liste ve 6. bölümdeki satın alma denemesi tamamlanmış olmalı.
 
-## 8 · Meta SDK (1.3): kimlikler ve telefonda bakılacaklar
+## 8 · Meta SDK (1.2.2): kimlikler ve telefonda bakılacaklar
 
 Kurallar: `fikirler/09-sandful-reklam-olcum.md` → "Meta SDK" (iPhone tarafı: `TESTFLIGHT.md` 8. bölüm). Bulutta derlendi ve sahte köprüyle sınandı; **telefonda hiç çalıştırılmadı**.
 
@@ -174,4 +174,19 @@ Kurallar: `fikirler/09-sandful-reklam-olcum.md` → "Meta SDK" (iPhone tarafı: 
    - Meta Events Manager'da Sandful'un Android uygulamasında birkaç dakika içinde yükleme (Install) ve uygulama açılışı görünüyor.
    - 3. bölüm ilk kez bitince "Complete tutorial", 10. bölümde "Achieve level" görünüyor; aynı bölüm yeniden oynanınca yeni olay gelmiyor.
    - Uygulama kapatılıp yeniden açılınca yine açılış olayı geliyor.
-4. Yüklemeden önce: gizlilik politikası güncellenir (taslak `magaza/gizlilik-politikasi.md` sonunda), Play'de veri güvenliği formuna bakılır (veri türleri aynı; alıcılara Meta eklendi), `versionCode` 1 artırılır.
+   **21 Aralık 2026, sanal telefon (Android Studio, Medium Phone API 37.0; Ozer'in Mac'inde derlendi):** oyun çökmeden açıldı; tanıda `reklam: test · ortam Sandbox · onay NOT_REQUIRED` ve `meta: eklenti ✓ · açık · kimlik ✓ · son olay -`.
+   Gerçek telefonda denenmedi. Meta panelinde olayların göründüğü ayrıca doğrulanacak.
+4. Yüklemeden önce: gizlilik sayfası siteye yüklenir (`magaza/site/privacy.html`, 1.2.2 metni hazır), Play'de veri güvenliği formunda tek satır değişir (`magaza/play-metinleri.md` → 1.2.2). Eski not: Play'de veri güvenliği formuna bakılır (veri türleri aynı; alıcılara Meta eklendi), `versionCode` 1 artırılır.
+
+## Sanal telefonda sahnenin arkasında siyah üçgen (21 Aralık 2026): gerçek telefonda yok
+
+> Ozer: "androidde şişenin arkasında siyahlık var arka planda o neden bozukluk mu var"
+
+- Görülen: Android Studio sanal telefonunda (Medium Phone API 37.0, Mac) 3. bölümde sahnenin üst yarısında köşegenle kesilmiş siyah bir üçgen; huninin bir kısmını da kapatıyor, masa ve şişenin alt yarısı düzgün.
+  Şişenin ön camı siyahı kırarak gösteriyor, yani siyahlık ilk geçişte (sahnenin dokuya çizildiği çoklu örneklemeli ara doku) oluşuyor.
+- Meta SDK ile ilgisi yok; çizim kodu Play'deki 1.2.1 ile aynı. Sanal iPhone'da ve buluttaki yazılım çiziminde (SwiftShader) görülmedi.
+- **Bilinmeyen:** yalnızca sanal telefonun grafik çevirisine mi özgü, yoksa bazı gerçek Android telefonlarda da var mı. Gerçek telefonda varsa Android kampanyasındaki erken kaybı açıklayabilir; bu yüzden kapatılmadan geçilmeyecek.
+- Bakılacaklar: (1) Play Console'daki yayın öncesi raporun gerçek cihaz ekran görüntüleri, (2) Play sürümü kurulu herhangi bir gerçek Android telefon, (3) sanal telefonda başka sistem görüntüsü ya da yazılım grafiği.
+  Gerçek cihazda da çıkarsa ilk şüpheli: çoklu örneklemeli ara doku (`WebGLMultisampleRenderTarget`); Android'de onu kapatıp yedek cam yoluna düşmek denenecek.
+- **Sonuç (21 Aralık, Ozer: "telefonda çıkmıyormuş"):** Ozer'in bir tanıdığı gerçek Android telefonda denedi, siyahlık yok. Sanal telefonun grafik çevirisine özgü sayılıyor; kod değiştirilmedi.
+  Sınır: tek telefon (modeli bilinmiyor). Başka bir gerçek cihazdan aynı görüntü gelirse yukarıdaki ilk şüpheliyle yeniden açılır. Sanal telefon görüntü denemesi için güvenilir değil; Meta ve açılış denemesi için yeterli.

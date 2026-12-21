@@ -159,3 +159,12 @@ Serbest atölye: Ozer'in kararına göre 1.3'e ya da sonrasına. Topluluk: oyunc
 ## 19 Aralık: Meta SDK 1.3'e girdi (Android ve iPhone)
 
 Ozer onayladı ("meta sdk ekle 1.3e"). Kurallar ve ayrıntı: `09-sandful-reklam-olcum.md` → "Meta SDK (1.3, yalnızca Android)". Kod oyun dosyasında, Android paketinde ve iPhone için yerel eklentide hazır; kimlikler girilince ve telefonda denenince tamamlanır. iPhone tarafı Mac'te hiç derlenmedi; App Store gizlilik beyanı kararı açık.
+
+## 21 Aralık: Meta SDK 1.3'ten ayrıldı, 1.2.2 olarak çıkıyor
+
+> Ozer: "1.2.2 olarak çıksın"
+
+- Neden: 1.2.1'den beri oyunda değişen tek şey Meta SDK; 1.3'ün diğer parçaları henüz yazılmadı. Ocak'taki Meta uygulama kampanyası yükleme sayabilsin diye SDK'nın mağazada olması gerekiyor.
+- 1.2.2'nin içeriği: yalnızca Meta SDK (iki platform) ve tanı ekranındaki `meta:` satırı. Oyuncunun göreceği değişiklik yok. Android `versionCode` 9, iPhone build 8.
+- "Hepsi tek pakette" kararı 1.3'ün özellikleri için aynen duruyor (bildirim, ilk bölümlerde kolaylık, Günün şişesi, Galeri, atölye, paylaş düğmesi, ödüllü yeniden deneme, 360 genişlikte ipucu düzeltmesi...).
+- Deneme durumu ve kalan adımlar: `09-sandful-reklam-olcum.md` (21 Aralık bölümleri), `uygulamalar/sandful/OZER-YAPILACAKLAR.md`.
