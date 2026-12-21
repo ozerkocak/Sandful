@@ -109,6 +109,8 @@ Yeni birimlerin reklam göstermeye başlaması bir saat kadar sürebilir; uygula
   - Anahtar olmadan imzalı paket üretilemez; yeni anahtar oluşturulmaz (Play ilk yükleme anahtarını bekler). Ya paket MacBook'ta üretilir ya da anahtar AirDrop/USB ile taşınır (e-posta, sohbet ya da depo ile değil).
   - Komutlar GitHub Desktop → Repository → Open in Terminal ile açılan pencereden verilir; paket `ls -la android/app/release/ && open android/app/release` ile bulunur, elle yol yazılmaz.
 - Depo Mac'te `~/Documents/GitHub/Sandful/Sandful` altında (iCloud'la eşitlenen Belgeler klasörü; Android Studio "Project in Protected Folder" uyarısı verir, derleme çalışıyor). İzin sorunu çıkarsa `~/Developer/Sandful`'a taşınır.
+- **`' ' is not a valid file-based resource name character` hatası (21 Aralık 2026, 1.2.2 paketi):** iCloud, Belgeler klasöründeki depoda çakışma kopyası üretmiş (`android/app/src/main/res/xml/config 2.xml`); Android dosya adında boşluk kabul etmez.
+  Çözüm: kopyayı sil (`rm "android/app/src/main/res/xml/config 2.xml"`), başka kopya var mı bak (`find . \( -name "* [2-9].*" -o -name "* [2-9]" \) -not -path "./node_modules/*"`), paketi yeniden üret. Kalıcı çözüm depoyu iCloud dışına (`~/Developer/Sandful`) taşımak.
 - Android Studio Gradle için JVM 25 önerir; proje **JVM 21** ile derlenir ("Use JVM 21").
 - İmzalı paket: Build → **Generate Signed App Bundle or APK…** (Build menüsünde doğrudan duran satır; 21 Aralık'ta MacBook'ta böyle) → Android App Bundle → anahtar → listede **release** satırına tıkla → Create.
   Üstündeki "Generate App Bundles or APKs → Generate Bundles" imzasız paket üretir, Play kabul etmez.
