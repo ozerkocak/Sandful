@@ -331,3 +331,14 @@ Ozer ekran görüntüleriyle ilerledi; yapılanlar:
 - **Karar: Meta SDK iPhone'da da kalır.** App Store beyanı "takip: hayır" olarak kalır; 1.3 gönderilmeden önce App Privacy'de üç satırın amacına "Developer's Advertising or Marketing" eklenir (`magaza/app-store-metinleri.md`).
   Apple incelemede SDK'nın takip bildirimini sorarsa: izin istenmiyor, IDFA toplanmıyor. Israr ederse iPhone'dan çıkarılır.
 - Sırada: telefonda deneme (Android, sonra Mac'te iPhone derlemesi). Reklam hesabının uygulamaya yetkilendirildiği Ozer'den teyit edilmedi.
+
+### 21 Aralık (akşama doğru): Meta olayları panelde göründü
+
+- **iPhone (sanal iPhone 18 Pro Max, Mac'te derlendi):** Swift eklentisi ilk denemede derlendi ("Build Succeeded"), oyun çökmeden açıldı, tanıda `meta: eklenti ✓ · açık · kimlik ✓`; 3. bölümden sonra `son olay fb_mobile_tutorial_completion`.
+- **Android (Android Studio sanal telefonu, Mac'te derlendi):** aynı tanı satırı, çökme yok. Ozer'in Android telefonu yok; gerçek telefonda deneme bir tanıdığından istendi.
+- **Events Manager (13:35):** Sandful "Active", olaylar Facebook SDK'dan: **App installs 3, app activation 2, Complete tutorial 1**, hepsi "2 saat önce" (11:25 civarındaki sanal iPhone oturumu).
+  Yani App ID ve Client token doğru, olaylar Meta'ya ulaşıyor. Panel yaklaşık 2 saat gecikmeyle gösterdi: 11:29'da adlar listede ama sayaç 0'dı.
+  Android sanal telefon olayları (13:25 civarı) bu bakışta henüz yoktu; aynı gecikmeyle bekleniyor.
+- Panelde "Update your apps to the latest Facebook SDK" uyarısı duruyor (SDK 19.0.1 kullanıyoruz); olaylar işlendikçe kalkıp kalkmadığına bakılacak.
+- Oyunun tanı ekranına `meta:` satırı eklendi (eklenti, açık/kapalı, kimlik, son olay); telefonda doğrulama bununla yapılıyor.
+- Kalan: Android olaylarının panelde görünmesi, gerçek Android telefonda deneme (ve siyah üçgen sorusu, `ANDROID.md`), mağazaya gönderim kararı (Ozer'e sorulacak).
