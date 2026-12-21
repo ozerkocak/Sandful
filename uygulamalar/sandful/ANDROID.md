@@ -167,6 +167,7 @@ Kurallar: `fikirler/09-sandful-reklam-olcum.md` → "Meta SDK" (iPhone tarafı: 
 
 1. Kimlikler: Meta for Developers'ta Sandful uygulaması açılınca App ID ve Client token `android/app/src/main/res/values/meta.xml`'e yazılır (App Secret değil). Boşken SDK açılmaz.
 2. Deneme APK'sı ya da iç test sürümü telefona kurulur, oyun açılır (internet açık, Türkiye'de).
+   **Ozer'in Android telefonu yok (21 Aralık 2026).** Deneme için yol: Mac'teki Android Studio'da sanal telefon (Google Play'li sistem görüntüsü) açıp APK'yı üstüne sürüklemek, ya da birinin telefonunu ödünç almak.
 3. Bakılacaklar:
    - Oyun eskisi gibi açılıyor, çökme yok (en önemli madde; SDK açılışta devreye giriyor).
    - Meta Events Manager'da Sandful'un Android uygulamasında birkaç dakika içinde yükleme (Install) ve uygulama açılışı görünüyor.
