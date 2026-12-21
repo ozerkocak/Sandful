@@ -149,3 +149,19 @@ Bugün iPhone ABD'de bu oran ~%1 (0,08 $ / 6,50 $). Android'de hiç ölçülmedi
   (3 saniye izlenme oranı, ortalama izlenme süresi, 15 saniyeyi gören oranı, izlenme başı maliyet). Play Console'daki Türkiye artışı bu bütçede gürültüden ayrılmaz, sonuç diye okunmaz.
   Uygulama tanıtımı Ocak'a, Meta SDK'lı sürüme kalır; bunun için 1.3'e Meta SDK kararı gerekiyor (hâlâ açık). Ocak için 15 saniyelik kurgu da hazırlanacak.
 - Karar Ozer'in; "Yayınla"ya o basar.
+
+## 21 Aralık 2026: ABD'ye reklam sorusu (karar verilmedi)
+
+> Ozer: "şu anda reklam sadece türkiyede veriyoruz. oyun ilk çıktığında abdde hiç reklam vermeden oradan türkiyeden fazla indirme almıştık. acaba orayı da mı düşünsek"
+
+Eldeki veriler (`09-sandful-reklam-olcum.md`):
+- iPhone, 20-30 Kasım: 46 ilk indirmenin 38'i ABD, 1'i Türkiye; reklamsız günlerde ABD'den günde 2-3 organik indirme.
+- ABD'de Apple arama reklamı: indirme başına 6,50 $. ABD'li oyuncu başına gelir ~0,08 $. Geri dönüş ~%1.
+- Android, Türkiye, Google Ads (16-20 Aralık): 1.296 TL, 155 yükleme (yükleme başına ~8 TL), Firebase'de 75 `first_open`.
+- Android'de ABD hiç ölçülmedi.
+
+Öneri (Claude): ABD denenmeye değer ama geçiş olarak değil, küçük ve ölçülü bir deneme olarak.
+1. Önce parasız veri: ülkeye göre organik yükleme, bölüm hunisi ve AdMob kazancı (ABD ve Türkiye). Duet'in sıradaki haftalık raporuna eklendi (`magaza/reklam/duet-durum-2026-12-21.md`).
+2. Sonra Android'de yalnızca ABD'yi hedefleyen küçük bir Google Ads denemesi (öneri ~50 $, 7 gün, İngilizce video), Türkiye kampanyasıyla yan yana. Ölçülecek: yükleme maliyeti, 3. ve 10. bölüme ulaşma, oyuncu başına reklam geliri.
+3. Ölçekleme 1.3'teki ilk bölüm iyileştirmelerinden sonra: oyuncuların çoğu ilk üç bölümde bırakırken pahalı oyuncu almak boşa gider.
+Harcama Ozer'in onayı ve tavanı olmadan başlamaz; Duet'e ülke değiştirmemesi yazıldı.
