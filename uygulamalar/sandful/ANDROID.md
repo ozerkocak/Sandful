@@ -161,7 +161,7 @@ Bütün metinler, görsellerin yerleri ve beyan cevapları `magaza/play-metinler
 
 Üretime göndermeden önce: dahili testte 1. bölümdeki liste ve 6. bölümdeki satın alma denemesi tamamlanmış olmalı.
 
-## 8 · Meta SDK (1.3): kimlikler ve telefonda bakılacaklar
+## 8 · Meta SDK (1.2.2): kimlikler ve telefonda bakılacaklar
 
 Kurallar: `fikirler/09-sandful-reklam-olcum.md` → "Meta SDK" (iPhone tarafı: `TESTFLIGHT.md` 8. bölüm). Bulutta derlendi ve sahte köprüyle sınandı; **telefonda hiç çalıştırılmadı**.
 
@@ -176,7 +176,7 @@ Kurallar: `fikirler/09-sandful-reklam-olcum.md` → "Meta SDK" (iPhone tarafı: 
    - Uygulama kapatılıp yeniden açılınca yine açılış olayı geliyor.
    **21 Aralık 2026, sanal telefon (Android Studio, Medium Phone API 37.0; Ozer'in Mac'inde derlendi):** oyun çökmeden açıldı; tanıda `reklam: test · ortam Sandbox · onay NOT_REQUIRED` ve `meta: eklenti ✓ · açık · kimlik ✓ · son olay -`.
    Gerçek telefonda denenmedi. Meta panelinde olayların göründüğü ayrıca doğrulanacak.
-4. Yüklemeden önce: gizlilik politikası güncellenir (taslak `magaza/gizlilik-politikasi.md` sonunda), Play'de veri güvenliği formuna bakılır (veri türleri aynı; alıcılara Meta eklendi), `versionCode` 1 artırılır.
+4. Yüklemeden önce: gizlilik sayfası siteye yüklenir (`magaza/site/privacy.html`, 1.2.2 metni hazır), Play'de veri güvenliği formunda tek satır değişir (`magaza/play-metinleri.md` → 1.2.2). Eski not: Play'de veri güvenliği formuna bakılır (veri türleri aynı; alıcılara Meta eklendi), `versionCode` 1 artırılır.
 
 ## Sanal telefonda sahnenin arkasında siyah üçgen (21 Aralık 2026): gerçek telefonda yok
 

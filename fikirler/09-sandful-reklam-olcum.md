@@ -342,3 +342,10 @@ Ozer ekran görüntüleriyle ilerledi; yapılanlar:
 - Panelde "Update your apps to the latest Facebook SDK" uyarısı duruyor (SDK 19.0.1 kullanıyoruz); olaylar işlendikçe kalkıp kalkmadığına bakılacak.
 - Oyunun tanı ekranına `meta:` satırı eklendi (eklenti, açık/kapalı, kimlik, son olay); telefonda doğrulama bununla yapılıyor.
 - Kalan: Android olaylarının panelde görünmesi, gerçek Android telefonda deneme (ve siyah üçgen sorusu, `ANDROID.md`), mağazaya gönderim kararı (Ozer'e sorulacak).
+
+### 21 Aralık: karar, Meta SDK 1.2.2 ile çıkar
+
+> Ozer: "1.2.2 olarak çıksın"
+
+Yukarıda "1.3" diye geçen Meta SDK kuralları 1.2.2 için geçerlidir. Hazırlananlar: sürüm numaraları (Android 9 / 1.2.2, iPhone build 8 / 1.2.2), gizlilik politikası (Meta paragrafı ana metne girdi, `site/privacy.html` güncellendi; siteye Ozer yükler),
+mağaza metinleri (What's New, App Review notu, App Privacy amaç eklemesi, Play veri güvenliğinde tek satır). Mağazaya gönderim Ozer'in elinde; paketler onun Mac'inde üretilir.
