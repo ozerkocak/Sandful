@@ -91,12 +91,12 @@ Etkisi sadece mağaza sayfasındaki etiketin başlığı ("Data Linked to You");
 | Usage Data > Product Interaction | Third-Party Advertising, Analytics | Bölüm ve ayar olayları (Firebase); reklam SDK'sının kullanım sinyalleri |
 | Usage Data > Advertising Data | Third-Party Advertising, Analytics | Reklam gösterimi ve etkileşimi (AdMob) |
 | Purchases > Purchase History | Analytics | "Reklamsız alındı" olayı (ödeme bilgisi yok) |
+| Diagnostics > Crash Data, Performance Data, Other Diagnostic Data | Analytics, App Functionality | Reklam ve ölçüm SDK'larının tanı verileri (Crash Data: reklam SDK'sı çökme kaydı gönderebildiği için, eksik beyan etmemek adına) |
 
 **1.3 (Meta SDK iPhone'da; Ozer'in kararı 21 Aralık 2026: "iphone'da da kalsın"). 1.3 gönderilmeden önce App Privacy'de:**
 veri türleri aynı kalır; **Device ID**, **Product Interaction** ve **Purchase History** satırlarının amaçlarına **Developer's Advertising or Marketing** eklenir (veri, bizim reklamımızı gösteren Meta ile paylaşılıyor).
 **Tracking: No** kalır: takip izni istenmiyor, reklam kimliği (IDFA) toplanmıyor, Meta yüklemeyi Apple'ın toplu bildirimiyle sayıyor.
 Bilinen risk: Meta SDK'sının kendi gizlilik bildirimi "takip" diyor; Apple incelemede sorarsa cevap budur. Israr ederse iPhone'dan SDK çıkarılır (`package.json`'dan `sandful-meta`, sonra `cap sync ios`).
-| Diagnostics > Crash Data, Performance Data, Other Diagnostic Data | Analytics, App Functionality | Reklam ve ölçüm SDK'larının tanı verileri (Crash Data: reklam SDK'sı çökme kaydı gönderebildiği için, eksik beyan etmemek adına) |
 
 Google'ın güncel beyan rehberleri (göndermeden önce karşılaştır): AdMob "Apple App Store data disclosure", Firebase "Prepare for Apple's App Store data disclosure requirements".
 
