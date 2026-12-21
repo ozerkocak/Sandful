@@ -4,3 +4,8 @@ icons/
 ios/App/App/public/
 android/app/src/main/assets/public/
 ios/App/CapApp-SPM/symlinks/
+
+# Xcode ve Android Studio kişisel ayar dosyaları (her Mac kendi üretir; çekmeyi engelliyordu)
+android/.idea/
+.swiftpm/
+xcuserdata/
