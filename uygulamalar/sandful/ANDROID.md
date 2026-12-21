@@ -170,6 +170,7 @@ Kurallar: `fikirler/09-sandful-reklam-olcum.md` → "Meta SDK" (iPhone tarafı: 
    **Ozer'in Android telefonu yok (21 Aralık 2026).** Deneme için yol: Mac'teki Android Studio'da sanal telefon (Google Play'li sistem görüntüsü) açıp APK'yı üstüne sürüklemek, ya da birinin telefonunu ödünç almak.
 3. Bakılacaklar:
    - Oyun eskisi gibi açılıyor, çökme yok (en önemli madde; SDK açılışta devreye giriyor).
+   - Tanı ekranında (Ayarlar'da sürüm yazısına 5 kez dokun) `meta: eklenti ✓ · açık · kimlik ✓` yazıyor; 3. bölüm ilk kez bitince `son olay fb_mobile_tutorial_completion`.
    - Meta Events Manager'da Sandful'un Android uygulamasında birkaç dakika içinde yükleme (Install) ve uygulama açılışı görünüyor.
    - 3. bölüm ilk kez bitince "Complete tutorial", 10. bölümde "Achieve level" görünüyor; aynı bölüm yeniden oynanınca yeni olay gelmiyor.
    - Uygulama kapatılıp yeniden açılınca yine açılış olayı geliyor.

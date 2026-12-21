@@ -129,7 +129,10 @@ Kurallar: `fikirler/09-sandful-reklam-olcum.md` → "Meta SDK". iPhone tarafı `
 
 1. `sh scripts/ios-hazirla.sh` (her zamanki gibi). Xcode açılınca paketleri çözerken ilk kez `facebook-ios-sdk`'yı indirir (birkaç dakika sürebilir).
 2. Önce yalnızca derle (Product → Build). Hata çıkarsa hata satırının ekran görüntüsünü gönder; yükleme yapma.
+   **21 Aralık 2026: Ozer'in Mac'inde "Build Succeeded"** (Swift eklentisi ve `facebook-ios-sdk` 19.0.1 ilk kez derlendi).
 3. Derlenirse telefonda çalıştır: oyun eskisi gibi açılmalı, çökmemeli.
+   Tanı ekranı (Ayarlar'da sürüm yazısına 5 kez dokun) artık bir `meta:` satırı gösterir: `meta: eklenti ✓ · açık · kimlik ✓ · son olay -` beklenir (Türkiye'de). 3. bölüm ilk kez bitince son olay `fb_mobile_tutorial_completion` olur.
+   `eklenti ✗`: eklenti pakete girmemiş. `kimlik ✗`: Info.plist'te değer yok. `kapalı`: onay durumu NOT_REQUIRED değil (ikinci satırdaki `onay` alanına bak) ya da SDK açılamadı.
 4. Kimlikler 21 Aralık'ta girildi (Info.plist: `FacebookAppID`, `FacebookClientToken`): telefonda aç, Meta Events Manager'da iOS uygulamasında yükleme ve açılış görünmeli; 3. bölüm ilk kez bitince "Complete tutorial".
 5. TestFlight'a ya da mağazaya göndermeden önce bu oturuma sor (App Store gizlilik beyanı kararı açık). `CURRENT_PROJECT_VERSION` sıradaki: 8.
 

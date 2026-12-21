@@ -1993,9 +1993,9 @@ const OLC={ev(ad,p){try{if(window.__olc)window.__olc.push([ad,p||{}]);if(PLG.Fir
 // Yalnızca rıza gerekmeyen ülkede açılır (UMP durumu NOT_REQUIRED); AB'de, rıza bilgisi alınamayınca ve AdMob yokken kapalı kalır, Meta'ya istek gitmez.
 // Kilometre taşları bölüm ilk kez bitince bir kez gider; Meta'nın standart olay adlarıyla (reklamda hedef seçilebilsin diye üçü ayrı olay).
 const META_TAS={3:['fb_mobile_tutorial_completion',{fb_success:'1'}],10:['fb_mobile_level_achieved',{fb_level:'10'}],20:['fb_mobile_achievement_unlocked',{fb_description:'level_20'}]};
-const META={acik:false,
- async ayarla(){const M=PLG.Meta;if(!M)return;const ok=!!REK.onay&&REK.onay.status==='NOT_REQUIRED';try{const r=await M.ayarla({acik:ok});META.acik=!!(r&&r.acik);}catch(e){META.acik=false;}},
- ev(ad,p){try{if(META.acik&&PLG.Meta)PLG.Meta.olay({ad,p:p||{}}).catch(()=>{});}catch(e){}},
+const META={acik:false,kimlik:null,son:'-', // kimlik ve son: yalnızca tanı ekranı için
+ async ayarla(){const M=PLG.Meta;if(!M)return;const ok=!!REK.onay&&REK.onay.status==='NOT_REQUIRED';try{const r=await M.ayarla({acik:ok});META.acik=!!(r&&r.acik);META.kimlik=!!(r&&r.kimlik);}catch(e){META.acik=false;}},
+ ev(ad,p){try{if(META.acik&&PLG.Meta){META.son=ad;PLG.Meta.olay({ad,p:p||{}}).catch(()=>{});}}catch(e){}},
  tas(n){const m=META_TAS[n];if(m)META.ev(m[0],m[1]);}};
 // reklam sayacı kayıtta durur: t son reklamın zamanı, b son geçiş reklamından beri biten bölüm, n bugünkü geçiş reklamı, top toplam
 const rk=()=>{const g=gunAd();if(!SAVE.rk||typeof SAVE.rk!=='object')SAVE.rk={t:0,b:0,g,n:0,top:0};if(SAVE.rk.g!==g){SAVE.rk.g=g;SAVE.rk.n=0;}return SAVE.rk;};
@@ -2078,6 +2078,7 @@ function tani(){const r=rk(),o=REK.onay||{};return ['uygulama: '+(NATIVE?(ANDROI
   'reklam: '+(REK.test?(REK.oto?'test':'test (elle)'):'gerçek')+' · ortam '+(SAT.ortam||'-')+' · izin '+(REK.izin?'✓':'✗')+' · onay '+(o.status||'-')+' · geçiş '+(REK.gY?'hazır':'yok')+' · ödül '+(REK.oY?'hazır':'yok'),
   'sayaç: bugün '+r.n+'/'+REKLAM.gunluk+' · toplam '+(r.top||0)+' · bölüm '+r.b+' · son '+(r.t?Math.round((simdi()-r.t)/1000)+' sn önce':'-'),
   'ürün: '+(SAT.urun?(SAT.urun.title||'')+' '+(SAT.urun.priceString||''):'yok')+' · mağaza '+(SAT.ulke||'-')+' · reklamsız '+(SAVE.rs?'✓':SAT.yokSay?'yok sayılıyor':'✗')+' · bölüm '+Object.keys(SAVE.lv).length+'/'+LEVELS.length]
+  .concat(NATIVE?['meta: eklenti '+(PLG.Meta?'✓':'✗')+' · '+(META.acik?'açık':'kapalı')+' · kimlik '+(META.kimlik==null?'-':META.kimlik?'✓':'✗')+' · son olay '+META.son]:[])
   .concat(SAT.ortamHata?['ortam hatası: '+SAT.ortamHata]:[]).join('\n');}
 // Tanı açıkken iki deneme düğmesi (oyuncu görmez): reklamları elle deneme moduna al; satın almayı bu oturumda yok say
 // (TestFlight'ta yapılan satın alma geri alınamıyor; reklamları denemek için). İkisi de gerçek satın almayı ya da mağazayı değiştirmez.
