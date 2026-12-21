@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='utf-8'?>
 <!-- Meta (Facebook) uygulama kimlikleri. Gizli değildir, uygulamanın içine gömülür (App Secret buraya ASLA yazılmaz).
-     İkisi de boşken Meta SDK hiç açılmaz. Değerler Meta for Developers'taki Sandful uygulamasından alınır:
+     İkisinden biri boşsa Meta SDK hiç açılmaz. Değerler Meta for Developers'taki Sandful uygulamasından alınır:
      facebook_app_id = App ID, facebook_client_token = Client token. -->
 <resources>
-    <string name="facebook_app_id" translatable="false"></string>
-    <string name="facebook_client_token" translatable="false"></string>
+    <string name="facebook_app_id" translatable="false">1830929674687573</string>
+    <string name="facebook_client_token" translatable="false">0efc6f42e38ea2a3f629f24511366b67</string>
     <!-- Reklam kimliği (GAID) Meta'ya gitsin mi: Meta'nın reklam tıklamasını yüklemeyle eşleştirmesi için. -->
     <bool name="meta_reklam_kimligi">true</bool>
 </resources>

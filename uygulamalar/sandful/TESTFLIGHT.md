@@ -129,8 +129,8 @@ Kurallar: `fikirler/09-sandful-reklam-olcum.md` → "Meta SDK". iPhone tarafı `
 
 1. `sh scripts/ios-hazirla.sh` (her zamanki gibi). Xcode açılınca paketleri çözerken ilk kez `facebook-ios-sdk`'yı indirir (birkaç dakika sürebilir).
 2. Önce yalnızca derle (Product → Build). Hata çıkarsa hata satırının ekran görüntüsünü gönder; yükleme yapma.
-3. Derlenirse telefonda çalıştır: oyun eskisi gibi açılmalı. Kimlikler boşken Meta SDK hiç devreye girmez; bu adım yalnızca "paket bozulmadı mı"yı gösterir.
-4. Kimlikler girildikten sonra (Info.plist: `FacebookAppID`, `FacebookClientToken`): telefonda aç, Meta Events Manager'da iOS uygulamasında yükleme ve açılış görünmeli; 3. bölüm ilk kez bitince "Complete tutorial".
+3. Derlenirse telefonda çalıştır: oyun eskisi gibi açılmalı, çökmemeli.
+4. Kimlikler 21 Aralık'ta girildi (Info.plist: `FacebookAppID`, `FacebookClientToken`): telefonda aç, Meta Events Manager'da iOS uygulamasında yükleme ve açılış görünmeli; 3. bölüm ilk kez bitince "Complete tutorial".
 5. TestFlight'a ya da mağazaya göndermeden önce bu oturuma sor (App Store gizlilik beyanı kararı açık). `CURRENT_PROJECT_VERSION` sıradaki: 8.
 
 ### Sorunlar

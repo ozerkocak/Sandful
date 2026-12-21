@@ -25,13 +25,10 @@ Karar (15 Aralık): panelleri Claude kendi tarayıcısından yönetsin; bilgisay
 ### 4. Meta
 
 - [x] İşletme portföyü, Sandful reklam hesabı (TL), Sandful sayfası, Instagram `sandfulgame`, Duet'in kısıtlı girişi (15 Aralık).
-- [ ] **Meta SDK için uygulama kaydı (1.3):** developers.facebook.com'da kendi girişinle (ekranları görmedim; takıldığın yerde ekran görüntüsü at):
-  1. Sandful için yeni bir uygulama aç; İnvesta Teknoloji işletme portföyüne bağla.
-  2. Android platformunu ekle: paket adı `com.investateknoloji.sandful`, mağaza Google Play.
-  3. iOS platformunu ekle: Bundle ID `com.investateknoloji.sandful`, App Store ID `6822243071`.
-  4. Uygulamayı Sandful reklam hesabına (1042713595547844) bağla ki o hesaptan uygulama kampanyası kurulabilsin.
-  5. **App ID** ile **Client token**'ı (ayarların gelişmiş bölümünde olmalı) bu oturuma yaz. İkisi de uygulamanın içine gömülen, gizli olmayan değerler. **App Secret'ı hiçbir yere yazma.**
-- [ ] Kimlikler girilince: Android deneme sürümünü telefonda aç (`ANDROID.md` 8. bölüm); Mac'te iPhone'u derle (`TESTFLIGHT.md` 8. bölüm, Swift kodu ilk kez orada derlenecek).
+- [x] **Meta SDK için uygulama kaydı (1.3), 21 Aralık:** developers.facebook.com'da Sandful uygulaması açıldı (kullanım amacı: Meta Ads Manager ile uygulama reklamı), Android ve iOS platformları eklendi,
+  App ID ile Client token alındı ve koda girildi. **App Secret hiçbir yere yazılmaz.**
+- [ ] Meta uygulamasında kalanlar: Advanced sayfasında "Authorised ad account IDs" kutusuna Sandful reklam hesabını (1042713595547844) ekle; sonra uygulamayı yayınla (sol menüde "Publish"; mağaza yayını değil, Meta'daki kaydın açılması).
+- [ ] Kimlikler girildi (21 Aralık); sırada: Android deneme sürümünü telefonda aç (`ANDROID.md` 8. bölüm); Mac'te iPhone'u derle (`TESTFLIGHT.md` 8. bölüm, Swift kodu ilk kez orada derlenecek).
 - [ ] Karar: iPhone'da App Store gizlilik beyanı "takip: hayır" kalsın mı, yoksa iPhone'da Meta SDK'sı ertelensin mi (ayrıntı `fikirler/09`).
 - [ ] 1.3 yüklenmeden önce: gizlilik politikasının yeni halini siteye koy (taslak `magaza/gizlilik-politikasi.md` sonunda).
 

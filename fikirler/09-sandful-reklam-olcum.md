@@ -306,3 +306,19 @@ Yukarıdaki "yalnızca Android" kapsamı genişledi; kurallar iki platformda ayn
   yine de paket bu bildirimi taşıyor, mağazadaki beyanımız ise "takip: hayır". Çoğu uygulama böyle yayında, ama Apple incelemesinde soru çıkabilir. iPhone'a göndermeden önce Ozer'e sorulacak: beyan "takip: hayır" kalsın mı, iPhone'da Meta SDK'sı ertelensin mi.
   Ertelemek tek satır: `package.json`'dan `sandful-meta` çıkarılır, `cap sync ios` yeniden koşulur.
 - **Yayın kuralı:** Ozer sormadan mağazaya (App Store, Play) yeni sürüm gönderilmez.
+
+### 21 Aralık: Meta for Developers kaydı yapıldı, kimlikler girildi
+
+Ozer ekran görüntüleriyle ilerledi; yapılanlar:
+
+- Uygulama "Sandful", kullanım amacı yalnızca **Create & manage app ads with Meta Ads Manager**. İşletme: İnvesta Teknoloji A.Ş. Kategori Games / Puzzle.
+  Gizlilik politikası ve veri silme adresi: `https://www.investa.com.tr/sandful/privacy.html`.
+- Platformlar: Android (Google Play, paket `com.investateknoloji.sandful`, sınıf `...MainActivity`, key hash boş) ve iOS (Bundle ID aynı, App Store ID `6822243071`).
+- Panelde otomatik kayıt anahtarları varsayılan hâlinde bırakıldı (iOS "Log in-app events automatically" açık, Android "Log in-app purchases automatically" açık, abonelik kapalı).
+  Yani reklamsız satın alımını SDK kendiliğinden bildirir; gizlilik taslağı bunu kapsıyor ("satın alma yapılıp yapılmadığı"). Oyun ayrıca satın alma olayı göndermez (çift sayım olmasın).
+- **App ID `1830929674687573` ve Client token koda girildi** (Android `res/values/meta.xml`, iPhone `Info.plist`). İkisi de uygulamaya gömülen, gizli olmayan değerler.
+  Değerler ekran görüntüsünden okundu (büyütülerek); Ozer metin olarak yapıştırırsa karşılaştırılacak. Android paketi bu değerlerle bulutta derlendi, değerler paketin içinde doğrulandı.
+  Bundan sonra bu daldan derlenen paketlerde SDK, rıza gerekmeyen ülkede açılır.
+- Panelde gösterilen "Install Referrer decryption key" kullanılmıyor, depoya girmez. App Secret hiç görülmedi.
+- Kalan (Ozer): reklam hesabını uygulamaya yetkilendirmek (Advanced → Authorised ad account IDs), Meta uygulamasını yayınlamak (Publish), telefonda deneme (Android `ANDROID.md` 8, iPhone `TESTFLIGHT.md` 8).
+  Açık karar: iPhone'da App Store gizlilik beyanı. Mağazaya gönderim Ozer'e sorulmadan yapılmaz.
