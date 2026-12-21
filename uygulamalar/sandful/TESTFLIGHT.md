@@ -132,6 +132,8 @@ Kurallar: `fikirler/09-sandful-reklam-olcum.md` → "Meta SDK". iPhone tarafı `
    **21 Aralık 2026: Ozer'in Mac'inde "Build Succeeded"** (Swift eklentisi ve `facebook-ios-sdk` 19.0.1 ilk kez derlendi).
 3. Derlenirse telefonda çalıştır: oyun eskisi gibi açılmalı, çökmemeli.
    Tanı ekranı (Ayarlar'da sürüm yazısına 5 kez dokun) artık bir `meta:` satırı gösterir: `meta: eklenti ✓ · açık · kimlik ✓ · son olay -` beklenir (Türkiye'de). 3. bölüm ilk kez bitince son olay `fb_mobile_tutorial_completion` olur.
+   **21 Aralık 2026, sanal iPhone (iPhone 18 Pro Max, iOS 27.0): `meta: eklenti ✓ · açık · kimlik ✓ · son olay -`**, çökme yok. Meta'nın panelinde olayların göründüğü henüz doğrulanmadı.
+   Not: sanal telefonda ortam "Production" sayılıyor (`ortam hatası: Failed to get app transaction`), yani gerçek reklam istenir; denemeden önce tanıdaki "Deneme reklamı" düğmesiyle deneme reklamına geç.
    `eklenti ✗`: eklenti pakete girmemiş. `kimlik ✗`: Info.plist'te değer yok. `kapalı`: onay durumu NOT_REQUIRED değil (ikinci satırdaki `onay` alanına bak) ya da SDK açılamadı.
 4. Kimlikler 21 Aralık'ta girildi (Info.plist: `FacebookAppID`, `FacebookClientToken`): telefonda aç, Meta Events Manager'da iOS uygulamasında yükleme ve açılış görünmeli; 3. bölüm ilk kez bitince "Complete tutorial".
 5. TestFlight'a ya da mağazaya göndermeden önce bu oturuma sor (App Store gizlilik beyanı kararı açık). `CURRENT_PROJECT_VERSION` sıradaki: 8.
