@@ -209,3 +209,25 @@ Açık karar (Ozer): ABD ve İngilizce konuşulan ülkelerde küçük Android de
 - Apple Ads iOS Türkiye: değişiklik yok (arama reklamı App Store sayfasının görsellerini kullanır). Meta: değişiklik yok, uygulama tanıtımı kampanyası "yayında" sözünü bekliyor.
 - İşi Duet yapar; talimat `uygulamalar/sandful/magaza/reklam/duet-talimat-2026-12-22.md` (Drive'da da duruyor). Ozer'in Duet'e bu notu okumasını söylemesi gerekiyor.
 - Henüz yapılmadı: panelde eklendiği ve öğelerin onaylandığı Duet'in özetiyle doğrulanacak.
+
+### Aynı gün, akşam: "28 Aralık" kaydı eskiymiş; seçim yenilendi
+
+Duet'in bildirdiği (panelden bu oturumda doğrulanmadı):
+- Google ve Apple kampanyaları ilk kurulumda 28 Aralık-6 Ocak'tı; Ozer 16 Aralık'ta ikisini öne çektirdi (16-25 Aralık). Yukarıdaki "28 Aralık'ta başlıyor" satırları bu yüzden eski.
+- Yayında olanlar: Google Ads "Sandful Android TR test" (Android, Türkiye, 250 TL/gün, 25 Aralık'ta bitiyor; dönüşüm hedefi 22 Aralık'ta `first_open` yapıldı; yüklemelerin ~%97'si Görüntülü Reklam Ağı'ndan),
+  Meta "Sandful Android TR uygulama tanıtımı 22-31 Ara" (Android, Türkiye, toplam 1.000 TL, tek reklam: 17 Aralık'taki dikey gün batımı videosu), Apple Ads iOS TR (26 Aralık'ta bitiyor).
+- Sabahki talimat var olmayan bir kampanyaya yazıldığı için Duet hiçbir şey eklemedi.
+
+> Ozer (Duet'e): "Claude ile konuşup karar ver. Nasıl olsa yapmışız. Kullanacagimiz varsa kullanırız"
+
+Seçim (Claude; Duet'e iletildi, bütçe ve tarihler aynı kalır):
+- Google kampanyası: aynı 9 Türkçe görsel ve 4 Türkçe dikey video. Görüntülü ağ ağırlıklı olduğu için öncelik görsellerde. Video için YouTube bağlantısı istenirse yalnızca görseller.
+  3 gün ve ~750 TL ile öğe başına yükleme okunmaz; öğe raporunda gösterim ve tıklama oranına bakılır. Hedef değişikliği aynı güne denk geldiği için önce/sonra karşılaştırması ikisini ayıramaz.
+- Meta reklam seti: 2 yeni reklam, "manzara" ve "yildiz" (her biri 9:16 + 4:5 Türkçe kanca A; metinler `meta-metinler.md` 2 ve 3). Eski gün batımı reklamı karşılaştırma tabanı olarak kalır.
+  Bütçe günde ~100 TL olduğu için ikiden fazla yeni reklam eklenmedi; "akis" eski reklamla aynı sahne, "dunyalar" ile birlikte sonraki tura kaldı. 4:5 dosyalarla Instagram ve Facebook akışı da açılır.
+- Apple Ads: değişiklik yok.
+
+Açık noktalar:
+- Meta uygulama tanıtımı kampanyası 22 Aralık'ta yayına girmiş; bu oturumda onayının kaydı yok (Ozer Duet'e doğrudan vermiş olabilir).
+- Meta yüklemeyi yalnızca 1.2.2'den sayar; Android 1.2.2'nin Play'de yayında olduğu ve Events Manager'a gerçek oyuncu olayı düştüğü doğrulanmadı. Duet'in özetinde istendi.
+- Eklemelerin panelde yapıldığı Duet'in özetiyle doğrulanacak.

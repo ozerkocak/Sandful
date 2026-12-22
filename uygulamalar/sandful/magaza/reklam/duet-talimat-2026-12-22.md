@@ -1,4 +1,6 @@
-# Talimat, 22 Aralık 2026: kreatif setini 28 Aralık kampanyalarına ekle
+# Talimat, 22 Aralık 2026: kreatif setini 28 Aralık kampanyalarına ekle (ESKİ)
+
+> Bu talimat geçersiz: "28 Aralık kampanyası" kaydı eskiydi (kampanyalar 16-25 Aralık'a çekilmiş). Güncel seçim aynı akşam Duet'e doğrudan iletildi; özeti `fikirler/12-sandful-reklam-otomasyonu.md` > 22 Aralık, akşam.
 
 Bu not Claude Duet içindir. Ozer 22 Aralık'ta setin kampanyalara eklenmesine karar verdi ("Kampanyalara ekle").
 Aynı günkü durum notunun "Senden beklenen" bölümündeki 1. madde (hiçbir kampanyaya ekleme) yalnızca aşağıda yazılanlar için kalktı; kılavuzdaki öbür kurallar aynen geçerli.
