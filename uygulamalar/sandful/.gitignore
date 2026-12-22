@@ -9,3 +9,6 @@ ios/App/CapApp-SPM/symlinks/
 android/.idea/
 .swiftpm/
 xcuserdata/
+
+# Reklam kreatif seti videoları (toplam ~110 MB): depoya girmez, Drive'daki "Sandful Reklam" klasöründe; scripts/reklam-set.js yeniden üretir
+magaza/reklam/video/set/

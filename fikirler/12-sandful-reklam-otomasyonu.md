@@ -165,3 +165,36 @@ Eldeki veriler (`09-sandful-reklam-olcum.md`):
 2. Sonra Android'de yalnızca ABD'yi hedefleyen küçük bir Google Ads denemesi (öneri ~50 $, 7 gün, İngilizce video), Türkiye kampanyasıyla yan yana. Ölçülecek: yükleme maliyeti, 3. ve 10. bölüme ulaşma, oyuncu başına reklam geliri.
 3. Ölçekleme 1.3'teki ilk bölüm iyileştirmelerinden sonra: oyuncuların çoğu ilk üç bölümde bırakırken pahalı oyuncu almak boşa gider.
 Harcama Ozer'in onayı ve tavanı olmadan başlamaz; Duet'e ülke değiştirmemesi yazıldı.
+
+## 22 Aralık 2026: reklam kreatif seti
+
+> Ozer: "Kreatif setini üret"
+
+Üretilen (ayrıntı ve tablolar `uygulamalar/sandful/magaza/reklam/kreatif-seti.md`):
+- 4 video fikri × 2 kanca (ilk 3 saniyedeki yazı), 15 saniye, İngilizce ve Türkçe: akis (Gün batımı, gerçek hız), manzara (Uyumayan Şehir, hızlandırılmış),
+  yildiz (Koy, 3 yıldız ve sonuç kartı), dunyalar (dört dünyadan dört şişe). 9:16'da iki kanca; 4:5 ve 16:9'da kanca A (16:9 yalnızca İngilizce). Toplam 28 video.
+- 6 statik görsel fikri × 3 oran × 2 dil = 36 görsel.
+- Meta ana metin ve başlıkları (`meta-metinler.md`); Google metinleri değişmedi.
+- Üretici `uygulamalar/sandful/scripts/reklam-set.js`: tohumlu kusursuz bot oynar, kareler tek tek çekilir, ses oyunun kendi sesidir. Oyunda olmayan sahne yok.
+
+Sandful için benimsenen kreatif kuralları:
+- İlk 3 saniyede oyun aksiyonu ve kanca; gerçek oynanış; ad ve logo yalnızca sondaki kartta.
+- Ses kapalıyken anlaşılır; ekrandaki reklam yazısı en çok 6 kelime.
+- 9:16'da yazılar ve kapanış kartı Reels'in güvenli bandında (üst %14'ün altında, alt %35'in üstünde).
+- Kartta "indir / download / install" yazmaz; düğme "Play now" / "Hemen oyna". (Bu yazının reddedildiği bilgisi doğrulanmadı; riske gerek görülmedi.)
+- Türkçe arayüzlü malzeme yalnızca Türkçe hedefli reklamda.
+
+Sandful'a uymadığı için alınmayanlar: meydan okuma ve rekabet dili (oyun sakin, süresiz); "100%" vaadi (bot %98'de bitiriyor, kanca "3 yıldız" oldu);
+yalnızca yükleme sayısına bakan hedef (ölçü 3. ve 10. bölüme ulaşma ve oyuncu başına gelir olmayı sürdürüyor, bkz. 21 Aralık).
+
+Önerilen kancalardan sapmalar (Claude'un kararı): şehir "manzara" fikrine taşındığı için "dunyalar" kanca B "Next stop: the mountains." oldu;
+"manzara" kanca B "From sand to skyline."; "yildiz" kanca B "Can you get 3 stars?".
+
+Dosyaların yeri: videolar (~107 MB) depoya girmedi, Drive'daki "Sandful Reklam / Kreatif seti 2026-12-22" klasöründe; görseller, betik ve metinler depoda.
+Duet'e not: `magaza/reklam/duet-durum-2026-12-22.md` (Drive'da da duruyor).
+
+Ölçülen: 28 videonun süresi (15,000 sn), ölçüsü, ses izi ve düzeyi; her fikirden kareler gözle bakıldı (kanca, ara yazı, etiket, yıldızlar, kart, Türkçe harfler).
+Bakılmayan: ses kulakla dinlenmedi; telefonda Reels ve Shorts arayüzünün altında nasıl durduğu; reklam panellerinin dosyaları kabul edip etmediği.
+
+Açık kararlar (Ozer): setin hangi kampanyaya, ne zaman ekleneceği; ABD ve İngilizce konuşulan ülkelerde küçük Android denemesi (21 Aralık'taki öneri duruyor).
+Karar verilene kadar set yalnızca hazır malzemedir: kampanya değişikliği ve harcama yok.

@@ -1,7 +1,7 @@
 # Google Ads uygulama kampanyası metinleri (taslak, 15 Aralık 2026)
 
 Sınırlar: başlık en çok 30, açıklama en çok 90 karakter; kampanya başına beşer tane. Hepsi mağaza açıklamasındaki ifadelerden; oyunda olmayan bir şey vaat etmez.
-Videolar ve görseller henüz üretilmedi (kampanya kurulmadan önce oyundan kare kare üretilecek: dikey, kare, yatay).
+Videolar ve görseller 22 Aralık 2026'da üretildi: `kreatif-seti.md` (28 video Drive'da, 36 görsel `gorsel/` altında). Meta metinleri: `meta-metinler.md`.
 
 ## İngilizce
 

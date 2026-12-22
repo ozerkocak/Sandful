@@ -19,7 +19,7 @@ const TMP=fs.mkdtempSync(path.join(os.tmpdir(),'sandful-video-'));
 const b64=f=>fs.readFileSync(f).toString('base64');
 const ARALIK={latin:'U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122','latin-ext':'U+0100-02AF,U+1E00-1EFF,U+20A0-20AB,U+20AD-20CF'};
 const font=YALNIZ_SES?'':[600,700,800,900].map(w=>['latin','latin-ext'].map(s=>`@font-face{font-family:'Nunito';font-weight:${w};font-style:normal;font-display:block;src:url(data:font/woff2;base64,${b64(F+'nunito-'+s+'-'+w+'-normal.woff2')}) format('woff2');unicode-range:${ARALIK[s]};}`).join('')).join('');
-const METIN={tr:['Kumu dök,<br>manzara olsun.','Ücretsiz indir'],en:['Pour sand.<br>Make art.','Free to play']};
+const METIN={tr:['Kumu dök,<br>manzara olsun.','Hemen oyna'],en:['Pour sand.<br>Make art.','Free to play']}; // Türkçe kartta "indir" yazmaz (22 Aralık 2026 kuralı); depodaki 17 Aralık videoları eski kartla üretildi
 const MEK='SAVE.mek={sus:1,ufle:1,cubuk:1,gecis:1,salla:1,isilti:1,ruzgar:1,uc:1,islak:1,kart:1};'; // "yeni" kartları çıkmasın
 const adim=i=>Math.floor((i+1)*2*hiz)-Math.floor(i*2*hiz); // i. video karesinde atılacak oyun adımı (oyun 60 adım/sn)
 
