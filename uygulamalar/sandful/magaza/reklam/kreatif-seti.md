@@ -3,6 +3,7 @@
 Ozer'in onayıyla üretildi ("Kreatif setini üret"). Hepsi oyunun kendisinden: tohumlu kusursuz bot oynar, kareler tek tek çekilir, ses oyunun kendi sesidir.
 Üretici: `scripts/reklam-set.js` (kare, ses, kur, gorsel). Karar ve gerekçe: `fikirler/12-sandful-reklam-otomasyonu.md`.
 Bu set hazır malzemedir; bir kampanyaya eklenmesi ayrı karar (harcama ve kampanya değişikliği Ozer'in onayıyla).
+22 Aralık kararı: Türkçe 9 görsel ve 4 dikey video Google Ads Android Türkiye kampanyasına ekleniyor (`duet-talimat-2026-12-22.md`); gerisi beklemede.
 
 ## Kurallar
 

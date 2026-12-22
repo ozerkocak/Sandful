@@ -196,5 +196,16 @@ Duet'e not: `magaza/reklam/duet-durum-2026-12-22.md` (Drive'da da duruyor).
 Ölçülen: 28 videonun süresi (15,000 sn), ölçüsü, ses izi ve düzeyi; her fikirden kareler gözle bakıldı (kanca, ara yazı, etiket, yıldızlar, kart, Türkçe harfler).
 Bakılmayan: ses kulakla dinlenmedi; telefonda Reels ve Shorts arayüzünün altında nasıl durduğu; reklam panellerinin dosyaları kabul edip etmediği.
 
-Açık kararlar (Ozer): setin hangi kampanyaya, ne zaman ekleneceği; ABD ve İngilizce konuşulan ülkelerde küçük Android denemesi (21 Aralık'taki öneri duruyor).
-Karar verilene kadar set yalnızca hazır malzemedir: kampanya değişikliği ve harcama yok.
+Açık karar (Ozer): ABD ve İngilizce konuşulan ülkelerde küçük Android denemesi (21 Aralık'taki öneri duruyor).
+
+### Aynı gün: set 28 Aralık kampanyalarına ekleniyor
+
+> Ozer: "Kampanyalara ekle"
+
+- Google Ads Android Türkiye kampanyasına yalnızca Türkçe malzeme: 9 görsel (dokus, sehir, yildiz × üç oran) ve 4 dikey video (dört fikir, kanca A).
+  Az öğe seçimi Claude'un kararı: kampanyanın tavanı küçük (en çok 49 $), öğe çoğaldıkça öğe başına veri okunmaz olur. Kanca B ve öbür görseller sonraya.
+- Yalnızca öğe eklenir; bütçe, teklif, tarih, ülke ve tavan değişmez, mevcut öğeler kalır.
+- Google Ads video için YouTube bağlantısı isterse Duet videoları eklemez, kanal açmaz; yalnızca görseller girer ve YouTube kararı Ozer'e kalır (panelde hangisinin istendiği doğrulanmadı).
+- Apple Ads iOS Türkiye: değişiklik yok (arama reklamı App Store sayfasının görsellerini kullanır). Meta: değişiklik yok, uygulama tanıtımı kampanyası "yayında" sözünü bekliyor.
+- İşi Duet yapar; talimat `uygulamalar/sandful/magaza/reklam/duet-talimat-2026-12-22.md` (Drive'da da duruyor). Ozer'in Duet'e bu notu okumasını söylemesi gerekiyor.
+- Henüz yapılmadı: panelde eklendiği ve öğelerin onaylandığı Duet'in özetiyle doğrulanacak.
