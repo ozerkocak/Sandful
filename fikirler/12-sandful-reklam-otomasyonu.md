@@ -231,3 +231,16 @@ Açık noktalar:
 - Meta uygulama tanıtımı kampanyası 22 Aralık'ta yayına girmiş; bu oturumda onayının kaydı yok (Ozer Duet'e doğrudan vermiş olabilir).
 - Meta yüklemeyi yalnızca 1.2.2'den sayar; Android 1.2.2'nin Play'de yayında olduğu ve Events Manager'a gerçek oyuncu olayı düştüğü doğrulanmadı. Duet'in özetinde istendi.
 - Eklemelerin panelde yapıldığı Duet'in özetiyle doğrulanacak.
+
+## 23 Aralık 2026: kreatifler kampanyalara eklendi (reklam oturumunun bildirimi; panelden bu oturumda doğrulanmadı)
+
+- Google Ads "Sandful Android TR test" (25 Aralık'a kadar): 9 Türkçe görsel eklendi (dokus, sehir, yildiz × üç ölçü), Google incelemesinde.
+  Dikey videolar eklenmedi: panel yalnızca YouTube videosu kabul ediyor, YouTube'a yükleme yapılmadı. (Sorunun cevabı böylece belli oldu: Google Ads uygulama kampanyası video için dosya almıyor.)
+- Meta, Android Türkiye yükleme reklam seti: iki yeni reklam yayınlandı, Meta incelemesinde. "Manzara video TR" (manzara-a: 9:16 Reels ve Hikâye, 4:5 akış) ve "Yildiz video TR" (yildiz-a: 9:16 ve 4:5).
+  Metin ve başlıklar `meta-metinler.md` 2 ve 3; düğme "Oyna" (panelde "Oyunu Oyna" seçeneği yok). Meta'nın yapay zekâ iyileştirmeleri, esnek medya ve mağaza slaytı kapalı.
+- Eski gün batımı reklamı aynı sette etkin: o ana kadar 16 yükleme, yükleme başına 5,42 TL. Meta yükleme saydığına göre Android'de SDK'lı sürüm oyuncularda çalışıyor
+  (Play'de 1.2.2'nin yayında olduğu bu oturumda ayrıca doğrulanmadı).
+- akis-a ve dunyalar-a videoları kullanılmadı; Apple'a dokunulmadı; bütçe ve tarihler değişmedi.
+
+Açık karar (Ozer): Google için videoların bir YouTube kanalına yüklenmesi (Sandful adına kanal, videolar "liste dışı" olabilir). Google kampanyası 25 Aralık'ta bittiği için bu tur için geç; sonraki Google kampanyasından önce karara bağlanır.
+Sonuçlar: Google öğe raporu 25 Aralık'tan sonra (gösterim ve tıklama oranı), Meta reklam bazında 31 Aralık'ta (3 saniye izlenme, ortalama izlenme, tıklama, yükleme, maliyet; yerleşime göre).

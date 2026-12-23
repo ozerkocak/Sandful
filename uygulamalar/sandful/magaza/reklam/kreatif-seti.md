@@ -4,6 +4,7 @@ Ozer'in onayıyla üretildi ("Kreatif setini üret"). Hepsi oyunun kendisinden: 
 Üretici: `scripts/reklam-set.js` (kare, ses, kur, gorsel). Karar ve gerekçe: `fikirler/12-sandful-reklam-otomasyonu.md`.
 Bu set hazır malzemedir; bir kampanyaya eklenmesi ayrı karar (harcama ve kampanya değişikliği Ozer'in onayıyla).
 22 Aralık kararı: Türkçe 9 görsel ve 4 dikey video yayındaki Google Ads Android Türkiye kampanyasına; "manzara" ve "yildiz" (9:16 + 4:5, Türkçe) yayındaki Meta reklam setine ekleniyor. Gerisi beklemede (`fikirler/12-sandful-reklam-otomasyonu.md` > 22 Aralık).
+23 Aralık durumu (reklam oturumunun bildirimi): Google'a 9 görsel girdi, videolar girmedi (panel yalnızca YouTube videosu alıyor); Meta'da "manzara" ve "yildiz" reklamları yayında, incelemede.
 
 ## Kurallar
 
@@ -58,7 +59,7 @@ Google: `google-ads-metinler.md`. Meta: `meta-metinler.md` (her ana metin bir vi
 
 - Ölçüldü: 28 videonun süresi (15,000 sn, 450 kare), çözünürlüğü, ses izi ve düzeyi; ses koşusunun görüntüyle aynı sonucu verdiği (parça başına kare sayısı, sonuç karesi, yüzde).
   Her fikirden kareler çıkarılıp gözle bakıldı (kanca, ara yazı, etiket, sonuç yıldızları, kapanış kartı; Türkçe harfler).
-- Bakılmadı: ses kulakla dinlenmedi (bu ortamda dinlenemiyor); telefonda Reels ve Shorts arayüzünün altında nasıl durduğu; reklam panellerinin dosyaları kabul edip etmediği.
+- Bakılmadı: ses kulakla dinlenmedi (bu ortamda dinlenemiyor); telefonda Reels ve Shorts arayüzünün altında nasıl durduğu; reklam panellerinin dosyaları kabul edip etmediği (23 Aralık: Google görselleri ve Meta videoları yüklendi, incelemede; Google video için YouTube istiyor).
 
 ## Yeniden üretmek
 
