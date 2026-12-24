@@ -80,6 +80,10 @@ Bir şey beklenenden farklıysa ekran görüntüsünü gönder.
 - Hesap türü **Kuruluş** (İnvesta Teknoloji). Google kuruluş hesabında D-U-N-S numarası ve kuruluş doğrulaması ister; Apple geliştirici hesabı için alınan D-U-N-S burada da geçer.
 - Kişisel hesap açma: yeni kişisel hesaplarda yayından önce en az 12 kişiyle 14 gün kapalı test şartı var.
 - Doğrulama birkaç gün sürebilir; beklerken 3. ve 4. adımlar yapılabilir.
+- Ödeme profili doğrulaması (24 Aralık 2026): "Hesabı yönetme > Ödeme profili > Kimliğinizi doğrulama" şirket e-postasını ve telefonunu "kuruluşunuzla ilişkili olduğunu doğrulayamadık" diye reddetti; aynı bilgileri yeniden denemek sonuç vermedi.
+  Yetkilinin kimlik belgesi yüklenince durum "doğrulama işlemi devam ediyor, birkaç gün sürebilir" oldu. Google'ın yardım asistanına göre bu, geliştirici hesabının değil ödeme profilinin doğrulaması:
+  oyun yayında kalır, çözülmezse yalnızca Google'dan gelecek ödemeler bekletilebilir. Kimlikteki ad, sicildeki ya da imza sirkülerindeki yetkiliyle aynı olmalı; reddedilirse vergi levhasıyla belge yükleme ya da destek kaydı (yalnızca İngilizce yanıtlanıyor).
+  Aynı sayfada "%15 hizmet ücreti programına kaydolun" çağrısı var (hesap grubu + koşulların kabulü); henüz yapılmadı.
 
 ## 3 · Firebase'e Android uygulaması eklemek
 
