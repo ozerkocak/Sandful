@@ -168,3 +168,28 @@ Ozer onayladı ("meta sdk ekle 1.3e"). Kurallar ve ayrıntı: `09-sandful-reklam
 - 1.2.2'nin içeriği: yalnızca Meta SDK (iki platform) ve tanı ekranındaki `meta:` satırı. Oyuncunun göreceği değişiklik yok. Android `versionCode` 9, iPhone build 8.
 - "Hepsi tek pakette" kararı 1.3'ün özellikleri için aynen duruyor (bildirim, ilk bölümlerde kolaylık, Günün şişesi, Galeri, atölye, paylaş düğmesi, ödüllü yeniden deneme, 360 genişlikte ipucu düzeltmesi...).
 - Deneme durumu ve kalan adımlar: `09-sandful-reklam-olcum.md` (21 Aralık bölümleri), `uygulamalar/sandful/OZER-YAPILACAKLAR.md`.
+
+### 25 Aralık 2026: ilk bölümlerde kayıp, ölçüm ve öneri (karar bekliyor)
+
+Duet'in Analytics'ten aktardığı (burada doğrulanmadı): 22-23 Aralık'ta oyunu ilk kez açan 115 kişiden 107'si bir bölüme başladı, 101'i en az bir bölüm bitirdi, 43'ü 3. bölümü, 14'ü 10. bölümü bitirdi.
+Aynı grupta 68 kişi bölüm tekrarladı, 24'ü bölümden çıktı, 21'i bölüm atladı, 45'i yeni mekanik kartını gördü. En büyük kayıp 3. bölüm bitmeden.
+
+Koddan (1.2.2):
+
+- İlk beş bölüm kısa: Kumsal, Tepe, Koy, Tekne, Dağlar; dikkatli insan botuyla 22-31 sn (kapanış dahil). İlk mekanik kartı 4. bölümde (Süsler).
+- Yıldız eşikleri 1. bölümden itibaren %72 / %79 / %86. Bölüm yıldızsız biterse "Sonraki" çıkmıyor: tekrar ya da "Bölümü geç" (ödüllü reklam teklifi). Bu kapı ilk bölümlerde de geçerli.
+- İlk oturumda başka izin ya da reklam ekranı yok: rıza formu 8 bölümden sonra, geçiş reklamı 10. bölümden sonra, puan isteği 12. bölümden sonra.
+
+Botlar (8 tohum, yıldızsız bitirme sayısı): dikkatli insan hiç takılmıyor. Dağınık oynayan 1-5. bölümde 0, 1, 2, 2, 3 kez yıldızsız. Düşünmeden süpüren 3. bölümden itibaren her seferinde yıldızsız.
+Eşikler 1-5. bölümde %55 / %68 / %80, 6. bölümde %62 / %72 / %82 olsaydı: dağınık oynayan hiç yıldızsız kalmıyor (ortalama 1,8-2,8 yıldız), süpüren 1-2 yıldız alıyor; dikkatli oynayan ilk beş bölümde hep 3 yıldız.
+
+Öneri (Duet üzerinden Ozer'e gitti; onay yok, kod değişmedi):
+
+1. İlk 10 bölümde kapı kalksın: "Sonraki" yıldızsız da çıksın; o bölümlerde "Bölümü geç" ve reklam teklifi görünmesin.
+2. Yıldız eşikleri ilk bölümlerde yumuşasın (1-5: %55 / %68 / %80; 6-10: %62 / %72 / %82). Bölümlerin tarifi değişmez; eski oyuncunun yıldızı eksilmez.
+3. Düşük sonuçta sonuç ekranı metni cesaretlendirsin.
+4. Bölüm süresine, içeriğine ve ilk mekanik kartının yerine dokunulmasın (kayıp karttan önce oluyor).
+
+Açık sorular: bunun 1.3'ten ayrı, küçük bir 1.2.3 olarak öne alınması Ozer'in kararı (2 Aralık kararı "tek paket"ti). Google kampanyasının bitişine kadar yalnızca kaba bir ilk okuma yetişir;
+karşılaştırma tarihe göre değil uygulama sürümüne göre yapılmalı. Önce bugünkü veriden bakılacaklar: `level_end` içindeki `stars` (1-3. bölümde yıldızsız oranı), `ad_offer` (`reward`: gec), `level_skip`, `level_retry`, `level_quit` bölüm dağılımı.
+Sınır: botlar gerçek oyuncu değil; reklamdan yanlışlıkla gelenler bu değişiklikle kalmaz.
