@@ -5,6 +5,22 @@ App Store Connect > Sandful > Distribution > **iOS App Version 1.1** ve **App In
 Birincil dil İngilizce (ABD); Türkçe yerelleştirmede (sağ üstteki dil menüsü > Türkçe) Türkçe sütun girilir.
 Karakter sınırları kontrol edildi.
 
+## 1.2.3: ilk bölümler ve rehber (27 Aralık 2026'da hazırlandı; build 9; gönderilmedi)
+
+Kararlar: `fikirler/11-sandful-1-3.md` → 27 Aralık. Değişen tek alan "Bu sürümde yenilikler". Gizlilik, izinler, satın alma ürünü, ekran görüntüleri aynı; App Review notuna ek gerekmez.
+
+**What's New · İngilizce**
+
+```
+A gentler start: the first three jars now show you how to pour, step by step, and the early levels are more forgiving. Your progress and stars stay as they are.
+```
+
+**What's New · Türkçe**
+
+```
+Daha yumuşak bir başlangıç: ilk üç şişe artık nasıl döküleceğini adım adım gösteriyor, ilk bölümler daha hoşgörülü. İlerlemen ve yıldızların aynen duruyor.
+```
+
 ## 1.2.2: Meta reklam ölçümü (21 Aralık 2026'da hazırlandı; build 8)
 
 Ozer'in kararı (21 Aralık): Meta SDK 1.3'ü beklemeden küçük bir 1.2.2 sürümüyle çıkar. Oyunda oyuncunun göreceği değişiklik yok.

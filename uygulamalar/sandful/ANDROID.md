@@ -191,6 +191,12 @@ Kurallar: `fikirler/09-sandful-reklam-olcum.md` → "Meta SDK" (iPhone tarafı: 
    Gerçek telefonda denenmedi. Meta panelinde olayların göründüğü ayrıca doğrulanacak.
 4. Yüklemeden önce: gizlilik sayfası siteye yüklenir (`magaza/site/privacy.html`, 1.2.2 metni hazır), Play'de veri güvenliği formunda tek satır değişir (`magaza/play-metinleri.md` → 1.2.2). Eski not: Play'de veri güvenliği formuna bakılır (veri türleri aynı; alıcılara Meta eklendi), `versionCode` 1 artırılır.
 
+## 9 · 1.2.3: ilk bölümler ve rehber (27 Aralık 2026'da hazırlandı)
+
+Kararlar: `fikirler/11-sandful-1-3.md` → 27 Aralık. Yalnızca oyun dosyası değişti; Java köprüsü, izinler ve kimlikler aynı. `versionCode` 10, `versionName` 1.2.3 projede hazır. Gönderim Ozer'in kararı.
+Telefonda bakılacaklar iPhone ile aynı: `TESTFLIGHT.md` 9. bölüm (rehber yalnızca ilk kurulumda çıkar). Android'e özel bakılacak tek şey: rehber cümlesi ve ok, alttaki hareket çubuğunun üstünde kalıyor mu.
+Gerçek Android telefonda denenmedi (Ozer'in Android telefonu yok); sanal telefonda ya da bir tanıdığın telefonunda iç test sürümüyle bakılır.
+
 ## Sanal telefonda sahnenin arkasında siyah üçgen (21 Aralık 2026): gerçek telefonda yok
 
 > Ozer: "androidde şişenin arkasında siyahlık var arka planda o neden bozukluk mu var"

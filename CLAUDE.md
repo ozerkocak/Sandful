@@ -23,6 +23,8 @@ Sandful oyununun deposu (`ozerkocak/Sandful`, önceki adı Game-Ideas); rahatlat
 - Sandful'da 31. bölümden sonrası üretilir: tarifler `araclar/uretici.js`'te, botların seçtiği tohumlar `araclar/yol.json`'da; ikisi `node araclar/yol-gom.js` ile oyun dosyasına gömülür
   (oyun dosyasındaki `<uretici>` ve `<yol>` bölümlerini elle değiştirme). Yeni bölüm seçmek için `araclar/uretici-sec.js`, 3D önizleme için `araclar/uretici-onizleme.js`.
   Yayınlanmış bir bölümün tarifini ya da tohumunu değiştirme (oyuncunun oynadığı bölüm değişir); yeni içerik yeni tarif ya da yeni tohumla eklenir.
+- Sandful'da ilk bölümler (1.2.3): ilk 10 bölüm kapısız (`KAPISIZ`), yıldız eşikleri bölüme göre (`TH_ILK`), ilk üç bölümde rehber (`REH`; yalnızca bölüm ilk kez oynanırken, botlarda yok).
+  Rehbere dokununca oku izleyen deneme oyuncusuyla ölç (uçtan uca testin 6. bölümü); ok düz katmanda çıkmaz (`fikirler/11-sandful-1-3.md`, 27 Aralık).
 - Uygulamaya dönüşen oyun `uygulamalar/<oyun-adi>/` altına Capacitor paketi olarak girer (Domino Chase'teki `uygulama/` yapısı örnek alınır).
   Ozer TestFlight'a Domino'daki gibi yükler: GitHub Desktop'tan dalı çeker, Mac'te `scripts/ios-hazirla.sh` ve Xcode Archive. Codemagic sadece yedek yol.
   Her yeni yüklemeden önce iOS projesindeki `CURRENT_PROJECT_VERSION`'ı 1 artır.

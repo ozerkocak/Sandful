@@ -1,6 +1,15 @@
 # Ozer'in yapılacakları (tek liste)
 
-Sandful için Ozer'in elinden geçmesi gereken her şey burada, önem sırasıyla. Yeni iş çıkınca buraya eklenir, biten işaretlenir. Son güncelleme: 21 Aralık 2026.
+Sandful için Ozer'in elinden geçmesi gereken her şey burada, önem sırasıyla. Yeni iş çıkınca buraya eklenir, biten işaretlenir. Son güncelleme: 27 Aralık 2026.
+
+## 1.2.3 (ilk bölümler ve rehber): önce bak, sonra karar ver (27 Aralık 2026'da hazırlandı)
+
+Kod, sürüm numaraları (1.2.3; iPhone build 9, Android sürüm kodu 10) ve mağaza metinleri dalda hazır. Mağazaya hiçbir şey gönderilmedi.
+
+- [ ] **1. Rehbere bak:** önizleme bağlantısından telefonda ilk üç bölümü oyna (ya da Xcode'da sanal telefonda; rehber yalnızca ilk kurulumda çıkar). Bakılacaklar: `TESTFLIGHT.md` 9. bölüm. Değişmesini istediğin cümle, ok ya da adım varsa yaz.
+- [ ] **2. Karar:** 1.2.3 mağazalara gitsin mi? Evet dersen sıra 1.2.2 ile aynı: MacBook'ta imzalı Android paketi → Play Console'da Üretim; Xcode'lu Mac'te `sh scripts/ios-hazirla.sh` → Archive → App Store Connect.
+  Yenilikler metinleri: `magaza/app-store-metinleri.md` ve `magaza/play-metinleri.md` → 1.2.3. Gizlilik sayfası, veri güvenliği formu ve App Privacy değişmez.
+- [ ] **3. Yayından sonra:** Analytics'te 1.2.2 ile 1.2.3'ü sürüme göre karşılaştır (3. bölümü bitirenlerin oranı, `guide_step` adımları).
 
 ## 1.2.2 (Meta SDK): gönderim sırası (21 Aralık 2026'da hazırlandı)
 

@@ -193,3 +193,47 @@ Eşikler 1-5. bölümde %55 / %68 / %80, 6. bölümde %62 / %72 / %82 olsaydı: 
 Açık sorular: bunun 1.3'ten ayrı, küçük bir 1.2.3 olarak öne alınması Ozer'in kararı (2 Aralık kararı "tek paket"ti). Google kampanyasının bitişine kadar yalnızca kaba bir ilk okuma yetişir;
 karşılaştırma tarihe göre değil uygulama sürümüne göre yapılmalı. Önce bugünkü veriden bakılacaklar: `level_end` içindeki `stars` (1-3. bölümde yıldızsız oranı), `ad_offer` (`reward`: gec), `level_skip`, `level_retry`, `level_quit` bölüm dağılımı.
 Sınır: botlar gerçek oyuncu değil; reklamdan yanlışlıkla gelenler bu değişiklikle kalmaz.
+
+### 27 Aralık 2026: 1.2.3, ilk bölümler kolaylaşıyor ve ilk üç bölüme rehber (kod hazır, gönderilmedi)
+
+> Ozer (Duet üzerinden): "İkisini de yapalım. Bence oyuncuları ilk 3 bölümde biraz daha guide olacak bir şeyler hazırlayalım. Oyunu öğrensin anlasınlar. Mesela o çizgilere göre ilerlemesi gerektiğini bilsinler vs ne dersin"
+
+Duet'in aktardığına göre 25 Aralık önerisi (kapı, eşikler, cümle) küçük bir 1.2.3 olarak öne alınıyor; "tek paket 1.3" kararının geri kalanı duruyor. Mağazaya gönderim Ozer rehberi gördükten sonra, onun kararıyla.
+
+**Kolaylaştırma (oyun dosyasında `TH_ILK`, `KAPISIZ`):**
+
+- İlk 10 bölümde kapı yok: bölüm yıldızsız bitse de "Sonraki" çıkar, sonraki bölüm açılır. O bölümlerde "Bölümü geç" ve reklam teklifi görünmez. 11. bölümden sonra kural eskisi gibi.
+- Yıldız eşikleri: 1-4. bölüm %55 / %68 / %80, 5. bölüm %67 / %73 / %82, 6-10. bölüm %62 / %72 / %82, sonrası %72 / %79 / %86 (değişmedi).
+  5. bölüm öneriden farklı: huniyi hiç gezdirmeden ortada tutan orada %65-66 alıyor; %55 eşiğiyle yıldız alırdı ("hiç dokunmayan yıldız almaz" şartı).
+- Bölümlerin tarifleri ve tohumları değişmedi. Kayıtlı yıldız eksilmez; eski oyuncu bölümü yeniden oynarsa yeni eşikle daha çok yıldız alabilir.
+- Yıldızsız sonuçta cümle: "Şişen rafta. Kumu kesikli çizgilere biraz daha yakın dök, yıldız gelsin (%55)."
+
+Botlar (yeni eşiklerle, 3 tohum, ortalama yıldız): dikkatli insan ilk beş bölümde 3,0; dağınık oynayan 2,3 / 2,3 / 2,3 / 1,3 / 1,3 (eskiden 1,8 / 1,4 / 1,4 / 0,8 / 1,2);
+düşünmeden süpüren 3 / 2 / 2 / 1 / 1 (eskiden 3. bölümden itibaren 0); hiç gezdirmeyen 1-12. bölümün hepsinde 0.
+Bilerek verilen ödün: ilk bölümlerde düşünmeden süpüren de yıldız alıyor. Zorluk 11. bölümden sonra eski eşiklerle açılıyor.
+
+**Rehber (oyun dosyasında `REH`):** ilk üç bölüm ilk kez oynanırken çıkar; bitirilmiş bölümde çıkmaz, eski oyuncu görmez. Okutmaz, yaptırır: altta tek kısa cümle, şimdiki kesikli çizgi daha belirgin, gerektiğinde kavanozda bir ok. Oyuncu yapınca adım geçer; uzun ipucu satırı o sırada gizlenir.
+
+| Bölüm | Adımlar |
+|---|---|
+| 1 Kumsal | "Basılı tut: kum akar" (el basar) → "Sürükle: kumu yay" (el sağa sola gider) → "Kesikli çizgiye kadar doldur" → çizginin bir kısmı altın olunca "Altın çizgi: orası tamam" → renk değişince "Yeni renk, yeni çizgi" |
+| 2 Tepe | "Kesikli çizgiye kadar doldur" → "Tepe için burada bekle: kum yığılır" (ok tepenin yerinde) → "Tepe oldu! Kalanı yanlara yay" → son katmanda "Boş kalan yerleri doldur" (ok en boş yerde) |
+| 3 Koy | "Çizgi eğik: yüksek yere daha çok kum" (ok) → denizde "Derin yere daha çok dök" (ok) → "Artık sende: çizgileri izle", rehber kapanır |
+
+Ölçülenler ve onlardan çıkan kararlar:
+
+- **Ok düz katmanda çıkmıyor.** İlk taslakta ok her katmanda en eksik yeri gösteriyordu. Oku izleyen deneme oyuncusu düz katmanı sağa sola süpürenden kötü doldurdu (katman benzerliği %80-90'a karşı %90-98): düz katmanda eksik her yerde aynı, ok iki uç arasında zıplıyor.
+  Tepede ve eğik çizgide ise ok katman benzerliğini %52'den %93-98'e çıkardı. Bu yüzden ok yalnızca biçimli çizgide, düz katmanda "sürükle, yay" öğretiliyor.
+- Oku bir yerde en az 1 saniye bekletmek sonucu düşürdü (3. bölüm %85'ten %77'ye); ok hemen tepki veriyor, yer değiştirirken kayarak gidiyor.
+- Ok kesikli çizginin üstünde durur (kumun varacağı yer). Kum yüzeyinde durması da denendi; tepe adımında ok aşağıda, çizgi yukarıda kalıp kopuk göründü.
+- Duet'in önerisindeki "çizgiye gelince bırak" adımı konmadı: oyunda her rengin kumu sınırlı ve renk kendiliğinden değişiyor; öğretilecek şey bırakmak değil, kumu nereye dağıtacağı.
+- Rehberi izleyen deneme oyuncusu (rehber yokken sağa sola süpürür, ok çıkınca oraya gider; 6-8 tohum, iki el hızı): 1. bölüm %89-96, 2. bölüm %86-96, 3. bölüm %76-97; hep en az 2 yıldız.
+  Bu bir deneme oyuncusu, insan değil: cümlelerin anlaşılır olup olmadığını ölçmez.
+- Ölçüm: `tutorial_begin` (1. bölüm rehberi başlayınca), `guide_step` (`step`: tut, sur, ciz, altin, renk, tepe, yan, bos, egik, derin, sende), `tutorial_complete` (3. bölüm rehberi bitince). Hangi adımda bırakıldığı buradan okunur.
+
+Test sonuçları (27 Aralık, oyun dosyası ve uygulama kopyası ayrı ayrı): uçtan uca 42/42, reklam-satın alma-ölçüm kuralları 78/78.
+Önizleme: oyunun 1.2.3 hali Ozer'e özel bir önizleme sayfası olarak açıldı (tarayıcıda oynanır, kayıt sıfırdan başlar, rehber görünür); sayfanın görüntüleyicide açıldığına bakıldı, telefonda denenmedi.
+
+Testler: uçtan uca teste rehber bölümü eklendi (`testler/sandful-e2e.js`, 6. bölüm); atlama testi yeni kurala göre güncellendi (`testler/sandful-para.js`: ilk 10 bölümde "Sonraki" açık, 10. bölümden sonra "Bölümü geç").
+
+Sürüm numaraları: 1.2.3, iPhone build 9, Android sürüm kodu 10 (projede hazır). Gerçek telefonda denenmedi; bakılacaklar `TESTFLIGHT.md` 9. bölüm ve `ANDROID.md` 9. bölümde.

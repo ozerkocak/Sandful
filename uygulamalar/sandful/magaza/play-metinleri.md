@@ -145,6 +145,19 @@ Google Play'de ilk sürüm: sekiz dünyada 130 sakin kum sanatı sahnesi.
 </tr-TR>
 ```
 
+### 1.2.3 (versionCode 10): ilk bölümler ve rehber (27 Aralık 2026'da hazırlandı; gönderilmedi)
+
+Kararlar: `fikirler/11-sandful-1-3.md` → 27 Aralık. Veri güvenliği formu ve izinler değişmez.
+
+```
+<en-US>
+A gentler start: the first three jars now show you how to pour, step by step, and the early levels are more forgiving. Your progress and stars stay as they are.
+</en-US>
+<tr-TR>
+Daha yumuşak bir başlangıç: ilk üç şişe artık nasıl döküleceğini adım adım gösteriyor, ilk bölümler daha hoşgörülü. İlerlemen ve yıldızların aynen duruyor.
+</tr-TR>
+```
+
 ### 1.2.2 (versionCode 9): Meta reklam ölçümü (21 Aralık 2026'da hazırlandı)
 
 Oyunda oyuncunun göreceği değişiklik yok; Meta SDK eklendi (kurallar `fikirler/09-sandful-reklam-olcum.md`).

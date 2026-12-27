@@ -140,10 +140,15 @@ async function launch(cfg={}){const b=await chromium.launch();const ctx=await b.
    __game.start(7);__game.begin();__game.pour(true);__game.sim(2500);for(let i=0;i<3;i++)__game.puff();__game.pour(false);updatePuffBtn();const P=document.getElementById('bPuff');
    o.ufle=[puffs,P.querySelector('b').textContent,P.classList.contains('rek')];REK.oY=true;P.click();await bekle(20);document.getElementById('dlgOk').click();await bekle(30);
    __ad.fire('onRewardedVideoAdReward');__ad.fire('onRewardedVideoAdDismissed');await bekle(30);o.ufleSonra=[puffs,ufleEk];
-   // bölümü geç: 0 yıldızla biten bölümde
-   SAVE.lv={};for(let k=0;k<4;k++)SAVE.lv[k]={p:90,s:3};const st=bitir(4,'dokunmayan');const N=document.getElementById('rNext'),K=document.getElementById('rSkip');
-   o.gec=[st.stars,getComputedStyle(K).display!=='none',getComputedStyle(N).display==='none',lvOpen(5)];REK.oY=true;K.click();await bekle(20);o.gecKart=document.getElementById('dlgH').textContent;
-   document.getElementById('dlgOk').click();await bekle(30);__ad.fire('onRewardedVideoAdReward');__ad.fire('onRewardedVideoAdDismissed');await bekle(30);o.gecSonra=[LV,lvOpen(5),SAVE.lv[4].gec,SAVE.lv[4].s];
+   // ilk 10 bölümde kapı yok (1.2.3): 0 yıldızla biten bölümde "Sonraki" çıkar, "Bölümü geç" ve reklam teklifi çıkmaz
+   const N=document.getElementById('rNext'),K=document.getElementById('rSkip');
+   SAVE.lv={};for(let k=0;k<3;k++)SAVE.lv[k]={p:90,s:3};const st0=bitir(3,'dokunmayan'),teklif0=window.__fa.filter(x=>x[0]==='ad_offer').length;
+   o.kapisiz=[st0.stars,getComputedStyle(N).display!=='none',!N.disabled,getComputedStyle(K).display==='none',lvOpen(4),st0.th.join('/')];N.click();await bekle(30);
+   o.kapisizSonra=[LV,REK.acik,window.__fa.filter(x=>x[0]==='ad_offer').length-teklif0,SAVE.lv[3].s,!!SAVE.lv[3].gec];
+   // bölümü geç: 10. bölümden sonra 0 yıldızla biten bölümde
+   SAVE.lv={};for(let k=0;k<12;k++)SAVE.lv[k]={p:90,s:3};const st=bitir(12,'dokunmayan');
+   o.gec=[st.stars,getComputedStyle(K).display!=='none',getComputedStyle(N).display==='none',lvOpen(13)];REK.oY=true;K.click();await bekle(20);o.gecKart=document.getElementById('dlgH').textContent;
+   document.getElementById('dlgOk').click();await bekle(30);__ad.fire('onRewardedVideoAdReward');__ad.fire('onRewardedVideoAdDismissed');await bekle(30);o.gecSonra=[LV,lvOpen(13),SAVE.lv[12].gec,SAVE.lv[12].s];
    o.olay=['ad_offer','ad_rewarded','ad_free','level_skip'].map(e=>window.__fa.filter(x=>x[0]===e).length);return o;});
   ok('Ücretsiz geri alma çalışır; bitince düğme "+1" ve reklam işaretiyle görünür',r.ucretsiz[0]&&r.ucretsiz[1]==='1'&&!r.ucretsiz[2]&&r.geriAlindi&&r.ek[0]&&r.ek[1]==='+1'&&r.ek[2],[r.ucretsiz,r.geriAlindi,r.ek]);
   ok('"+1"e basınca önce onay kartı çıkar, oyun durur; Vazgeç ile reklam başlamaz',r.kart[0]&&r.kart[1]==='Bir geri alma daha'&&r.kart[2]===true&&!r.vazgec[0]&&r.vazgec[1]===false&&r.vazgec[2]===0&&r.vazgec[3]===true,[r.kart,r.vazgec]);
@@ -151,7 +156,8 @@ async function launch(cfg={}){const b=await chromium.launch();const ctx=await b.
   ok('Reklam izlenince geri alma yapılır, kalan hak azalır',r.kazandi[0]===true&&r.kazandi[1]===2&&r.kazandi[2]===false&&r.kazandi[3]===2,r.kazandi);
   ok('Reklam yüklenemezse hak yine verilir (reklam gösterilmeden)',r.bedava[0]===true&&r.bedava[1]===1&&r.bedava[2]===0&&r.bedava[3]===false,r.bedava);
   ok('Üfleme hakkı bitince "+1"; reklamdan sonra bir üfleme gelir',r.ufle[0]===0&&r.ufle[1]==='+1'&&r.ufle[2]&&r.ufleSonra[0]===1&&r.ufleSonra[1]===1,[r.ufle,r.ufleSonra]);
-  ok('0 yıldızda "Bölümü geç" çıkar; reklamdan sonra sonraki bölüm açılır, yıldız verilmez',r.gec[0]===0&&r.gec[1]&&r.gec[2]&&!r.gec[3]&&r.gecKart==='Bölümü geç'&&r.gecSonra[0]===5&&r.gecSonra[1]&&r.gecSonra[2]===1&&r.gecSonra[3]===0,[r.gec,r.gecSonra]);
+  ok('İlk 10 bölümde 0 yıldızda "Sonraki" açık, "Bölümü geç" ve reklam teklifi yok; yıldız verilmez',r.kapisiz[0]===0&&r.kapisiz[1]&&r.kapisiz[2]&&r.kapisiz[3]&&r.kapisiz[4]&&r.kapisiz[5]==='55/68/80'&&r.kapisizSonra[0]===4&&r.kapisizSonra[1]===false&&r.kapisizSonra[2]===0&&r.kapisizSonra[3]===0&&!r.kapisizSonra[4],[r.kapisiz,r.kapisizSonra]);
+  ok('10. bölümden sonra 0 yıldızda "Bölümü geç" çıkar; reklamdan sonra sonraki bölüm açılır, yıldız verilmez',r.gec[0]===0&&r.gec[1]&&r.gec[2]&&!r.gec[3]&&r.gecKart==='Bölümü geç'&&r.gecSonra[0]===13&&r.gecSonra[1]&&r.gecSonra[2]===1&&r.gecSonra[3]===0,[r.gec,r.gecSonra]);
   ok('Ödül olayları ölçüme yazılır (teklif, izlendi, reklamsız verildi, geçildi)',r.olay[0]>=5&&r.olay[1]===3&&r.olay[2]===1&&r.olay[3]===1,r.olay);
   ok('Ödüllü haklar testinde sayfa hatası yok',errs.length===0,errs.slice(0,3));await b.close();}
  // 4) Reklamsız: satın alma, iptal, geri yükleme, açılışta kendiliğinden tanıma

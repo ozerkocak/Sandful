@@ -4,7 +4,7 @@
 // Ortam değişkeni THREE ile three.min.js yolu verilebilir; verilmezse uygulama paketinin node_modules'ü denenir.
 // Denetler: ilk açılış, 10 bölüm baştan sona (insan botu), süreler, kayıt ve küçük resimler, bellek (ikinci tur), yeniden açılış (raf),
 // raf/yeniden başlat/süs/final/sonuç/iptal/üfleme/arka plan uç durumları, 3D'siz çalışma, uygulama içi (sahte Capacitor) titreşim, kayıt, duraklatma,
-// dil (İngilizce telefonda Türkçe harf kalmaz, Türkçe telefonda Türkçe, raftan değişir ve kaydedilir).
+// dil (İngilizce telefonda Türkçe harf kalmaz, Türkçe telefonda Türkçe, raftan değişir ve kaydedilir), ilk üç bölümün rehberi (1.2.3).
 const {chromium}=require('playwright');const fs=require('fs');const path=require('path');
 const ROOT=path.join(__dirname,'..');
 const FILE=path.resolve(process.argv[2]||path.join(ROOT,'prototipler','01-kum-sisesi.html'));
@@ -129,4 +129,33 @@ async function launch(opts={}){const b=await chromium.launch({args:['--use-angle
     const after=await p.evaluate(()=>({lang:LANG,rafH:document.getElementById('rafH').textContent,btn:document.getElementById('sLang').textContent}));
     ok('Raftaki dil düğmesi dili değiştirir, yeniden açılışta kalır',after.lang==='en'&&after.rafH==='My Shelf'&&/English/.test(after.btn),after);}
    ok(loc+' dilinde sayfa hatası yok',errs.length===0,errs.slice(0,3));await b.close();}}
+ // 6) rehber (1.2.3): ilk üç bölüm ilk kez oynanırken adım adım; oku izleyen oyuncu iyi sonuç alır; bitmiş bölümde ve botta çıkmaz
+ {const {b,p,errs}=await launch();
+  const r=await p.evaluate(async()=>{const o={};window.__olc=[];__game.setTS(0);SAVE.lv={};SAVE.seen=false;SAVE.reh=0;const bekle=ms=>new Promise(r=>setTimeout(r,ms));
+   const gor=id=>document.getElementById(id).classList.contains('show');
+   __game.start(0);await bekle(80);o.ilk=[__game.state().reh,gor('reh'),document.getElementById('reh').textContent,getComputedStyle(document.getElementById('hint')).visibility,document.getElementById('hand').classList.contains('bas'),__game.state().th.join('/')];
+   o.bot=(()=>{__game.bot('insan',0,3);const v=__game.state().reh;return v;})();
+   o.lv=[];o.metin=new Set();o.okAdim=new Set();o.okGorundu=false;
+   for(let lv=0;lv<3;lv++){__game.start(lv);__game.begin();let dir=1,n=0,son='';const adim=[];
+    while(state!=='result'&&n++<20000){const lim=rMouth-.04;
+     if(state==='pour'){let h;if(REH&&REH.ok>=0){h=xOf(REH.ok);o.okAdim.add(REH.a);}else{h=noz+dir*.9;if(noz>=lim-.01)dir=-1;if(noz<=-lim+.01)dir=1;}
+      __game.input(noz+Math.max(-2.5*DT,Math.min(2.5*DT,h-noz)));__game.pour(true);}
+     step();const a=REH?REH.a:'-';if(a!==son){son=a;adim.push(a);if(REH){o.metin.add(document.getElementById('reh').textContent);if(REH.ok>=0||['tepe','egik'].includes(a)){for(let q=0;q<12&&!(REH&&REH.ok>=0);q++){__game.pour(true);step();}await bekle(120);o.okGorundu=o.okGorundu||gor('rehOk');}}}}
+    o.lv.push({adim:adim.join('>'),pct:Math.round(pct),yildiz:finalStars,sonraki:getComputedStyle(document.getElementById('rNext')).display!=='none',rehAcik:gor('reh'),ipucu:getComputedStyle(document.getElementById('hint')).visibility});}
+   __game.start(0);await bekle(50);o.tekrar=[__game.state().reh,gor('reh'),getComputedStyle(document.getElementById('hint')).visibility];
+   __game.start(3);await bekle(50);o.dort=__game.state().reh;
+   o.olay=['tutorial_begin','tutorial_complete','guide_step'].map(e=>window.__olc.filter(x=>x[0]===e).length);o.metin=[...o.metin];o.okAdim=[...o.okAdim].sort();
+   // dar ekranda tek satır: bütün cümleler iki dilde sığar
+   const e=document.getElementById('reh');o.sig=[];for(const k of Object.keys(REH_TX)){for(const dil of ['tr','en']){const eski=LANG;LANG=dil;SAVE.lv={};__game.start(0);REH.a=k;rehCiz();LANG=eski;o.sig.push([k,dil,e.offsetWidth,e.offsetHeight]);}}
+   o.gen=innerWidth;SAVE.lv={};return o;});
+  ok('İlk açılışta rehber "basılı tut" adımıyla başlar; uzun ipucu gizlenir, yıldız eşikleri 55/68/80',r.ilk[0]==='tut'&&r.ilk[1]&&r.ilk[2].length>3&&r.ilk[3]==='hidden'&&r.ilk[4]&&r.ilk[5]==='55/68/80',r.ilk);
+  ok('Botlarda rehber çıkmaz',r.bot===null,r.bot);
+  ok('Rehber adımları sırayla geçer (1: tut>sur>ciz…renk, 2: ciz>tepe>yan>bos, 3: egik>derin>sende)',/^tut>sur>ciz(>altin)?>renk>-$/.test(r.lv[0].adim)&&r.lv[1].adim==='ciz>tepe>yan>bos>-'&&r.lv[2].adim==='egik>derin>sende>-',r.lv.map(x=>x.adim));
+  ok('Rehberi izleyen oyuncu üç bölümde en az 2 yıldız alır, "Sonraki" açık, rehber sonuçta kapanır',r.lv.every(x=>x.yildiz>=2&&x.sonraki&&!x.rehAcik),r.lv.map(x=>[x.pct,x.yildiz]));
+  ok('Ok yalnızca biçimli çizgide çıkar (tepe, yan, boş, eğik, derin) ve ekranda görünür',r.okAdim.every(a=>['tepe','yan','bos','egik','derin'].includes(a))&&r.okAdim.includes('tepe')&&r.okAdim.includes('egik')&&r.okGorundu,[r.okAdim,r.okGorundu]);
+  ok('Bitirilmiş bölümde ve 4. bölümde rehber çıkmaz, ipucu geri gelir',r.tekrar[0]===null&&!r.tekrar[1]&&r.tekrar[2]==='visible'&&r.dort===null,[r.tekrar,r.dort]);
+  ok('Rehber ölçümü: tutorial_begin ve tutorial_complete birer kez, adımlar yazılır',r.olay[0]===1&&r.olay[1]===1&&r.olay[2]>=10,r.olay);
+  ok('Rehber cümleleri İngilizce telefonda İngilizce',r.metin.length>=8&&!r.metin.some(x=>/[ğüşıöçĞÜŞİÖÇ]/.test(x)),r.metin.slice(0,3));
+  ok('Rehber cümleleri ekrana tek satır sığar (iki dil)',r.sig.every(x=>x[2]<=r.gen-20&&x[3]<60),r.sig.filter(x=>!(x[2]<=r.gen-20&&x[3]<60)));
+  ok('Rehber testinde sayfa hatası yok',errs.length===0,errs.slice(0,3));await b.close();}
  const bad=results.filter(x=>!x.ok);console.log('\n'+(results.length-bad.length)+'/'+results.length+' geçti');process.exit(bad.length?1:0);})();
