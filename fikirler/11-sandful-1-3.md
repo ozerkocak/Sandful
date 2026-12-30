@@ -243,6 +243,9 @@ Sürüm numaraları: 1.2.3, iPhone build 9, Android sürüm kodu 10 (projede haz
 > Ozer: "1.2.3 gönderime hazırla"
 
 - Rehberde değişiklik istemedi; 27 Aralık'taki hâliyle gidiyor.
+  Duet'in aktardığına göre (Ozer'in bana yazdığı söz değil) Ozer rehberi 27 Aralık'ta önizlemede denedi ve "Tamam güzel olmuş öğreten kısım" dedi.
+- İş bölümü (Ozer, 30 Aralık, Duet'e: "claude code ile iletiimde olalim o da ilerletyiro beraber ilerleyelim cift is veya karisiklik olmasin"):
+  1.2.3 paket hazırlığı ve Mac adımları bu oturumda yürür; reklam ve ölçüm Duet'te. Paket için Mac'e uzaktan bağlanma denenmiyor, 1.2.2'deki elle yol kullanılıyor (GitHub Desktop, Terminal, Android Studio/Xcode).
 - Bulutta yeniden denendi: oyun uygulamaya kopyalandı (`npm run build`, `cap sync android`), Android deneme paketi derlendi (`assembleDebug`): paket `10 (1.2.3)`, içindeki oyun dosyası uygulama kopyasıyla bayt bayt aynı, boşluklu kopya yok.
   Uçtan uca test uygulama kopyasında yeniden koşuldu: 42/42.
 - Yapılamayan: imzalı Android paketi (anahtar MacBook'ta), iPhone paketi (Xcode). Gerçek telefonda ve gerçek oyuncuyla denenmedi.
