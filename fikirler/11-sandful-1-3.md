@@ -252,3 +252,15 @@ Sürüm numaraları: 1.2.3, iPhone build 9, Android sürüm kodu 10 (projede haz
 - Gönderim adımları: `uygulamalar/sandful/OZER-YAPILACAKLAR.md` → 1.2.3. Mağazaya gönderen Ozer.
 - **Android 1.2.3 (10) 30 Aralık'ta incelemeye gönderildi** (Ozer yazdı). Yönetilen yayınlama açık: onaydan sonra Yayın özeti'nde elle yayınlanır. iPhone paketi sırada.
 - Play'de son yayınlanma tarihi 22 Aralık 2026 (Yayın özeti ekranı) ve bekleyen değişiklik yoktu; 1.2.2'nin o gün yayına girdiği çıkarımı buradan, sürüm numarası ekranda görülmedi.
+- **iPhone 1.2.3 (9) 30 Aralık'ta incelemeye gönderildi.** Ozer TestFlight'ta denedi: "denedim sorun yok, incelemeye gönderdim". Paket MacBook-Pro-2'de üretildi.
+  Denerken 1. bölümde rehber çıkmadığını sordu: beklenen davranış (bölümü daha önce bitirmiş; rehber yalnızca ilk oynayışta).
+
+## Yeni ikon (30 Aralık 2026: taslak, karar bekliyor; sonraki sürüm)
+
+> Ozer: "orada sise etrafinda bosluk renk var. o siseyi tam kaplayan ikon gibi mi yapsak"
+> Ozer (A ve B taslağına): "cok yayiliyor o zaman sise. ve sise icinde dikey iki tane beyaz cizgi cikiyor daha guzel bir sey yapmaya calisalim"
+> Ozer: "sise tam kaplayinca cok mu yatay oluyor ?"
+
+- Reddedilen: kumun kenardan kenara yayıldığı ikon (B) ve camda dikey beyaz çizgiler.
+- Yeni taslaklar (`araclar/ikon-taslak.py`): C dalgalı, D manzaralı (deniz, tepe, güneş), E manzaralı ve turkuaz zemin. Şişe dik kalır (boyun yaklaşık %80'i); en fazla %10 kadar büyütülebilir, fazlası Android'in daire ikonunda kapağı keser.
+- Öneri E, %10 büyütülmüş. 1.2.3'e girmedi: ilk bölümlerin etkisi ikonunkiyle karışmasın. Seçilince iki mağazada aynı sürümde değişir; Play mağaza sayfasının ikonu ayrıca yüklenir.

@@ -8,9 +8,9 @@ Ozer 30 Aralık'ta "1.2.3 gönderime hazırla" dedi. Kod, sürüm numaraları (1
 Bulutta 30 Aralık'ta bir kez daha denendi: oyun uygulamaya kopyalandı, Android deneme paketi derlendi (içinde `10 (1.2.3)` ve doğru oyun dosyası), uçtan uca test uygulama kopyasında geçti.
 Bulutta yapılamayan: imzalı Android paketi (anahtar MacBook'ta) ve iPhone paketi (Xcode). Gerçek telefonda denenmedi. Mağazaya göndermek Ozer'in elinde; iki paket birbirini beklemez.
 
-- [ ] **0. Önce 1.2.2 yayında mı bak** (aşağıdaki 2b ve 3b hâlâ açık görünüyor). App Store Connect'te 1.2.2 "Pending Developer Release" durumunda bekliyorsa önce "Release this version"a bas;
+- [x] **0. Önce 1.2.2 yayında mı bak** (30 Aralık: App Store Connect'te 1.2.2 "Ready for Distribution"; Play'de son yayın 22 Aralık, bekleyen değişiklik yok) (aşağıdaki 2b ve 3b hâlâ açık görünüyor). App Store Connect'te 1.2.2 "Pending Developer Release" durumunda bekliyorsa önce "Release this version"a bas;
   Play Console'da Yayın özeti'nde bekleyen değişiklik varsa önce onu yayınla. (1.2.2 yayına girmeden 1.2.3 sürümü açılamayabilir; bu ekranı görmedim, tahmin.)
-- [ ] **1. Rehbere bak (10 dk):** önizleme bağlantısından telefonda ilk üç bölümü oyna. Değişmesini istediğin cümle, ok ya da adım varsa paketten önce yaz. Bakılacaklar: `TESTFLIGHT.md` 9. bölüm.
+- [x] **1. Rehbere bak (10 dk):** önizleme bağlantısından telefonda ilk üç bölümü oyna. Değişmesini istediğin cümle, ok ya da adım varsa paketten önce yaz. Bakılacaklar: `TESTFLIGHT.md` 9. bölüm.
 - [x] **2. Android (anahtarın olduğu MacBook):** 30 Aralık'ta imzalı paket üretildi (Terminal denetimi: `Sandful 1.2.3`, boşluklu kopya yok), Play Console'da Üretim'e `10 (1.2.3)` yüklendi, sürüm notu 2/2 dil, tek uyarı kod gösterme dosyası. Ozer **incelemeye gönderdiğini** yazdı (30 Aralık). Yapılan adımlar:
   1. GitHub Desktop → Sandful → dal `claude/clever-wright-10sbmw` → **Fetch origin / Pull**. Klasörü bulmak için: Repository → Show in Finder (kayıtlı yer: `~/Documents/GitHub/Sandful/Sandful`).
   2. Terminal'de `uygulamalar/sandful` klasörüne gir (Finder'dan klasörü Terminal penceresine sürükleyip başına `cd ` yazabilirsin).
@@ -22,13 +22,13 @@ Bulutta yapılamayan: imzalı Android paketi (anahtar MacBook'ta) ve iPhone pake
   7. Play Console → Test edin ve yayınlayın → Üretim → Yeni sürüm oluştur → `android/app/release/app-release.aab` dosyasını yükle (`10 (1.2.3)` görünmeli) → sürüm notu: `magaza/play-metinleri.md` → 1.2.3 (İngilizce ve Türkçe birlikte yapıştırılır) → Kaydet → incelemeye gönder.
      Veri güvenliği formu, izinler ve mağaza sayfası değişmez. "Kod gösterme dosyası yok" uyarısı zararsız.
 - [ ] **2b. Android onayından sonra elle yayınla:** "Yönetilen yayınlama" açık; onay gelince Yayın özeti'nde yayınlama düğmesine bas.
-- [ ] **3. iPhone (Xcode'lu Mac, depo `~/Developer/Sandful`):**
+- [x] **3. iPhone:** 30 Aralık'ta MacBook-Pro-2'de üretildi (Xcode orada da kurulu; öbür Mac gerekmedi), 1.2.3 (9) yüklendi, Ozer TestFlight'ta denedi ("denedim sorun yok") ve **incelemeye gönderdi**. Yapılan adımlar:
   1. GitHub Desktop → Pull (aynı dal).
   2. Terminal: `cd ~/Developer/Sandful/uygulamalar/sandful && sh scripts/ios-hazirla.sh` (Xcode açılır).
   3. Xcode: üstte hedef **Any iOS Device (arm64)** → Product → **Archive** → Distribute App → App Store Connect → Upload. Sürüm 1.2.3 (9) görünmeli. dSYM uyarıları zararsız (1.2.2'de de çıktı).
   4. App Store Connect → Sandful → sol üstte **+** → yeni sürüm `1.2.3` → "What's New" İngilizce ve Türkçe: `magaza/app-store-metinleri.md` → 1.2.3 → Build bölümünde 1.2.3 (9) paketini seç (yüklemeden 10-30 dk sonra listede çıkar) → Save → Add for Review → Submit.
      App Privacy, ekran görüntüleri, App Review notu değişmez. Şifreleme sorusu çıkarsa cevap öncekiyle aynı.
-- [ ] **3b. iPhone onayından sonra:** yayın şekli "Manually release" ise "Release this version"a bas.
+- [ ] **3b. iPhone onayından sonra** (yayın şeklinde "Manually release" önerildi, hangisinin seçildiği bilinmiyor): yayın şekli "Manually release" ise "Release this version"a bas.
 - [ ] **4. Yayından sonra:** Duet'e yayın tarihlerini yaz; Analytics'te 1.2.2 ile 1.2.3 uygulama sürümüne göre karşılaştırılır (3. bölümü bitirenlerin oranı, `guide_step` adımları, `tutorial_begin` → `tutorial_complete`).
 
 ## 1.2.2 (Meta SDK): gönderim sırası (21 Aralık 2026'da hazırlandı)
@@ -38,10 +38,10 @@ Kod, sürüm numaraları ve metinler dalda hazır (`claude/clever-wright-10sbmw`
 - [x] **1. Gizlilik sayfası:** 21 Aralık'ta yüklendi (cPanel girişi: `investa.com.tr/cpanel` → Dosya Yöneticisi → `public_html/sandful/`). Canlı sayfa depodaki `magaza/site/privacy.html` ile bayt bayt aynı; tarih 21 Aralık 2026 · 1.2.2.
 - [x] **2. Android (anahtarın olduğu MacBook):** 21 Aralık'ta imzalı paket üretildi (iCloud kopyaları temizlendikten sonra; paket denetlendi), Play Console'da Üretim'e `9 (1.2.2)` yüklendi, sürüm notu girildi,
   Veri güvenliği formunda İşlem geçmişi "Paylaşıldı" + Reklam veya pazarlama yapıldı ve ikisi birlikte **incelemeye gönderildi**.
-- [ ] **2b. Android onayından sonra elle yayınla:** Play Console'da "Yönetilen yayınlama" açık. Google onaylayınca değişiklikler Yayın özeti → "Yayınlanmaya hazır olan değişiklikler" altında bekler; orada yayınlama düğmesine basman gerekir.
+- [x] **2b. Android onayından sonra elle yayınla:** Play Console'da "Yönetilen yayınlama" açık. Google onaylayınca değişiklikler Yayın özeti → "Yayınlanmaya hazır olan değişiklikler" altında bekler; orada yayınlama düğmesine basman gerekir.
 - [x] **3. iPhone (Xcode'lu Mac):** Pull → `sh scripts/ios-hazirla.sh` → Archive → Distribute. App Store Connect'te 1.2.2: What's New, App Review notuna ek paragraf, App Privacy'de üç satıra "Developer's Advertising or Marketing" (`magaza/app-store-metinleri.md` → 1.2.2).
   Durum (21 Aralık): paket 1.2.2 (8) Apple'a yüklendi (üç dSYM uyarısı, zararsız); 1.2.2 sayfasına metinler ve inceleme notu girildi; App Privacy'de üç satıra amaç eklendi ve yayınlandı (üçü de "Linked to the user's identity"). **İncelemeye gönderildi (21 Aralık, build 8).** Yayın şekli gönderirken "Manually release" seçiliydi; Ozer değiştirdiyse kendiliğinden çıkar, değiştirmediyse onaydan sonra "Release this version" düğmesine basması gerekir.
-- [ ] **3b. iPhone onayından sonra:** yayın şekli "Manually release" kaldıysa App Store Connect'te 1.2.2 sayfasında "Release this version"a bas.
+- [x] **3b. iPhone onayından sonra:** yayın şekli "Manually release" kaldıysa App Store Connect'te 1.2.2 sayfasında "Release this version"a bas.
 - [ ] **4. Yayından sonra:** Events Manager'da gerçek oyunculardan yükleme geldiğine bak; Duet'e Meta uygulama kampanyasının artık kurulabileceğini yaz (kampanya duraklatılmış kurulur, sen yayınlarsın).
 
 ## A. Reklam ve ölçüm yönetiminin devri (plan: `fikirler/12-sandful-reklam-otomasyonu.md`)
