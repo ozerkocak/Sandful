@@ -11,7 +11,7 @@ Bulutta yapılamayan: imzalı Android paketi (anahtar MacBook'ta) ve iPhone pake
 - [ ] **0. Önce 1.2.2 yayında mı bak** (aşağıdaki 2b ve 3b hâlâ açık görünüyor). App Store Connect'te 1.2.2 "Pending Developer Release" durumunda bekliyorsa önce "Release this version"a bas;
   Play Console'da Yayın özeti'nde bekleyen değişiklik varsa önce onu yayınla. (1.2.2 yayına girmeden 1.2.3 sürümü açılamayabilir; bu ekranı görmedim, tahmin.)
 - [ ] **1. Rehbere bak (10 dk):** önizleme bağlantısından telefonda ilk üç bölümü oyna. Değişmesini istediğin cümle, ok ya da adım varsa paketten önce yaz. Bakılacaklar: `TESTFLIGHT.md` 9. bölüm.
-- [ ] **2. Android (anahtarın olduğu MacBook):**
+- [x] **2. Android (anahtarın olduğu MacBook):** 30 Aralık'ta imzalı paket üretildi (Terminal denetimi: `Sandful 1.2.3`, boşluklu kopya yok), Play Console'da Üretim'e `10 (1.2.3)` yüklendi, sürüm notu 2/2 dil, tek uyarı kod gösterme dosyası. Ozer **incelemeye gönderdiğini** yazdı (30 Aralık). Yapılan adımlar:
   1. GitHub Desktop → Sandful → dal `claude/clever-wright-10sbmw` → **Fetch origin / Pull**. Klasörü bulmak için: Repository → Show in Finder (kayıtlı yer: `~/Documents/GitHub/Sandful/Sandful`).
   2. Terminal'de `uygulamalar/sandful` klasörüne gir (Finder'dan klasörü Terminal penceresine sürükleyip başına `cd ` yazabilirsin).
   3. iCloud kopyalarını temizle: `rm -rf android/app/build android/app/release` sonra `find www android -name "* [2-9].*" -print -delete` (21 Aralık'ta "config 2.xml" derlemeyi bozmuştu).

@@ -250,3 +250,5 @@ Sürüm numaraları: 1.2.3, iPhone build 9, Android sürüm kodu 10 (projede haz
   Uçtan uca test uygulama kopyasında yeniden koşuldu: 42/42.
 - Yapılamayan: imzalı Android paketi (anahtar MacBook'ta), iPhone paketi (Xcode). Gerçek telefonda ve gerçek oyuncuyla denenmedi.
 - Gönderim adımları: `uygulamalar/sandful/OZER-YAPILACAKLAR.md` → 1.2.3. Mağazaya gönderen Ozer.
+- **Android 1.2.3 (10) 30 Aralık'ta incelemeye gönderildi** (Ozer yazdı). Yönetilen yayınlama açık: onaydan sonra Yayın özeti'nde elle yayınlanır. iPhone paketi sırada.
+- Play'de son yayınlanma tarihi 22 Aralık 2026 (Yayın özeti ekranı) ve bekleyen değişiklik yoktu; 1.2.2'nin o gün yayına girdiği çıkarımı buradan, sürüm numarası ekranda görülmedi.
