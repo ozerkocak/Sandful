@@ -1,15 +1,35 @@
 # Ozer'in yapılacakları (tek liste)
 
-Sandful için Ozer'in elinden geçmesi gereken her şey burada, önem sırasıyla. Yeni iş çıkınca buraya eklenir, biten işaretlenir. Son güncelleme: 27 Aralık 2026.
+Sandful için Ozer'in elinden geçmesi gereken her şey burada, önem sırasıyla. Yeni iş çıkınca buraya eklenir, biten işaretlenir. Son güncelleme: 30 Aralık 2026.
 
-## 1.2.3 (ilk bölümler ve rehber): önce bak, sonra karar ver (27 Aralık 2026'da hazırlandı)
+## 1.2.3 (ilk bölümler ve rehber): gönderim sırası (30 Aralık 2026'da hazırlandı)
 
-Kod, sürüm numaraları (1.2.3; iPhone build 9, Android sürüm kodu 10) ve mağaza metinleri dalda hazır. Mağazaya hiçbir şey gönderilmedi.
+Ozer 30 Aralık'ta "1.2.3 gönderime hazırla" dedi. Kod, sürüm numaraları (1.2.3; iPhone build 9, Android sürüm kodu 10) ve mağaza metinleri dalda hazır (`claude/clever-wright-10sbmw`).
+Bulutta 30 Aralık'ta bir kez daha denendi: oyun uygulamaya kopyalandı, Android deneme paketi derlendi (içinde `10 (1.2.3)` ve doğru oyun dosyası), uçtan uca test uygulama kopyasında geçti.
+Bulutta yapılamayan: imzalı Android paketi (anahtar MacBook'ta) ve iPhone paketi (Xcode). Gerçek telefonda denenmedi. Mağazaya göndermek Ozer'in elinde; iki paket birbirini beklemez.
 
-- [ ] **1. Rehbere bak:** önizleme bağlantısından telefonda ilk üç bölümü oyna (ya da Xcode'da sanal telefonda; rehber yalnızca ilk kurulumda çıkar). Bakılacaklar: `TESTFLIGHT.md` 9. bölüm. Değişmesini istediğin cümle, ok ya da adım varsa yaz.
-- [ ] **2. Karar:** 1.2.3 mağazalara gitsin mi? Evet dersen sıra 1.2.2 ile aynı: MacBook'ta imzalı Android paketi → Play Console'da Üretim; Xcode'lu Mac'te `sh scripts/ios-hazirla.sh` → Archive → App Store Connect.
-  Yenilikler metinleri: `magaza/app-store-metinleri.md` ve `magaza/play-metinleri.md` → 1.2.3. Gizlilik sayfası, veri güvenliği formu ve App Privacy değişmez.
-- [ ] **3. Yayından sonra:** Analytics'te 1.2.2 ile 1.2.3'ü sürüme göre karşılaştır (3. bölümü bitirenlerin oranı, `guide_step` adımları).
+- [ ] **0. Önce 1.2.2 yayında mı bak** (aşağıdaki 2b ve 3b hâlâ açık görünüyor). App Store Connect'te 1.2.2 "Pending Developer Release" durumunda bekliyorsa önce "Release this version"a bas;
+  Play Console'da Yayın özeti'nde bekleyen değişiklik varsa önce onu yayınla. (1.2.2 yayına girmeden 1.2.3 sürümü açılamayabilir; bu ekranı görmedim, tahmin.)
+- [ ] **1. Rehbere bak (10 dk):** önizleme bağlantısından telefonda ilk üç bölümü oyna. Değişmesini istediğin cümle, ok ya da adım varsa paketten önce yaz. Bakılacaklar: `TESTFLIGHT.md` 9. bölüm.
+- [ ] **2. Android (anahtarın olduğu MacBook):**
+  1. GitHub Desktop → Sandful → dal `claude/clever-wright-10sbmw` → **Fetch origin / Pull**. Klasörü bulmak için: Repository → Show in Finder (kayıtlı yer: `~/Documents/GitHub/Sandful/Sandful`).
+  2. Terminal'de `uygulamalar/sandful` klasörüne gir (Finder'dan klasörü Terminal penceresine sürükleyip başına `cd ` yazabilirsin).
+  3. iCloud kopyalarını temizle: `rm -rf android/app/build android/app/release` sonra `find www android -name "* [2-9].*" -print -delete` (21 Aralık'ta "config 2.xml" derlemeyi bozmuştu).
+  4. `sh scripts/android-hazirla.sh` (oyunu kopyalar, Android Studio'yu açar). "Use JVM 21" sorarsa onu seç.
+  5. Android Studio: Build → **Generate Signed App Bundle or APK…** → Android App Bundle → anahtar `~/Anahtarlar/sandful-yukleme.jks`, alias `sandful` (şifreyi yalnızca o pencereye yaz) → **release** → Create.
+  6. Paketi denetle (Terminal, aynı klasör): `unzip -p android/app/release/app-release.aab base/assets/public/index.html | grep -o "Sandful 1\.[0-9.]*" | head -1` → **Sandful 1.2.3** yazmalı;
+     `unzip -l android/app/release/app-release.aab | grep " [2-9]\."` → boş dönmeli.
+  7. Play Console → Test edin ve yayınlayın → Üretim → Yeni sürüm oluştur → `android/app/release/app-release.aab` dosyasını yükle (`10 (1.2.3)` görünmeli) → sürüm notu: `magaza/play-metinleri.md` → 1.2.3 (İngilizce ve Türkçe birlikte yapıştırılır) → Kaydet → incelemeye gönder.
+     Veri güvenliği formu, izinler ve mağaza sayfası değişmez. "Kod gösterme dosyası yok" uyarısı zararsız.
+- [ ] **2b. Android onayından sonra elle yayınla:** "Yönetilen yayınlama" açık; onay gelince Yayın özeti'nde yayınlama düğmesine bas.
+- [ ] **3. iPhone (Xcode'lu Mac, depo `~/Developer/Sandful`):**
+  1. GitHub Desktop → Pull (aynı dal).
+  2. Terminal: `cd ~/Developer/Sandful/uygulamalar/sandful && sh scripts/ios-hazirla.sh` (Xcode açılır).
+  3. Xcode: üstte hedef **Any iOS Device (arm64)** → Product → **Archive** → Distribute App → App Store Connect → Upload. Sürüm 1.2.3 (9) görünmeli. dSYM uyarıları zararsız (1.2.2'de de çıktı).
+  4. App Store Connect → Sandful → sol üstte **+** → yeni sürüm `1.2.3` → "What's New" İngilizce ve Türkçe: `magaza/app-store-metinleri.md` → 1.2.3 → Build bölümünde 1.2.3 (9) paketini seç (yüklemeden 10-30 dk sonra listede çıkar) → Save → Add for Review → Submit.
+     App Privacy, ekran görüntüleri, App Review notu değişmez. Şifreleme sorusu çıkarsa cevap öncekiyle aynı.
+- [ ] **3b. iPhone onayından sonra:** yayın şekli "Manually release" ise "Release this version"a bas.
+- [ ] **4. Yayından sonra:** Duet'e yayın tarihlerini yaz; Analytics'te 1.2.2 ile 1.2.3 uygulama sürümüne göre karşılaştırılır (3. bölümü bitirenlerin oranı, `guide_step` adımları, `tutorial_begin` → `tutorial_complete`).
 
 ## 1.2.2 (Meta SDK): gönderim sırası (21 Aralık 2026'da hazırlandı)
 

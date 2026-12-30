@@ -145,7 +145,7 @@ Google Play'de ilk sürüm: sekiz dünyada 130 sakin kum sanatı sahnesi.
 </tr-TR>
 ```
 
-### 1.2.3 (versionCode 10): ilk bölümler ve rehber (27 Aralık 2026'da hazırlandı; gönderilmedi)
+### 1.2.3 (versionCode 10): ilk bölümler ve rehber (27 Aralık 2026'da hazırlandı; 30 Aralık'ta gönderim kararı, adımlar `OZER-YAPILACAKLAR.md`)
 
 Kararlar: `fikirler/11-sandful-1-3.md` → 27 Aralık. Veri güvenliği formu ve izinler değişmez.
 

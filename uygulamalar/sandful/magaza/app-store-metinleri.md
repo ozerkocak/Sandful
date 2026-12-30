@@ -5,7 +5,7 @@ App Store Connect > Sandful > Distribution > **iOS App Version 1.1** ve **App In
 Birincil dil İngilizce (ABD); Türkçe yerelleştirmede (sağ üstteki dil menüsü > Türkçe) Türkçe sütun girilir.
 Karakter sınırları kontrol edildi.
 
-## 1.2.3: ilk bölümler ve rehber (27 Aralık 2026'da hazırlandı; build 9; gönderilmedi)
+## 1.2.3: ilk bölümler ve rehber (27 Aralık 2026'da hazırlandı; build 9; 30 Aralık'ta gönderim kararı, adımlar `OZER-YAPILACAKLAR.md`)
 
 Kararlar: `fikirler/11-sandful-1-3.md` → 27 Aralık. Değişen tek alan "Bu sürümde yenilikler". Gizlilik, izinler, satın alma ürünü, ekran görüntüleri aynı; App Review notuna ek gerekmez.
 

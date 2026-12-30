@@ -237,3 +237,13 @@ Test sonuçları (27 Aralık, oyun dosyası ve uygulama kopyası ayrı ayrı): u
 Testler: uçtan uca teste rehber bölümü eklendi (`testler/sandful-e2e.js`, 6. bölüm); atlama testi yeni kurala göre güncellendi (`testler/sandful-para.js`: ilk 10 bölümde "Sonraki" açık, 10. bölümden sonra "Bölümü geç").
 
 Sürüm numaraları: 1.2.3, iPhone build 9, Android sürüm kodu 10 (projede hazır). Gerçek telefonda denenmedi; bakılacaklar `TESTFLIGHT.md` 9. bölüm ve `ANDROID.md` 9. bölümde.
+
+## 30 Aralık 2026: gönderime hazırlık
+
+> Ozer: "1.2.3 gönderime hazırla"
+
+- Rehberde değişiklik istemedi; 27 Aralık'taki hâliyle gidiyor.
+- Bulutta yeniden denendi: oyun uygulamaya kopyalandı (`npm run build`, `cap sync android`), Android deneme paketi derlendi (`assembleDebug`): paket `10 (1.2.3)`, içindeki oyun dosyası uygulama kopyasıyla bayt bayt aynı, boşluklu kopya yok.
+  Uçtan uca test uygulama kopyasında yeniden koşuldu: 42/42.
+- Yapılamayan: imzalı Android paketi (anahtar MacBook'ta), iPhone paketi (Xcode). Gerçek telefonda ve gerçek oyuncuyla denenmedi.
+- Gönderim adımları: `uygulamalar/sandful/OZER-YAPILACAKLAR.md` → 1.2.3. Mağazaya gönderen Ozer.

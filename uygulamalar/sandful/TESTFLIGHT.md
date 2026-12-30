@@ -141,7 +141,7 @@ Kurallar: `fikirler/09-sandful-reklam-olcum.md` → "Meta SDK". iPhone tarafı `
 ### 9. 1.2.3: ilk bölümler ve rehber (27 Aralık 2026'da hazırlandı; yerel kod değişmedi)
 
 Kararlar ve ölçümler: `fikirler/11-sandful-1-3.md` → 27 Aralık. Yalnızca oyun dosyası değişti; eklenti, Info.plist ve izinler aynı. Projede `MARKETING_VERSION` 1.2.3, `CURRENT_PROJECT_VERSION` 9 hazır.
-Bulutta sınandı (botlar, uçtan uca test, reklam kuralları); **gerçek telefonda denenmedi**. Gönderim Ozer'in kararı; önce rehbere bakılır.
+Bulutta sınandı (botlar, uçtan uca test, reklam kuralları); **gerçek telefonda denenmedi**. 30 Aralık: Ozer gönderime hazırlanmasını istedi (adımlar `OZER-YAPILACAKLAR.md`).
 
 Telefonda bakılacaklar (rehberi görmek için oyun ilk kez kurulmuş olmalı: uygulamayı silip yeniden kur ya da sanal telefonda dene; ilerlemesi olan telefonda rehber çıkmaz):
 
