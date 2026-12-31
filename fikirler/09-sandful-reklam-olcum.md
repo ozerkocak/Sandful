@@ -370,3 +370,19 @@ mağaza metinleri (What's New, App Review notu, App Privacy amaç eklemesi, Play
 - Play Console: Üretim'e `9 (1.2.2)`, sürüm notu, Veri güvenliği'nde İşlem geçmişi artık "Paylaşıldı" (Analiz + Reklam veya pazarlama). İkisi birlikte incelemeye gönderildi.
 - Yönetilen yayınlama açık: Google onaylayınca Ozer Yayın özeti'nden elle yayınlar. iPhone tarafında da onaydan sonra elle yayınlama gerekebilir.
 - İki mağaza da çıktıktan sonra: Events Manager'da gerçek oyunculardan yükleme geldiğine bakılır, Duet'e Meta uygulama kampanyasının duraklatılmış olarak kurulabileceği yazılır.
+
+## Reklam akışı incelemesi (31 Aralık 2026; kod değişmedi, karar bekliyor)
+
+> Ozer (Duet'e): "disk clash kullanici cok dusukken reklam geliri daha fazla olmasi iyi ama sandfulde kat kat oynayan var reklam geliri dusuk. belki de reklam optimizasyonu yapmaliyiz veya butce ulke vs. disk clashtan ornekler alabiliriz"
+
+**Yanlışlıkla tıklama:** Duet iPhone'da ödüllü reklamın tıklama oranını olağan dışı buldu. Kodda (`prototipler/01-kum-sisesi.html`, `REK`; eklentide `AdRewardExecutor`) bakılanlar:
+
+- Aynı reklamın iki kez gösterilmesi: yol bulunmadı. Onay kartı ("İzle" / "Vazgeç") reklamdan önce çıkıyor.
+- **Risk 1, bekleme yolu (`odulGoster`):** reklam hazır değilse kart kapanıyor, oyun 5 saniyeye kadar donuyor, yalnızca "Reklam hazırlanıyor…" yazısı var; reklam yüklendiği an açılıyor. Donmuş ekrana dokunan oyuncunun parmağı reklama denk gelebilir.
+- **Risk 2:** reklam hazırsa "İzle" (ve geçiş reklamında "Sonraki") dokunuşunun hemen ardından açılıyor; çift dokunuş reklama gidebilir.
+- Küçük kusur: bekçi süresi (ödüllü 120 sn, geçiş 90 sn) dolarsa oyun, açık duran reklamın altında devam eder.
+- iPhone ve Android aynı oyun kodunu kullanıyor; iPhone'a özgü bir neden bulunmadı. Tıklamaların nedeni koddan kanıtlanamadı.
+- Öneri: beklemeyi kartın içinde "Hazırlanıyor" ve Vazgeç ile göstermek; reklamdan önce dokunuşları yok sayan ~0,7 sn'lik "Reklam başlıyor" anı; bekçinin reklam ekrandayken oyunu başlatmaması.
+
+**Gelir:** geçiş reklamı ilk kez 11. bölüm bitince çıkar (sonra 14, 17, 20…). Duet'in 22-23 Aralık rakamında 115 yeni oyuncunun 14'ü (%12) 10. bölümü bitirdi; geri kalanı hiç geçiş reklamı görmüyor.
+Öneri sırası: önce 1.2.3'ün etkisi (10. bölüme varan oranı), sonra ilk reklamı 6. bölümün sonuna çekmek (`ilkBolum` 10 → 5), sıklık (3 bölümde bir) aynı kalır. Ülke kararı ülke kırılımlı AdMob verisiyle verilir.
